@@ -9270,9 +9270,10 @@
             "script": "Latn"
           }
         ],
-        "died": "2003",
+        "born": "11.3.1947",
+        "died": "14.11.2003",
         "life": "deceased",
-        "summary": "שיכון חב״ד בלוד · נפטר ב־2003\n\nמשה יצחק התגורר בשיכון חב״ד בלוד עם משפחתו. לפי עדות שניאור, אביו היה שמחה יוסף. הוא ויהודית היו הורים לשבעה ילדים המוזכרים בשמם בהודעת הפטירה.\n\nביום שישי י״ט במרחשוון תשס״ד, 14 בנובמבר 2003, נפטר בגיל 57. מכאן ששנת לידתו המשוערת היא 1945 או 1946. הלווייתו יצאה מביתו בלוד לעבר הר המנוחות בירושלים.\n\nעדכון v38: לפי תרשים 1 נקרא על שם סבא־רבא משה יצחק גרינברג מפולין; בנם של שמחה יוסף (סמואל) ודבורה (דוריס) רוזנטל, אחיהם של שרה (שבע) ליבליך וחיה רחל צימרמן, ונשוי ליהודית לבית כהן (7 ילדים).\n\n[[EN]]\nChabad neighbourhood, Lod · died 2003\n\nHe lived in Lod’s Chabad neighbourhood. According to שניאור, his father was שמחה יוסף. He died aged 57 on Friday, 14 November 2003, 19 Cheshvan 5764. A birth year derived from age is approximate."
+        "summary": "שיכון חב״ד בלוד · נולד 11.3.1947 · נפטר 14.11.2003\n\nמשה יצחק התגורר בשיכון חב״ד בלוד עם משפחתו. נולד ב־11 במרץ 1947 (עדות משפחתית ישירה, ותואם במדויק לגיל 3 במפקד ארה״ב מ־8 באפריל 1950 בסטטן איילנד). הוא ויהודית לבית כהן היו הורים לשבעה ילדים.\n\nביום שישי י״ט במרחשוון תשס״ד, 14 בנובמבר 2003, נפטר בלוד והובא למנוחות בהר המנוחות בירושלים.\n\nנקרא על שם סבא־רבא משה יצחק גרינברג מפולין; בנם של שמחה יוסף (סמואל) ודבורה (דוריס) רוזנטל, ואחיהם של שרה (שבע) ליבליך וחיה רחל צימרמן.\n\n[[EN]]\nChabad neighbourhood, Lod · Born March 11, 1947 · Died November 14, 2003\n\nMoshe Yitzchak Greenberg was born on March 11, 1947 (direct family testimony, matching age 3 on the April 8, 1950 US Census in Staten Island). Named after his great-grandfather Moshe Yitzchak Greenberg of Poland, he was the son of Simcha Yosef (Samuel) and Doris (Devorah) Rosenthal, and brother of Sheila (Sara) Lieblich and Claire (Chaya Rachel) Zimmerman. He lived in Lod’s Chabad neighbourhood with his wife Yehudit (née Cohen) and their seven children. He passed away on Friday, November 14, 2003 (19 Cheshvan 5764) and was buried at Har HaMenuchot in Jerusalem."
       },
       {
         "id": "moisimatathiavlora103",
@@ -27697,15 +27698,9 @@
         "caption": "תצלום מקורי מפולין — משה יצחק גרינברג (אבי אפרים · סבו של שמחה יוסף) — תצלום גלויה מקורי מפולין (שנות ה־20–30, נייר צילום LK): משה יצחק גרינברג בכובע קשקט וזקן לבן לפני מבני עץ בעיירה. נשלח בשני עותקים מפולין לאמריקה — עותק אחד לחיה ועותק שני לפריידל (ראו גב הגלויה).",
         "translation": "Original Pre-War Photograph from Poland — Moshe Yitzchak Greenberg (Father of Ephraim · Grandfather of Simcha Yosef) — Original interwar photographic postcard from Poland (1920s–30s, LK stock): Moshe Yitzchak Greenberg wearing a traditional kashket cap before wooden shtetl structures. Sent in two copies from Poland to America — one for Chaya and one to forward to Fraidel (see postcard reverse).",
         "people": [
-          "myg1",
-          "ef",
-          "sim",
-          "efg0",
-          "sarablum",
-          "chayatopel",
-          "mo"
+          "myg1"
         ],
-        "kind": "photo"
+        "kind": "portrait"
       },
       {
         "id": "doc-myg1_postcard_back",
