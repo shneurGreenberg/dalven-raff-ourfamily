@@ -42964,7 +42964,7 @@
     "start": "Tree",
     "language": "he",
     "accent": "pine",
-    "contributions": false
+    "contributions": true
   },
   "mode": "static",
   "ai": false,
