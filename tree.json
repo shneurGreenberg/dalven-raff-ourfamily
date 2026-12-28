@@ -27119,6 +27119,388 @@
     ],
     "media": [
       {
+        "id": "cert-abraham-strongin-1925",
+        "published": true,
+        "status": "documented",
+        "sha256": "d28edb9cd0009d10b5225fed04423cde646dac9a125b0d5995ad4ccb64588242",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: אברהם סטרונגין — ברוקלין 1925 (#1201, גיל 65)",
+        "translation": "Death Certificate: Abraham Strongin — Brooklyn 1925 (#1201, age 65)",
+        "people": [
+          "hymsenter",
+          "jensculler"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-anna-chayet-1926",
+        "published": true,
+        "status": "documented",
+        "sha256": "e5324387a73f6d838d3baffe504ff669e434a00a12797c014194389d63331da3",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: אנה חאייט — ברוקלין 1926 (#2081)",
+        "translation": "Death Certificate: Anna Chayet — Brooklyn 1926 (#2081)",
+        "people": [
+          "hne",
+          "mey",
+          "smr"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-anna-rein-1923",
+        "published": true,
+        "status": "documented",
+        "sha256": "be99fb736aba17b6d0a3b5bc0d360fd006d30679b56edae1b80667801aef4baa",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: אנה ריין — ברוקלין 1923 (#2179)",
+        "translation": "Death Certificate: Anna Rein — Brooklyn 1923 (#2179)",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-benjamin-rein-1932",
+        "published": true,
+        "status": "documented",
+        "sha256": "99812c07829fa45adcc4d12c3017722d677b17cf1115391f4efceceb9c8b94d9",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: בנימין ריין — ברוקלין 1932 (#16100)",
+        "translation": "Death Certificate: Benjamin Rein — Brooklyn 1932 (#16100)",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-bessie-strongin-1948",
+        "published": true,
+        "status": "documented",
+        "sha256": "7b13d5173ba683607194375fb322175cbe2f3b23ca2789ac3129cd37098914a5",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: בסי סטרונגין — ברוקלין 1948 (#17742, גיל 83)",
+        "translation": "Death Certificate: Bessie Strongin — Brooklyn 1948 (#17742, age 83)",
+        "people": [
+          "hymsenter",
+          "jensculler"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-esther-pearlman-1926",
+        "published": true,
+        "status": "documented",
+        "sha256": "fcf9b36a9b2c2faff27ea08bc351100b9816db4558b4b1f76ba6de694f57e929",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: אסתר (סמית) פרלמן — ברוקלין 1926 (#16833)",
+        "translation": "Death Certificate: Esther (Smith) Pearlman — Brooklyn 1926 (#16833)",
+        "people": [
+          "estsmith",
+          "ann",
+          "sampearlman"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-ethel-raff-1924",
+        "published": true,
+        "status": "documented",
+        "sha256": "bb4f57fed6bc1e98a7e6cc97fba902930699777a812dfb0d3bddb3f230dac928",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: אתל ראף — מנהטן 1924 (#17921)",
+        "translation": "Death Certificate: Ethel Raff — Manhattan 1924 (#17921)",
+        "people": [
+          "mey",
+          "smr"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-fanny-lustigman-1939",
+        "published": true,
+        "status": "documented",
+        "sha256": "17ca85fcc041d45bb29a9eaf4c7a9093b5fa9dcc05bb6344f59a4620aa36f3fd",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: פאני לוסטיגמן — מנהטן 1939 (#25731)",
+        "translation": "Death Certificate: Fanny Lustigman — Manhattan 1939 (#25731)",
+        "people": [
+          "fraidellust",
+          "yitzlust",
+          "moshelust"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-gershan-topel-1939",
+        "published": true,
+        "status": "documented",
+        "sha256": "a35e9a09c8ca62e938bd18a0ef2578668150ce3c37c7658c43fd21ef45d9101d",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: גרשון טופל — מנהטן 1939 (#15831, גיל 87)",
+        "translation": "Death Certificate: Gershan Topel — Manhattan 1939 (#15831, age 87)",
+        "people": [
+          "metopel",
+          "fraidellust",
+          "beryltoppel126"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-hannah-rein-1946",
+        "published": true,
+        "status": "documented",
+        "sha256": "104c8e88d8099a753033f1d78d310d72209af1ba9539fc339493d37bd35a67b6",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: חנה ריין — ברוקלין 1946 (#11877)",
+        "translation": "Death Certificate: Hannah Rein — Brooklyn 1946 (#11877)",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-harry-senter-1936",
+        "published": true,
+        "status": "documented",
+        "sha256": "74eaab0e04bdc50fdff91a7405e9d199792c217678f7ffba64928693399bbe37",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: הארי סנטר — ברוקלין 1936 (#8432)",
+        "translation": "Death Certificate: Harry Senter — Brooklyn 1936 (#8432)",
+        "people": [
+          "hymsenter",
+          "jensculler"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-herman-lustigman-1931",
+        "published": true,
+        "status": "documented",
+        "sha256": "395a480673ae69d05261d02fd2a5a6f14674e01edad7b600c399ffc5663927dd",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: הרמן לוסטיגמן — ברונקס 1931 (#4833)",
+        "translation": "Death Certificate: Herman Lustigman — Bronx 1931 (#4833)",
+        "people": [
+          "fraidellust",
+          "yitzlust",
+          "moshelust"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-isaac-senter-1936",
+        "published": true,
+        "status": "documented",
+        "sha256": "9feb32b698c91072d5a8846c06f7e0e9c88a428653fd0bf835ac6fb9dfb1dccc",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: יצחק סנטר — מנהטן 1936 (#926)",
+        "translation": "Death Certificate: Isaac Senter — Manhattan 1936 (#926)",
+        "people": [
+          "hymsenter",
+          "jensculler"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-joseph-raffalovitz-1916",
+        "published": true,
+        "status": "documented",
+        "sha256": "650c1c37f321bed48ba8fd1ba2feedac0a64c6cef5f70bbb4396ad27f29a12b0",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: יוסף רפאלוביץ׳ — ברוקלין 1916 (#3370, גיל 72)",
+        "translation": "Death Certificate: Joseph Raffalovitz — Brooklyn 1916 (#3370, age 72)",
+        "people": [
+          "mey",
+          "smr"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-joseph-suller-1948",
+        "published": true,
+        "status": "documented",
+        "sha256": "f884a17060f616a57ad47e0839a0d3d92c741d12d8a4e077e163d40b0a85b22a",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: יוסף סולר — ברוקלין 1948 (#20606, גיל 79)",
+        "translation": "Death Certificate: Joseph Suller — Brooklyn 1948 (#20606, age 79)",
+        "people": [
+          "jensculler",
+          "davidsuller125"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-lena-senter-1939",
+        "published": true,
+        "status": "documented",
+        "sha256": "e3a359a099100d35cb3fabb2303c1dc3ea1632496dfe947087161be3a481acbe",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: לנה סנטר — ברונקס 1939 (#5435)",
+        "translation": "Death Certificate: Lena Senter — Bronx 1939 (#5435)",
+        "people": [
+          "hymsenter",
+          "jensculler"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-louis-raff-1918",
+        "published": true,
+        "status": "documented",
+        "sha256": "66f64c215ddab9156c5ca919c94cba69d1acf7b99434f385cfe7a366bfd899b6",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: לואיס ראף — מנהטן 1918 (#34943)",
+        "translation": "Death Certificate: Louis Raff — Manhattan 1918 (#34943)",
+        "people": [
+          "mey",
+          "smr"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-minnie-raff-1918",
+        "published": true,
+        "status": "documented",
+        "sha256": "1ae293c2084f22109c3bfc1ef8b52a7c9199d907d02193a2daafec944785a8f5",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: מיני ראף — קווינס 1918 (#6154, קבורה צמוד לקייטי בראואר במונטיפיורי)",
+        "translation": "Death Certificate: Minnie Raff — Queens 1918 (#6154, buried beside Katie Brower at Montefiore)",
+        "people": [
+          "mey",
+          "smr"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-mor-blumenkrantz-1948",
+        "published": true,
+        "status": "documented",
+        "sha256": "64c226b763fccd2cb5bd6338ee9be34860dad54216f5b80d7c835f20fe8384b8",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: מוריס בלומנקרנץ — ברוקלין 1948 (#10674)",
+        "translation": "Death Certificate: Morris Blumenkrantz — Brooklyn 1948 (#10674)",
+        "people": [
+          "sarablum",
+          "mosheblum"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-rachel-raff-1944",
+        "published": true,
+        "status": "documented",
+        "sha256": "7ffb2638d38657a85c70fa7394b0fe4cb33e28826202ef057315bc13ace22106",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: רחל ראף — קווינס 1944 (#3179)",
+        "translation": "Death Certificate: Rachel Raff — Queens 1944 (#3179)",
+        "people": [
+          "mey",
+          "smr"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-rine-rafalowitz-1904",
+        "published": true,
+        "status": "documented",
+        "sha256": "2f89d171f2539c233a4db63c78265db5e44958d87937576ab22974b1a8f5c737",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: ריינה רפאלוביץ׳ — ברונקס 1904 (#4929)",
+        "translation": "Death Certificate: Rine L. Rafalowitz — Bronx 1904 (#4929)",
+        "people": [
+          "mey",
+          "smr"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-samuel-raff-1934-bklyn",
+        "published": true,
+        "status": "documented",
+        "sha256": "9fadc1eff08e3955665ea23c1696b61a6989cb1cf6d4529aa133f2fe31e070ad",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: סמואל ראף — ברוקלין 1934 (#5998)",
+        "translation": "Death Certificate: Samuel Raff — Brooklyn 1934 (#5998)",
+        "people": [
+          "mey",
+          "smr"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-samuel-raff-1934-manh",
+        "published": true,
+        "status": "documented",
+        "sha256": "193bbddeb3bac379584f8b283a5fc9e2b3ccce164ba5edd6f33f2d349bff9e03",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: סמואל ראף — מנהטן 1934 (#6598)",
+        "translation": "Death Certificate: Samuel Raff — Manhattan 1934 (#6598)",
+        "people": [
+          "mey",
+          "smr"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-sarah-blumenkranz-1940",
+        "published": true,
+        "status": "documented",
+        "sha256": "f260dc0ba762ef63d5af3b99f4ef82830850477e6a5d91e8d8efb383aae28de3",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: שרה בלומנקרנץ — ברונקס 1940 (#7133)",
+        "translation": "Death Certificate: Sarah Blumenkranz — Bronx 1940 (#7133)",
+        "people": [
+          "sarablum",
+          "mosheblum"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-sarah-dalian-1925",
+        "published": true,
+        "status": "documented",
+        "sha256": "04bfdbf14a7407cc512149b25688132869577b228ba5fa5edb7743d34644f0c7",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: שרה דליאן — מנהטן 1925 (#23765)",
+        "translation": "Death Certificate: Sarah Dalian — Manhattan 1925 (#23765)",
+        "people": [
+          "old",
+          "josdalven",
+          "morrisdalian"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-wolff-strongin-1917",
+        "published": true,
+        "status": "documented",
+        "sha256": "b831d1c80b85b1876b160000d0c02a32bbbff7e9781615a4a138220cf3e86b31",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: וולף סטרונגין — ברוקלין 1917 (#9626)",
+        "translation": "Death Certificate: Wolff Strongin — Brooklyn 1917 (#9626)",
+        "people": [
+          "hymsenter",
+          "jensculler"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-yetta-lustigman-1944",
+        "published": true,
+        "status": "documented",
+        "sha256": "6042759719f65481b6241664327fec568d91d69cc3397e15029cc454a0407b65",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: יטה לוסטיגמן — ברונקס 1944 (#11991)",
+        "translation": "Death Certificate: Yetta Lustigman — Bronx 1944 (#11991)",
+        "people": [
+          "fraidellust",
+          "yitzlust",
+          "moshelust"
+        ],
+        "kind": "document"
+      },
+      {
         "id": "doc-abe_lustigman_1944",
         "published": true,
         "sources": [
@@ -43170,6 +43552,33 @@
     }
   },
   "attached": [
+    "cert-abraham-strongin-1925",
+    "cert-anna-chayet-1926",
+    "cert-anna-rein-1923",
+    "cert-benjamin-rein-1932",
+    "cert-bessie-strongin-1948",
+    "cert-esther-pearlman-1926",
+    "cert-ethel-raff-1924",
+    "cert-fanny-lustigman-1939",
+    "cert-gershan-topel-1939",
+    "cert-hannah-rein-1946",
+    "cert-harry-senter-1936",
+    "cert-herman-lustigman-1931",
+    "cert-isaac-senter-1936",
+    "cert-joseph-raffalovitz-1916",
+    "cert-joseph-suller-1948",
+    "cert-lena-senter-1939",
+    "cert-louis-raff-1918",
+    "cert-minnie-raff-1918",
+    "cert-mor-blumenkrantz-1948",
+    "cert-rachel-raff-1944",
+    "cert-rine-rafalowitz-1904",
+    "cert-samuel-raff-1934-bklyn",
+    "cert-samuel-raff-1934-manh",
+    "cert-sarah-blumenkranz-1940",
+    "cert-sarah-dalian-1925",
+    "cert-wolff-strongin-1917",
+    "cert-yetta-lustigman-1944",
     "doc-abe_lustigman_1944",
     "doc-amelia_dalven1930",
     "doc-beckie_dalven1915",
