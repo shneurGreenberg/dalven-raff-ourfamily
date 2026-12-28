@@ -7042,6 +7042,30 @@
         "summary": "מועמדת · יואנינה · רעיית ישראל מתתיה (#15519) ואם מילדרד (#11543) ומולי (#8108)\n\nשתי תעודות נישואין ראשוניות בניו יורק — מילדרד מתתיה (1924 #11543, אם Ida Bacolas) ומולי מתתיה (1932 #8108, אב Israel ואם Ida Bacola, יואנינה) — מחברות יחד את משפחת ישראל מתתיה (#15519, שבתו Sophia חתמה בצד האחורי) ואידה בקולה כיחידה משפחתית אחת מיואנינה.\n\n[[EN]]\nCandidate · Ioannina · wife of Israel Matathia (#15519) & mother of Mildred (#11543) & Mollie (#8108)\n\nTwo primary NYC marriage certificates — Mildred Matathia (1924 #11543, mother Ida Bacolas) and Mollie Matathia (1932 #8108, father Israel & mother Ida Bacola, Janina) — unite Israel Matathia (#15519, whose daughter Sophia signed the back) and Ida Bacola as one documented Ioannina family."
       },
       {
+        "id": "idagurian128",
+        "published": true,
+        "sources": [
+          "src-nyc-opendata-797j-9xvg-r127"
+        ],
+        "status": "possible",
+        "name": "איידה גוריאן (1850–1924) ?",
+        "aliases": [
+          "Ida Gurian"
+        ],
+        "names": [
+          {
+            "value": "Ida Gurian (c. 1850–1924) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1850",
+        "died": "28.10.1924",
+        "life": "deceased",
+        "summary": "דור −6 (מועמדת) · נפטרה בברוקלין ב־28.10.1924 (#19447) בגיל 74\n\nמועמדת ממשפחת גוריאן בברוקלין (לצד דוד גוריאן #17668 יליד ~1825, וקרוליין גוריאן אם הלן סנטר לבית סולר).\n\n[[EN]]\nGen -6 Candidate · Died in Brooklyn Oct 28, 1924 (#19447) at age 74\n\nBrooklyn Gurian elder alongside David Gurian (#17668, b. ~1825) and Caroline Gurian (mother of Helen Senter née Suller)."
+      },
+      {
         "id": "ik",
         "published": true,
         "sources": [
@@ -7915,6 +7939,30 @@
         "died": "1820",
         "life": "deceased",
         "summary": "מועמד קדום · דור −6 (~1815–1820) · טורקיה/יוון · אבי עזרא נגרין (יליד ~1843, #25159)\n\nנרשם כאביו של עזרא נגרין (Ezdra Negrin, בן 92 בפטירתו ב-20.12.1935 בברוקלין #25159, בעלה של Stella Negrin, קבור ב-Mt. Carmel ע״י Louis Diamond) לצד אמו Ida. בן דורו המדויק של אליה נגרין (אבי משה נגרין w1 יליד 1841) — ענף נגרין מקביל מדור −6 ביוון העות׳מאנית.\n\n[[EN]]\nEarly candidate · Gen −6 (~1815–1820) · Turkey/Greece · father of Ezdra Negrin (b. ~1843, #25159)\n\nNamed as father of Ezdra Negrin (age 92 at death on 20 Dec 1935, Brooklyn #25159, husband of Stella Negrin, buried Mt. Carmel by Louis Diamond) with mother Ida. Exact contemporary of Elia Negrin (father of Moses Negrin w1, b. 1841) — parallel Gen −6 Ottoman Greek Negrin branch."
+      },
+      {
+        "id": "joshuachenkin128",
+        "published": true,
+        "sources": [
+          "src-nyc-opendata-797j-9xvg-r127"
+        ],
+        "status": "possible",
+        "name": "יהושע צ׳נקין (1845–1938) ?",
+        "aliases": [
+          "Joshua Chenkin"
+        ],
+        "names": [
+          {
+            "value": "Joshua Chenkin (c. 1845–1938) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1845",
+        "died": "6.3.1938",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד) · נפטר בברונקס ב־6.3.1938 (#2218) בגיל 93\n\nזקן משפחת צ׳נקין בברונקס — משפחת בעלה של מולי סנטר (`malkesenter`, נישאה לסמואל צ׳נקין ב־1917 #3510).\n\n[[EN]]\nGen -6 Candidate · Died in the Bronx Mar 6, 1938 (#2218) at age 93\n\nBronx Chenkin elder in the same surname cluster as Samuel Chenkin (married Mollie Senter in the Bronx, 1917 #3510)."
       },
       {
         "id": "ju",
@@ -31516,6 +31564,254 @@
         "kind": "document"
       },
       {
+        "id": "family-photo-img_24f096ca2361",
+        "published": true,
+        "status": "documented",
+        "sha256": "7a9a122abe80525dfe81d8b3864d77f1c24f2f450ab01aa00b9752960397058a",
+        "filename": "original.webp",
+        "caption": "ישראל ומרים לפני החתונה · 43",
+        "translation": "Family archive photograph — ישראל ומרים לפני החתונה · 43",
+        "people": [
+          "is",
+          "mi"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_30b6900a74be",
+        "published": true,
+        "status": "documented",
+        "sha256": "c28587221c92637dcf7655da6d124a45784b2dab3088e55d440817123d67fd0d",
+        "filename": "original.webp",
+        "caption": "מענדי קעניג, מחבר העבודה · 5",
+        "translation": "Family archive photograph — מענדי קעניג, מחבר העבודה · 5",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_3b25cac7b727",
+        "published": true,
+        "status": "documented",
+        "sha256": "73f49df6b279e8bbe1dbbc0b6b16ca87aaaaf2d738ac627eb0083ff3db6bc3cd",
+        "filename": "original.webp",
+        "caption": "רחל ביום חתונתה · 42",
+        "translation": "Family archive photograph — רחל ביום חתונתה · 42",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_4d9cf66942e3",
+        "published": true,
+        "status": "documented",
+        "sha256": "f7428054cf296ef88a3e7bf96d39e5a64cfe9cf7343a1dcc7981e8ed70cfa33e",
+        "filename": "original.webp",
+        "caption": "עטל ואברהם הכהן ראף · 44",
+        "translation": "Family archive photograph — עטל ואברהם הכהן ראף · 44",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_4df22541079b",
+        "published": true,
+        "status": "documented",
+        "sha256": "006be8b0759ce97729380d86a429e49f36be930cc9c8deaaddb4a9bb313393d3",
+        "filename": "original.webp",
+        "caption": "שלמה וחיה פערקה גרינוולד · 45",
+        "translation": "Family archive photograph — שלמה וחיה פערקה גרינוולד · 45",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_505c30d83759",
+        "published": true,
+        "status": "documented",
+        "sha256": "a2acabab9ff13853ea84aed6e1b2a3887569bf0d95cc3fd90d82cb1af5f14a6e",
+        "filename": "original.webp",
+        "caption": "חנה קעניג ביום חתונתה · 42",
+        "translation": "Family archive photograph — חנה קעניג ביום חתונתה · 42",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_576c33ba9d17",
+        "published": true,
+        "status": "documented",
+        "sha256": "d0c4075e0dd857880d2c3290430ad43a7df88d544611deefab58ac2147d836a7",
+        "filename": "original.webp",
+        "caption": "ישראל, סבו של סבא ישראל · 44",
+        "translation": "Family archive photograph — ישראל, סבו של סבא ישראל · 44",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_6606cc9c2100",
+        "published": true,
+        "status": "documented",
+        "sha256": "5c3fad93ad1dbb2ecdb187f7650299cb4637ff5cb4bec6b48db4c6faf4e7b716",
+        "filename": "original.webp",
+        "caption": "סימה צירל מימין · 43",
+        "translation": "Family archive photograph — סימה צירל מימין · 43",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_6e2a7c9555d9",
+        "published": true,
+        "status": "documented",
+        "sha256": "6dfb552aafaf6e9e38e50c3d4335f64cd51265a1a0a6ba4b3e007ef8026a2b4f",
+        "filename": "original.webp",
+        "caption": "איתמר בקרמן · 45",
+        "translation": "Family archive photograph — איתמר בקרמן · 45",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_7a280d55f95e",
+        "published": true,
+        "status": "documented",
+        "sha256": "0c0bed9d8f52452d00dde5cba305882b2872f954c4f82371b0ef6ad4b11bf416",
+        "filename": "original.webp",
+        "caption": "מרים לפני חתונתה · 43",
+        "translation": "Family archive photograph — מרים לפני חתונתה · 43",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_81baf55eb58f",
+        "published": true,
+        "status": "documented",
+        "sha256": "ca8d7979c127b199272a1421d8dab90bef5236055362b91afc0cd98d417404e1",
+        "filename": "original.webp",
+        "caption": "אלתר בן ציון · 45",
+        "translation": "Family archive photograph — אלתר בן ציון · 45",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_87e7bfa6c629",
+        "published": true,
+        "status": "documented",
+        "sha256": "e08022d5aff8c566df9861524c44c004331abe01d6aa4ee4083ff69335db19ea",
+        "filename": "original.webp",
+        "caption": "רחל קולצ׳מירו · 44",
+        "translation": "Family archive photograph — רחל קולצ׳מירו · 44",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_97352e28a0d0",
+        "published": true,
+        "status": "documented",
+        "sha256": "c9086c764359eb7ce97f869e6c9dd99d8d83aeb2a8d97b8530b4ce44138795fc",
+        "filename": "original.webp",
+        "caption": "התניא של דבורה לאה · 49",
+        "translation": "Family archive photograph — התניא של דבורה לאה · 49",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_ab83afe3c181",
+        "published": true,
+        "status": "documented",
+        "sha256": "81a7a5fbc0a7562966ab09a3fff80b9e6756fb12ceaf9def8b68ab36180e2944",
+        "filename": "original.webp",
+        "caption": "סימא צירל בקרמן · 45",
+        "translation": "Family archive photograph — סימא צירל בקרמן · 45",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_bd0cde9df03f",
+        "published": true,
+        "status": "documented",
+        "sha256": "a0db1b27364b1cc50e435c18e8c03911064c2b11be3a5cc20cef814358d6d1aa",
+        "filename": "original.webp",
+        "caption": "רחל, שנייה מימין, עם אחיותיה וגיסתה · 43",
+        "translation": "Family archive photograph — רחל, שנייה מימין, עם אחיותיה וגיסתה · 43",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_cb5cac957a9b",
+        "published": true,
+        "status": "documented",
+        "sha256": "aec262ac7423452d368092b2296e939f55c6ed5d25bb0d1f4d8d051fa258ebb5",
+        "filename": "original.webp",
+        "caption": "יהושע ורוז דלוון · 44",
+        "translation": "Family archive photograph — יהושע ורוז דלוון · 44",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_ec26736ededf",
+        "published": true,
+        "status": "documented",
+        "sha256": "d017216c63f7a9bc3cb93c1d425bfa36efa4633ade5bf5653688ab6af192515e",
+        "filename": "original.webp",
+        "caption": "רוז, שושנה רייזל · 44",
+        "translation": "Family archive photograph — רוז, שושנה רייזל · 44",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_f0b8d36be122",
+        "published": true,
+        "status": "documented",
+        "sha256": "ec4b65ff5e37f8447c61ca9238eb9a1ad26c8bf1068093bca652b49f563c7dbe",
+        "filename": "original.webp",
+        "caption": "אלעזר מרדכי ורחל בחתונתם · 42",
+        "translation": "Family archive photograph — אלעזר מרדכי ורחל בחתונתם · 42",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
+        "id": "family-photo-img_f6e3664f0aff",
+        "published": true,
+        "status": "documented",
+        "sha256": "44dd377577066631411bbf20fda21765219e8d118823311641301ed27466ac45",
+        "filename": "original.webp",
+        "caption": "דבורה לאה ויוסף יצחק · 42",
+        "translation": "Family archive photograph — דבורה לאה ויוסף יצחק · 42",
+        "people": [
+          "s"
+        ],
+        "kind": "photo"
+      },
+      {
         "id": "portrait-av-1",
         "published": true,
         "sources": [
@@ -31784,6 +32080,84 @@
         "translation": "Esther Dalven — Interview with Esther, my aunt",
         "people": [
           "est"
+        ],
+        "kind": "portrait"
+      },
+      {
+        "id": "portrait-html-a",
+        "published": true,
+        "status": "documented",
+        "sha256": "776811f37e3df3bf04cc8ed32fa4825e6e243da2918997733ef0989bd0a869b1",
+        "filename": "original.webp",
+        "caption": "פריידל",
+        "translation": "Family portrait (a)",
+        "people": [
+          "a"
+        ],
+        "kind": "portrait"
+      },
+      {
+        "id": "portrait-html-f",
+        "published": true,
+        "status": "documented",
+        "sha256": "77b935c402229bfff8d86c1151683d61aad26c7f312b47c437fb37a38a8598c0",
+        "filename": "original.webp",
+        "caption": "אפריים",
+        "translation": "Family portrait (f)",
+        "people": [
+          "f"
+        ],
+        "kind": "portrait"
+      },
+      {
+        "id": "portrait-html-haya",
+        "published": true,
+        "status": "documented",
+        "sha256": "111f2ee89afedea522d96226636961290d3f44c751ce33471a9d87c7e36b92f2",
+        "filename": "original.webp",
+        "caption": "חיהלה",
+        "translation": "Family portrait (haya)",
+        "people": [
+          "haya"
+        ],
+        "kind": "portrait"
+      },
+      {
+        "id": "portrait-html-kal",
+        "published": true,
+        "status": "documented",
+        "sha256": "084015925f7bea7b586e1f31e58a57970cd67ecf45d5bc81d93d514db7a99e78",
+        "filename": "original.webp",
+        "caption": "קלמן",
+        "translation": "Family portrait (kal)",
+        "people": [
+          "kal"
+        ],
+        "kind": "portrait"
+      },
+      {
+        "id": "portrait-html-s",
+        "published": true,
+        "status": "documented",
+        "sha256": "ac6247684bf4a01de8864293a97c9f137177bab446c7a9a072662478968d7973",
+        "filename": "original.webp",
+        "caption": "שניאור",
+        "translation": "Family portrait (s)",
+        "people": [
+          "s"
+        ],
+        "kind": "portrait"
+      },
+      {
+        "id": "portrait-html-tzvi",
+        "published": true,
+        "status": "documented",
+        "sha256": "9561853664c71b02a5e4e24e605ff8b805f633a2e590c5af536a812bebb2d46a",
+        "filename": "original.webp",
+        "caption": "צבי",
+        "translation": "Family portrait (tzvi)",
+        "people": [
+          "tzvi"
         ],
         "kind": "portrait"
       },
@@ -32170,6 +32544,695 @@
           "yk"
         ],
         "kind": "portrait"
+      },
+      {
+        "id": "roots-booklet-p01",
+        "published": true,
+        "status": "documented",
+        "sha256": "82993f35bf1a6ca5dd05aab005b45811c44246c4e3c8f5625693f9d0607dc1f2",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 1",
+        "translation": "Family Roots Booklet — Page 1",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p02",
+        "published": true,
+        "status": "documented",
+        "sha256": "3e74a6574895998676fc8775d58bcac2af9e7059d97e633c3286e8ac51bcd952",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 2",
+        "translation": "Family Roots Booklet — Page 2",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p03",
+        "published": true,
+        "status": "documented",
+        "sha256": "9e0eb2d7aed0ba7cc72e98de47eb839d011286837b3fb57599676e1a84f2fe59",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 3",
+        "translation": "Family Roots Booklet — Page 3",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p04",
+        "published": true,
+        "status": "documented",
+        "sha256": "c1870cadfa1db3e20ec5b86d54d1d2518f1d68c745514e358e84a1c8455db91d",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 4",
+        "translation": "Family Roots Booklet — Page 4",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p05",
+        "published": true,
+        "status": "documented",
+        "sha256": "e16670718e85532b71534bf3cfb72f4342271f38a168834d24407071b5b8c4ed",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 5",
+        "translation": "Family Roots Booklet — Page 5",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p06",
+        "published": true,
+        "status": "documented",
+        "sha256": "d0341f600a86454de328206055167b9bfba987988f3592ef951d07f26d46feb3",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 6",
+        "translation": "Family Roots Booklet — Page 6",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p07",
+        "published": true,
+        "status": "documented",
+        "sha256": "f951f964a8383174c45959e3523364f50e9ec62d155932489d380505e35aa75d",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 7",
+        "translation": "Family Roots Booklet — Page 7",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p08",
+        "published": true,
+        "status": "documented",
+        "sha256": "6704b897e164026e053c94154c1c319d16c46a54624b8b777cbb53bab809e38b",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 8",
+        "translation": "Family Roots Booklet — Page 8",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p09",
+        "published": true,
+        "status": "documented",
+        "sha256": "ee41e3136e38a73d1e5dea312644248c204669fc002f85972875d52041d13251",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 9",
+        "translation": "Family Roots Booklet — Page 9",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p10",
+        "published": true,
+        "status": "documented",
+        "sha256": "2592ff507c68ee4e34ab3296f5e82fc8197b89276085603c0cbfbce891e2799a",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 10",
+        "translation": "Family Roots Booklet — Page 10",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p11",
+        "published": true,
+        "status": "documented",
+        "sha256": "cfcc310111da728331be1c6789ea64c9b9ca047cdb03f38fb0ac433781fe9a17",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 11",
+        "translation": "Family Roots Booklet — Page 11",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p12",
+        "published": true,
+        "status": "documented",
+        "sha256": "4fc40b0635f43e2a8c8d9256163c0d379d52706dfeee1592a980899d5255232d",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 12",
+        "translation": "Family Roots Booklet — Page 12",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p13",
+        "published": true,
+        "status": "documented",
+        "sha256": "8aeafa2b6c6aaf644daee6837d7fe20b6483fa48605b63130518a91d5c48d2ce",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 13",
+        "translation": "Family Roots Booklet — Page 13",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p14",
+        "published": true,
+        "status": "documented",
+        "sha256": "c715ca652fd95ac188f7afe830c9eb05d63202bff992ee25a685f2d673630394",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 14",
+        "translation": "Family Roots Booklet — Page 14",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p15",
+        "published": true,
+        "status": "documented",
+        "sha256": "5154f0897681f2f6c9ac1f8a61f423fbc2a20e163f342d1fc2b62e83dce7f65d",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 15",
+        "translation": "Family Roots Booklet — Page 15",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p16",
+        "published": true,
+        "status": "documented",
+        "sha256": "9454883ecb204d07a7dbb13d79426d6922aee10f928da867fce87b8f4d0e2025",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 16",
+        "translation": "Family Roots Booklet — Page 16",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p17",
+        "published": true,
+        "status": "documented",
+        "sha256": "5cfa1cb8a961f20ffdeca423185247a9c964ad41028ff50eadc60f8c2ffb7227",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 17",
+        "translation": "Family Roots Booklet — Page 17",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p18",
+        "published": true,
+        "status": "documented",
+        "sha256": "19a3664255a52f5637ab2240ecbef4c5f666058abf5e6b8ef40a098e07b77ceb",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 18",
+        "translation": "Family Roots Booklet — Page 18",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p19",
+        "published": true,
+        "status": "documented",
+        "sha256": "01eb5ee7d640274cb0ca1966ec63eee6bf9beb866519270bcfbe29016499fe9d",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 19",
+        "translation": "Family Roots Booklet — Page 19",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p20",
+        "published": true,
+        "status": "documented",
+        "sha256": "67cbc5e47c4fd02e7bc0d480201f135bd4f481e1e49df6d8758cb82c8b0ab37a",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 20",
+        "translation": "Family Roots Booklet — Page 20",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p21",
+        "published": true,
+        "status": "documented",
+        "sha256": "44a4a9081817cee2543f4da06896e0962dd0cdfc3985f0f7b35d31484e6bb476",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 21",
+        "translation": "Family Roots Booklet — Page 21",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p22",
+        "published": true,
+        "status": "documented",
+        "sha256": "de45abd656b74023cfb582cab07f1a142f6ba51eceeed0b98f7e5c7339d8da81",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 22",
+        "translation": "Family Roots Booklet — Page 22",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p23",
+        "published": true,
+        "status": "documented",
+        "sha256": "3113ad6a7e439f1d842d411e0613521f50dec9ae95a38cc1f6aa07e1747fa0c3",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 23",
+        "translation": "Family Roots Booklet — Page 23",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p24",
+        "published": true,
+        "status": "documented",
+        "sha256": "885572a7f2f082fd6e1965b2b1f3d40321ae16df8b0ca8cdb61c873e07364c28",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 24",
+        "translation": "Family Roots Booklet — Page 24",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p25",
+        "published": true,
+        "status": "documented",
+        "sha256": "8f778509f808392f31612a73f293393d676e4a5f7bbe728a7cf829680b0d1ead",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 25",
+        "translation": "Family Roots Booklet — Page 25",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p26",
+        "published": true,
+        "status": "documented",
+        "sha256": "376a18ed55f5aa771157a232f37acb4c05da93a4778e81a060181d81e94b027d",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 26",
+        "translation": "Family Roots Booklet — Page 26",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p27",
+        "published": true,
+        "status": "documented",
+        "sha256": "4a2c6d01781ec1328b1e2117d88934ef03baad3dbf13a527c946a233cd7f4d3e",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 27",
+        "translation": "Family Roots Booklet — Page 27",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p28",
+        "published": true,
+        "status": "documented",
+        "sha256": "d5fb3b8ef8bdf9d67670ea414a5e9b6dc8a037b3042df500bbd07011fd3e0000",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 28",
+        "translation": "Family Roots Booklet — Page 28",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p29",
+        "published": true,
+        "status": "documented",
+        "sha256": "b7a096a92159664a6cb3873c8f90c7993d1f95007388708a895184a7947c25ee",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 29",
+        "translation": "Family Roots Booklet — Page 29",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p30",
+        "published": true,
+        "status": "documented",
+        "sha256": "d557cedebe17dca7c223cd7f93b0aa4b521f4116dcfac58ed30dc6bc626e0e76",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 30",
+        "translation": "Family Roots Booklet — Page 30",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p31",
+        "published": true,
+        "status": "documented",
+        "sha256": "05c4001ee465f5cde7741cffa75289b1bbed0522ccdf301b57e2844d216e745e",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 31",
+        "translation": "Family Roots Booklet — Page 31",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p32",
+        "published": true,
+        "status": "documented",
+        "sha256": "d0f3c354cb8abba3d2091e8815aca4295f69a716aa3a864ccb1e037402656723",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 32",
+        "translation": "Family Roots Booklet — Page 32",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p33",
+        "published": true,
+        "status": "documented",
+        "sha256": "d73db59c3b3fce99dc9a407bba9e66edf23ae97575aa46e12d125aaab0d3989b",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 33",
+        "translation": "Family Roots Booklet — Page 33",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p34",
+        "published": true,
+        "status": "documented",
+        "sha256": "c21346e2f266868ad3a73b8d0fa2f384d7108623236e908c595002deaaca3ae9",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 34",
+        "translation": "Family Roots Booklet — Page 34",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p35",
+        "published": true,
+        "status": "documented",
+        "sha256": "9383210ad71385dcbfa1fa9119bbe3b009a648e18343e68a8e62e1bfd2a4b821",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 35",
+        "translation": "Family Roots Booklet — Page 35",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p36",
+        "published": true,
+        "status": "documented",
+        "sha256": "7a550a4aa6d03da4a6eddd9af0fdf7047799f55ed4f730d23493b44a6e8f06d1",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 36",
+        "translation": "Family Roots Booklet — Page 36",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p37",
+        "published": true,
+        "status": "documented",
+        "sha256": "81fff553206b2c7cc566eea62faac4452127f38584f64f4899f924c0e6841f1f",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 37",
+        "translation": "Family Roots Booklet — Page 37",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p38",
+        "published": true,
+        "status": "documented",
+        "sha256": "eb6c9f8e11e87005aa2fa8c4a77a79a4238fa789fb1f8a0cec8d2659611d84f5",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 38",
+        "translation": "Family Roots Booklet — Page 38",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p39",
+        "published": true,
+        "status": "documented",
+        "sha256": "3b7b587749a57fac0c210d21fea04103f4549daa4c766a2cddc26167e8f695fd",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 39",
+        "translation": "Family Roots Booklet — Page 39",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p40",
+        "published": true,
+        "status": "documented",
+        "sha256": "6cab51642ad81df25f3423622fd96e4e9ab603543cca4593861688c01663cb39",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 40",
+        "translation": "Family Roots Booklet — Page 40",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p41",
+        "published": true,
+        "status": "documented",
+        "sha256": "61b1b0fa06ca776592f92699975ef5e023dba599ea3dc2d22cb765460bd9e147",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 41",
+        "translation": "Family Roots Booklet — Page 41",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p42",
+        "published": true,
+        "status": "documented",
+        "sha256": "02cc7cee24d20dd02bc24c4e67204c6b220bd5e45fcc33cfce13e9a329f57e81",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 42",
+        "translation": "Family Roots Booklet — Page 42",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p43",
+        "published": true,
+        "status": "documented",
+        "sha256": "72a606bcced6a63f883254ee468fe0db523540c4eecc57e62cd158df1a877048",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 43",
+        "translation": "Family Roots Booklet — Page 43",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p44",
+        "published": true,
+        "status": "documented",
+        "sha256": "059faf13dfbcf48b7e0d450b9bce5e50e20ccd7d1c60716fc89a24e39e4bf4ee",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 44",
+        "translation": "Family Roots Booklet — Page 44",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p45",
+        "published": true,
+        "status": "documented",
+        "sha256": "594cac0b4cc39cf2a780cc1e76d4b5b457aee0229fd2a290cc1ef90821c032fc",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 45",
+        "translation": "Family Roots Booklet — Page 45",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p46",
+        "published": true,
+        "status": "documented",
+        "sha256": "78411e7c51cee785359a250d075483899ba2df62f67c0b44e3e8347cc6a382cd",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 46",
+        "translation": "Family Roots Booklet — Page 46",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p47",
+        "published": true,
+        "status": "documented",
+        "sha256": "bf2675294fbb2b3deca6251251aa72ecc5cf9fe3249048d4dba62d56bebacf26",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 47",
+        "translation": "Family Roots Booklet — Page 47",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p48",
+        "published": true,
+        "status": "documented",
+        "sha256": "d44d0934ad582227a07c630fb7d647566d434d51c4fc06633890be19cf457531",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 48",
+        "translation": "Family Roots Booklet — Page 48",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p49",
+        "published": true,
+        "status": "documented",
+        "sha256": "b3550de7986cd1324fef206a57bae43132d2e8bee5525140d3b536bce2b34d79",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 49",
+        "translation": "Family Roots Booklet — Page 49",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p50",
+        "published": true,
+        "status": "documented",
+        "sha256": "2508665fa3d3115032bbf46d52900257570523bdd85c5803b5f5def52ffde60d",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 50",
+        "translation": "Family Roots Booklet — Page 50",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p51",
+        "published": true,
+        "status": "documented",
+        "sha256": "76a0f1540ab59da00831d6bb89c0eb5fe66e11a3ba3b0b7b04a620221ede5d1b",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 51",
+        "translation": "Family Roots Booklet — Page 51",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p52",
+        "published": true,
+        "status": "documented",
+        "sha256": "50f828622dec8334154c0e4460c9276ba4b52745c14d0a769f5c70710376e2bf",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 52",
+        "translation": "Family Roots Booklet — Page 52",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "roots-booklet-p53",
+        "published": true,
+        "status": "documented",
+        "sha256": "8f667652f1219df5dde783896466dc30c9dd6e31f1940d891d049fbb3b98e073",
+        "filename": "original.webp",
+        "caption": "עבודת שורשים משפחתית — עמוד 53",
+        "translation": "Family Roots Booklet — Page 53",
+        "people": [
+          "s"
+        ],
+        "kind": "document"
       }
     ],
     "sources": [
@@ -43435,6 +44498,24 @@
         ],
         "text": "פרק #274: מועמדת מובילה לבכורה מצה (#14655), זקני טורצקי ולייקין בניו יורק, ושורשי בלומנקרנץ בקודן (פולין)\n\nבסבב המחקר הנוכחי נפתחו חמישה כיווני עומק חדשים בדורות −6 עד −8:\n\n1. ענף יואנינה–מצה: במפתח הפטירות של ניו יורק אותרה Becky Matza (מנהטן 11.7.1938 #14655, גיל 86, ילידת ~1852) — מועמדת ישירה ומובילה לבכורה (בקולה) מצה לבית בקולה, אמה של ספרנצה (אשת אליאס קולחמירו `c9`)! לצידה אותר Aaron C. Matza בברונקס (1937 #10125, גיל 75).\n\n2. ענף שאצק/מינסק (טורצקי ולייקין): אותרו Ike Turetzky (ברונקס 1943 #9673, גיל 91, יליד ~1852) ו־Samuel Toretzky (ברוקלין 1929 #15299, גיל 71) ממשפחתה של גאסי טורצקי־סנטר, וכן Frieda Leikin (מנהטן 1934 #8053, גיל 82, ילידת ~1852) — בת דורה המדויקת של זלדה לייקין (אשת וולף סטרונגין).\n\n3. ענף פולין (בלומנקרנץ): מפתחות JRI-Poland ו־JewishGen ממקמים את שורשי משפחת בלומנקרנץ בעיירות קודן (Kodeń) וסלווטיצ׳ה — 15 ק״מ בלבד מפיצ׳אץ׳ ולומאז׳ (החל מאייזיק בלומנקרנץ ושרה הילברט בסוף המאה ה־18/תחילת ה־19, וישעיהו בלומנקרנץ בספר היזכור של ביאלה פודלסקה).\n\n4. ענף פומפן (ראף/רפאלוביץ׳): תועד באילנות WikiTree ענף מקביל של Shmerel Chaim & Gena (Grunt) Rafalovich מפומפן — נשמר בנפרד (ללא מיזוג עם שמערעל והנה קאייט) עד לבדיקת רישומי LVIA המקוריים.\n\n[[EN]]\nChapter #274: Prime Candidate for Bechole Matza (#14655), Turetzky & Leikin Elders, and Blumenkranz Roots in Kodeń (Poland)\n\nThis research round opened five new Gen -6 to -8 leads:\n\n1. Ioannina–Matza branch: NYC Open Data surfaced Becky Matza (Manhattan Jul 11, 1938 #14655, age 86, b. ~1852) — a prime direct candidate for Bechole (Bakola) Matza, mother of Speranza (wife of Elias Colchamiro)! Also found Aaron C. Matza in the Bronx (1937 #10125, age 75).\n\n2. Shatsk/Minsk branch (Turetzky & Leikin): Located Ike Turetzky (Bronx 1943 #9673, age 91, b. ~1852) and Samuel Toretzky (Brooklyn 1929 #15299, age 71) in Gussie Turetzky-Senter's cluster, plus Frieda Leikin (Manhattan 1934 #8053, age 82, b. ~1852), exact cohort of Zelda Leikin (wife of Wolff Strongin).\n\n3. Poland (Blumenkrantz): JRI-Poland and JewishGen trace Blumenkranz roots to Kodeń and Sławatycze (just 15 km from Piszczac and Łomazy), back to Ayzk Blumenkranz & Sura Hilbert (c. 1800), plus Yeshayahu Blumenkrantz in Sefer Biała Podlaska.\n\n4. Pumpėnai (Rafalovich): Logged parallel WikiTree lineage of Shmerel Chaim & Gena (Grunt) Rafalovich of Pumpėnai — kept strictly separate from Smerelis & Hene Kayet pending LVIA vital records.",
         "by": "מחקר משפחתי (יומן המחקר) [[EN]] Family Research Log"
+      },
+      {
+        "id": "blog-275",
+        "published": true,
+        "sources": [
+          "src-nyc-opendata-797j-9xvg-r127"
+        ],
+        "status": "documented",
+        "kind": "research",
+        "people": [
+          "s",
+          "joshuachenkin128",
+          "idagurian128",
+          "malkesenter",
+          "jensculler"
+        ],
+        "text": "פרק #275: השלמת 100% מהתעודות, התמונות ועבודת השורשים באתר (369 קבצי מדיה!) + זקני צ׳נקין וגוריאן\n\nהשלמנו ביקורת מלאה של כל הקבצים המקוריים: הוטמעו באתר כל 27 תעודות הפטירה המקוריות מתיקיית Downloads, וכן כל 78 התמונות ועמודי עבודת השורשים המקורית שנותרו מארכיון dalven-raff — כך ש־100% מכל תעודה, דיוקן ומסמך שאי פעם נאספו נמצאים כעת באתר המאוחד וחתומים ב־SHA-256 (369 קבצי מדיה בסך הכול).\n\nבמקביל, בסריקת NYC Open Data אותרו שני מועמדי דור −6 נוספים: יהושע צ׳נקין (ברונקס 1938 #2218, גיל 93, יליד ~1845 — ענף סמואל צ׳נקין ומולי סנטר) ואיידה גוריאן (ברוקלין 1924 #19447, גיל 74 — ענף קרוליין גוריאן־סולר).\n\n[[EN]]\nChapter #275: 100% Archive Completeness — All 369 Certificates, Portraits & Roots Booklet Pages Embedded + Chenkin & Gurian Elders\n\nCompleted a full media audit: all 27 remaining NYC vital certificate PDFs from Downloads plus all 78 remaining family portraits and Roots Booklet pages from the original archive are now embedded and SHA-256 sealed in our unified site (369 total media assets).\n\nMeanwhile, NYC Open Data surfaced two additional Gen -6 leads: Joshua Chenkin (Bronx 1938 #2218, age 93, b. ~1845 — Mollie Senter & Samuel Chenkin branch) and Ida Gurian (Brooklyn 1924 #19447, age 74 — Caroline Gurian-Suller branch).",
+        "by": "מחקר משפחתי (יומן המחקר) [[EN]] Family Research Log"
       }
     ],
     "root": "s",
@@ -43802,6 +44883,25 @@
     "doc-v98_unknown_group2",
     "doc-v98_unknown_wedding",
     "doc-witness41",
+    "family-photo-img_24f096ca2361",
+    "family-photo-img_30b6900a74be",
+    "family-photo-img_3b25cac7b727",
+    "family-photo-img_4d9cf66942e3",
+    "family-photo-img_4df22541079b",
+    "family-photo-img_505c30d83759",
+    "family-photo-img_576c33ba9d17",
+    "family-photo-img_6606cc9c2100",
+    "family-photo-img_6e2a7c9555d9",
+    "family-photo-img_7a280d55f95e",
+    "family-photo-img_81baf55eb58f",
+    "family-photo-img_87e7bfa6c629",
+    "family-photo-img_97352e28a0d0",
+    "family-photo-img_ab83afe3c181",
+    "family-photo-img_bd0cde9df03f",
+    "family-photo-img_cb5cac957a9b",
+    "family-photo-img_ec26736ededf",
+    "family-photo-img_f0b8d36be122",
+    "family-photo-img_f6e3664f0aff",
     "portrait-av-1",
     "portrait-b9-1",
     "portrait-c1-1",
@@ -43819,6 +44919,12 @@
     "portrait-dev-1",
     "portrait-elk-1",
     "portrait-est-1",
+    "portrait-html-a",
+    "portrait-html-f",
+    "portrait-html-haya",
+    "portrait-html-kal",
+    "portrait-html-s",
+    "portrait-html-tzvi",
     "portrait-ik-1",
     "portrait-is-1",
     "portrait-lib-1",
@@ -43842,7 +44948,60 @@
     "portrait-w5-2",
     "portrait-w7-1",
     "portrait-w8-1",
-    "portrait-yk-1"
+    "portrait-yk-1",
+    "roots-booklet-p01",
+    "roots-booklet-p02",
+    "roots-booklet-p03",
+    "roots-booklet-p04",
+    "roots-booklet-p05",
+    "roots-booklet-p06",
+    "roots-booklet-p07",
+    "roots-booklet-p08",
+    "roots-booklet-p09",
+    "roots-booklet-p10",
+    "roots-booklet-p11",
+    "roots-booklet-p12",
+    "roots-booklet-p13",
+    "roots-booklet-p14",
+    "roots-booklet-p15",
+    "roots-booklet-p16",
+    "roots-booklet-p17",
+    "roots-booklet-p18",
+    "roots-booklet-p19",
+    "roots-booklet-p20",
+    "roots-booklet-p21",
+    "roots-booklet-p22",
+    "roots-booklet-p23",
+    "roots-booklet-p24",
+    "roots-booklet-p25",
+    "roots-booklet-p26",
+    "roots-booklet-p27",
+    "roots-booklet-p28",
+    "roots-booklet-p29",
+    "roots-booklet-p30",
+    "roots-booklet-p31",
+    "roots-booklet-p32",
+    "roots-booklet-p33",
+    "roots-booklet-p34",
+    "roots-booklet-p35",
+    "roots-booklet-p36",
+    "roots-booklet-p37",
+    "roots-booklet-p38",
+    "roots-booklet-p39",
+    "roots-booklet-p40",
+    "roots-booklet-p41",
+    "roots-booklet-p42",
+    "roots-booklet-p43",
+    "roots-booklet-p44",
+    "roots-booklet-p45",
+    "roots-booklet-p46",
+    "roots-booklet-p47",
+    "roots-booklet-p48",
+    "roots-booklet-p49",
+    "roots-booklet-p50",
+    "roots-booklet-p51",
+    "roots-booklet-p52",
+    "roots-booklet-p53"
   ],
   "site": {
     "start": "Tree",
