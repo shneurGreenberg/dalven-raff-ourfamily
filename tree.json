@@ -7025,8 +7025,8 @@
         "sources": [
           "src-lvia-1817-1-223-rafalovicius-r139"
         ],
-        "status": "documented",
-        "name": "כתריאל רפאלוביץ׳ (פומפן/ליטא, ~1822)",
+        "status": "possible",
+        "name": "כתריאל רפאלוביץ׳ (פומפן, ~1895–?) ?",
         "aliases": [
           "Kasriel Rafalovicius",
           "Kasriel Rafalovich",
@@ -7034,15 +7034,15 @@
         ],
         "names": [
           {
-            "value": "Kasriel Rafalovicius / Rafalovich (Pumpėnai, Lithuania, c. 1822)",
+            "value": "Kasriel Rafalovicius (Pumpėnai, c. 1895–?) ?",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
-        "born": "c. 1822",
+        "born": "c. 1895",
         "life": "deceased",
-        "summary": "דור −6 (אב ישיר מאומת בענף ראף!) · אביו של שמערעל רפאלוביץ׳ (`smr`, ~1850–17.9.1932, גגוברסט/פומפן) וסבו של מאיר ראף (`mey`, 1884–1949)! שמו המלא `Kasriel` מתועד ישירות ברישום הפטירה המקורי של בנו בארכיון ההיסטורי הממלכתי של ליטא (`LVIA/1817/1/223`, פנקס הפטירות היהודי של פסוואליס/פומפן, ספטמבר 1932, גיל 82), לצד רעייתו טויבע לבית קרמר (`Taube Kremeraite`).\n\n[[EN]]\nGen -6 (Direct Verified Raff Ancestor!) · Father of Smerelis Rafalovicius (`smr`, c. 1850–Sep 17, 1932, Gegobrast/Pumpėnai) and grandfather of Meyer Raff (`mey`, 1884–1949)! Recorded directly in his son's primary death register entry at the Lithuanian State Historical Archives (`LVIA/1817/1/223`, Pasvalys/Pumpėnai Jewish Death Register, Sept. 1932, age 82) alongside wife Taube née Kremeraite (Kremer)."
+        "summary": "תיקון GPS (ביקורת LVIA 1817/1/223): באותו פנקס פטירות של פסוואליס/פומפן מופיעים שני רישומים של Smerelis Rafalovicius — הזקן (#146/147, 17.9.1932, גיל 82 = `smr` שלנו!) והתינוק (#231, 30.10.1937, בן 6 שבועות, בן כתריאל וטויבע לבית קרמר). לכן כתריאל הוא ככל הנראה **בנו** של שמערעל (אחיו של מאיר ראף) שקרא לבנו ע״ש אביו שנפטר ב־1932 — ולא אביו!\n\n[[EN]]\nGPS Correction (LVIA 1817/1/223 Audit): The Pasvalys/Pumpėnai death register has two Smerelis Rafalovicius entries — the elder (#146/147, Sep 17, 1932, age 82 = our `smr`) and the infant (#231, Oct 30, 1937, age 6 weeks, son of Kasriel & Taube née Kremeraite). Thus Kasriel is likely a **son** of Smerelis (brother of Meyer Raff) who named his 1937 baby after his late father — NOT Smerelis's father!"
       },
       {
         "id": "leibasenter",
@@ -11884,8 +11884,8 @@
         "sources": [
           "src-lvia-1817-1-223-rafalovicius-r139"
         ],
-        "status": "documented",
-        "name": "טויבע רפאלוביץ׳ (לבית קרמר, ליטא, ~1825)",
+        "status": "possible",
+        "name": "טויבע רפאלוביץ׳ (לבית קרמר, פומפן) ?",
         "aliases": [
           "Taube Kremeraite",
           "Taube Kremer",
@@ -11893,15 +11893,15 @@
         ],
         "names": [
           {
-            "value": "Taube Rafalovicius (née Kremeraite / Kremer, Lithuania, c. 1825)",
+            "value": "Taube Rafalovicius (née Kremeraite, Pumpėnai) ?",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
-        "born": "c. 1825",
+        "born": "c. 1900",
         "life": "deceased",
-        "summary": "דור −6 (אם ישירה מאומתת בענף ראף!) · אמו של שמערעל רפאלוביץ׳ (`smr`, ~1850–17.9.1932, גגוברסט/פומפן) וסבתו של מאיר ראף (`mey`, 1884–1949)! שמה ושם נעוריה `Taube Kremeraite` (קרמר) מתועדים ישירות ברישום הפטירה המקורי של בנה בארכיון ההיסטורי הממלכתי של ליטא (`LVIA/1817/1/223`, ספטמבר 1932).\n\n[[EN]]\nGen -6 (Direct Verified Raff Ancestor!) · Mother of Smerelis Rafalovicius (`smr`, c. 1850–Sep 17, 1932, Gegobrast/Pumpėnai) and grandmother of Meyer Raff (`mey`, 1884–1949)! Her name and maiden surname `Taube Kremeraite` (Kremer) are documented directly in her son's primary death entry at the Lithuanian State Historical Archives (`LVIA/1817/1/223`, Sept. 1932)."
+        "summary": "תיקון GPS (LVIA 1817/1/223 #231): רעיית כתריאל רפאלוביץ׳ ואמו של התינוק שמערעל רפאלוביץ׳ (נפטר 30.10.1937 בפומפן בגיל 6 שבועות, כנראה נכדו של `smr`).\n\n[[EN]]\nGPS Correction (LVIA 1817/1/223 #231): Wife of Kasriel Rafalovicius and mother of infant Smerelis Rafalovicius (d. Oct 30, 1937 in Pumpėnai, age 6 weeks, likely grandson of `smr`)."
       },
       {
         "id": "tz",
@@ -17112,17 +17112,6 @@
         "lineage": "biological"
       },
       {
-        "id": "parent-kasrielrafalovicius139-smr",
-        "published": true,
-        "sources": [
-          "src-lvia-1817-1-223-rafalovicius-r139"
-        ],
-        "status": "documented",
-        "from": "kasrielrafalovicius139",
-        "to": "smr",
-        "kind": "parent"
-      },
-      {
         "id": "parent-leibasenter-hymsenter",
         "published": true,
         "sources": [
@@ -18798,6 +18787,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-smr-kasrielrafalovicius139",
+        "published": true,
+        "sources": [
+          "src-lvia-1817-1-223-rafalovicius-r139"
+        ],
+        "status": "possible",
+        "from": "smr",
+        "to": "kasrielrafalovicius139",
+        "kind": "parent"
+      },
+      {
         "id": "parent-smr-louisrafhalf",
         "published": true,
         "sources": [
@@ -18961,17 +18961,6 @@
         "status": "documented",
         "from": "ster",
         "to": "sophiesouva",
-        "kind": "parent"
-      },
-      {
-        "id": "parent-taubekremeraite139-smr",
-        "published": true,
-        "sources": [
-          "src-lvia-1817-1-223-rafalovicius-r139"
-        ],
-        "status": "documented",
-        "from": "taubekremeraite139",
-        "to": "smr",
         "kind": "parent"
       },
       {
