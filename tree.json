@@ -4158,6 +4158,27 @@
         "summary": "צ׳רלס · ניו יורק וניו ג׳רזי\n\nצ׳רלס גדל בלואר איסט סייד במנהטן בבית דובר יוונית. בבית הספר הציבורי למד באנגלית, ובלימודי היהדות אחר הצהריים לימדו ביידיש. בנו סיפר כמה קשה היה לילד שלא הבין את שפת המורים.\n\n§השם שהתברר בעת כתיבת הכתובה|במשפחה כינו אותו יוסולה. כשנשאל אם שמו יוסף השיב שזה שמו של אחיו. ישראל אף השתמש לזמן מה בשם ״ישראל בן ישי״. בן דוד מבוגר של צ׳רלס סיפר ששניהם נקראו על שם סבם יהושע. גם בכיתוב המשפחתי מתחת לתמונה הוא נקרא יהושע. לא נמצא אישור לשם נוסף אברהם.\n\nצ׳רלס ורוז גידלו את פול ולואיס. עץ המשתמשים מציין לידה בסביבות 1910 ופטירה ב־16 בדצמבר 1975 בפרמוס שבניו ג׳רזי. תאריכים אלו עדיין דורשים אימות עצמאי.\n\nרשומת SSA Death Master File מתעדת את לידתו ב־24 ביוני 1910 ופטירתו בדצמבר 1975. מדריך הטלפון של ברוקלין 1938–1939 מציב את Chas Dalven בכתובת 2172 60th St, ומפקד 1950 המקורי (ED 24-1696, 4.4.1950) מתעד אותו ב־140 Ocean Parkway, Apt 2F כסוכן ציוד משרדי (Stationery supply salesman / jobber) לצד רוז ובנם פול איי (בן 4).\n\nעדכון v35: לפי ארכיון JCC of Paramus / Congregation Beth Tikvah, טקס הנחת אבן הפינה התקיים ב־4.5.1958, ומר וגב׳ צ׳רלס דלוון מופיעים בין החברים המייסדים. אמו אסתר דלוון מונצחת בלוחות היארצייט של בית הכנסת.\n\n[[EN]]\nCharles · New York and New Jersey\n\nעדכון #287 (JCC of Paramus / Congregation Beth Tikvah): 'Mr. & Mrs. Charles Dalven' מתועדים בין חברי ותורמי הקהילה באירוע הנחת אבן הפינה בפארמוס, ניו ג׳רזי.\n[[EN]]\nUpdate #287 (JCC of Paramus / Congregation Beth Tikvah): 'Mr. & Mrs. Charles Dalven' are recorded among community members/contributors in Paramus, NJ."
       },
       {
+        "id": "chaieschnitt141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "possible",
+        "name": "חיה שניט (לבית פייצל, ~1851–1926) ?",
+        "names": [
+          {
+            "value": "Chaie Schnitt (née Feitzel, c. 1851–1926) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1851",
+        "died": "4.8.1926",
+        "life": "deceased",
+        "summary": "דור −6 (אשכול שניט, Washington Cem.) · נולדה ~1851 ברוסיה, נפטרה במנהטן (239 Madison St.) ב־4.8.1926 (#20874) בגיל 75, 22 שנה בארה״ב (~1904). הורים: אריה פייצל וליפשה גיטל כהן.\n\n[[EN]]\nGen -6 (Schnitt Cluster, Washington Cem.) · Born c. 1851 Russia, died Manhattan (239 Madison St.) Aug 4, 1926 (#20874) age 75, 22 yrs in US (~1904). Parents: Aria Feitzel & Lifshe Gittie Cohen."
+      },
+      {
         "id": "chaimleibamlynarski136",
         "published": true,
         "sources": [
@@ -5621,6 +5642,30 @@
         "summary": "דור −3 · ניו יורק · בן מוריס ושרה (מאזה) קולצ׳מירו · נישא ללינדה\n\nבנם של מוריס קולצ׳מירו (c3_morr, בן הרב ליאון וג׳וליה) ושרה לבית מאזה, ואביה של דברה קולצ׳מירו (מכתב דברה מ־7.7.1998 בארכיון colchamiro.net).\n\n[[EN]]\nElliot Colchamiro · s/o Morris & Sarah Colchamiro\n\nSon of Morris (c3_morr) & Sarah (Mazza) Colchamiro, married Linda; father of Debra Colchamiro (colchamiro.net archive, 7 Jul 1998)."
       },
       {
+        "id": "emilagherson141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "possible",
+        "name": "אמילה גרשון דלוון (יוון/טורקיה, ~1840) ?",
+        "aliases": [
+          "Emila Gherson",
+          "Emila Gershon"
+        ],
+        "names": [
+          {
+            "value": "Emila Gherson Dalven (Greece/Turkey, c. 1840) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1840",
+        "life": "deceased",
+        "summary": "דור −5 (פריצת דרך בענף דלוון! רעיית יוסף דלוון `josdalven` ואמו האפשרית של ישראל דלוון `old`!) · מתועדת במפורש בתעודת הפטירה המקורית של מוריס ג׳. דלוון (יליד 18.7.1865 טורקיה, #7498 מנהטן 1927, Mt. Carmel) לצד אביו `Joseph Dalvan` (טורקיה). שם משפחתה `Gherson` (גרשון) מסביר גם את שמו של האח גרשון דלוון (`#8374`, ~1875)! חוברה למניפה בסימון `possible` (`?`) מעל `old` עד אימות נוסף.\n\n[[EN]]\nGen -5 (Dalven Branch Breakthrough! Wife of Joseph Dalven `josdalven` & possible mother of Israel Dalven `old`!) · Documented directly on the primary death certificate of Maurice J. Dalvan (b. Jul 18, 1865 Turkey, #7498 Manhattan 1927, Mt. Carmel) alongside father Joseph Dalvan (Turkey). Her maiden name `Gherson` (Gershon) also explains why brother Gershon Dalven (`#8374`, c. 1875) bore that exact name! Linked to Shneur's Fan Chart above `old` as `possible` (`?`)."
+      },
+      {
         "id": "emilyfoxraff",
         "published": true,
         "sources": [
@@ -6498,6 +6543,29 @@
         "summary": "דור −6 (מועמד) · אבי הרמן לוסטיגמן (#4833, ברונקס 1931) · נשוי ללאה גולדן (רוסיה)\n\nמפוענח ישירות מתעודת הפטירה המקורית של בנו הרמן לוסטיגמן (21.5.1931 #4833, 1057 Boynton Ave., ברונקס, גיל 54, חייט, קבורה Mt. Zion). אשתו של הרמן, פאני (לבית Vosnitza, #25731), קבורה אף היא ב־Mt. Zion.\n\n[[EN]]\nGen -6 Candidate · Father of Herman Lustigman (#4833, Bronx 1931) · Married to Leah Golden (Russia)\n\nDecoded directly from primary death certificate #4833 (May 21, 1931, 1057 Boynton Ave., Bronx, age 54, tailor, Mt. Zion Cemetery). Herman's widow Fanny (née Vosnitza, #25731, 1939) is also buried at Mt. Zion."
       },
       {
+        "id": "franklustigman141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "possible",
+        "name": "פרנק לוסטיגמן (רוסיה/פולין, ~1850) ?",
+        "aliases": [
+          "Frank Lustigman"
+        ],
+        "names": [
+          {
+            "value": "Frank Lustigman (Russia/Poland, c. 1850) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1850",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד מוביל לזהות `lust0` — אב משפחת לוסטיגמן!) · אביו של הרמן לוסטיגמן (1877–1931, #4833 ברונקס, Mt. Zion), לצד רעייתו לאה גולדן. נשמר בנפרד מ־`lust0` עד הצלבה מול רישומי לוסטיגמן בפולין.\n\n[[EN]]\nGen -6 (Top Candidate for `lust0`, Lustigman patriarch!) · Father of Herman Lustigman (1877–1931, #4833 Bronx, Mt. Zion), with wife Leah Golden. Kept separate from `lust0` pending Polish civil registry cross-check."
+      },
+      {
         "id": "freddubin",
         "published": true,
         "sources": [
@@ -7315,7 +7383,8 @@
         "id": "harrischait136",
         "published": true,
         "sources": [
-          "src-wikitree-litvaksig-nycod-r136"
+          "src-wikitree-litvaksig-nycod-r136",
+          "src-nyc-primary-certs-visual-audit-r141"
         ],
         "status": "possible",
         "name": "האריס חייט (~1844–1909) ?",
@@ -7333,7 +7402,7 @@
         "born": "c. 1844",
         "died": "3.4.1909",
         "life": "deceased",
-        "summary": "דור −6 (מועמד/ת ענף חאייט/קאייט) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Kings #6459 (age 65). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Chayet/Kayet Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Kings #6459 (age 65). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
+        "summary": "דור −6 (אשכול חאייט/קאייט) · נולד ~1844 ברוסיה, חייט, נשוי, 22 שנה בניו יורק (~1887), נפטר בברוקלין (402 Nostrand Ave.) ב־3.4.1909 (#6459) בגיל 65. אביו: מאיר חייט (`Meyer Chait`, ~1815, רוסיה).\n\n[[EN]]\nGen -6 (Chayet/Kayet Cluster) · Born c. 1844 Russia, tailor, married, 22 yrs in NYC (~1887), died Brooklyn (402 Nostrand Ave.) Apr 3, 1909 (#6459) age 65. Father: Meyer Chait (c. 1815, Russia)."
       },
       {
         "id": "harryraff134",
@@ -7587,10 +7656,11 @@
         "id": "hermanlustigman140",
         "published": true,
         "sources": [
-          "src-gegabrasta-preveza-paramus-nycod-r140"
+          "src-gegabrasta-preveza-paramus-nycod-r140",
+          "src-nyc-primary-certs-visual-audit-r141"
         ],
         "status": "possible",
-        "name": "הרמן (הרשל?) לוסטיגמן (~1877–1931) ?",
+        "name": "הרמן (הרשל?) לוסטיגמן (~1877–21.5.1931) ?",
         "aliases": [
           "Herman Lustigman",
           "Hershel Lustigman"
@@ -7604,9 +7674,9 @@
           }
         ],
         "born": "c. 1877",
-        "died": "31.5.1931",
+        "died": "21.5.1931",
         "life": "deceased",
-        "summary": "דור −5 (מועמד מוביל לאחיו של יצחק לוסטיגמן `yitzlust` — הרשל בן `lust0`!) · נפטר בברונקס ב־31.5.1931 (#4833) בגיל 54 (NYC Open Data 797j-9xvg). אחת מ־4 רשומות `Lustigman` בלבד בכל ניו יורק (1866–1949), והיחידה שטרם הורדה — צפויה לחשוף סוף־סוף את שמו הפרטי של `lust0` (דור −6 בענף גרינברג–לוסטיגמן)!\n\n[[EN]]\nGen -5 (Top Candidate for Yitzchak Lustigman's brother Hershel, s/o `lust0`!) · Died in the Bronx May 31, 1931 (#4833) at age 54 (NYC Open Data 797j-9xvg). One of only 4 exact `Lustigman` deaths in all of NYC (1866–1949), and the only one not yet downloaded — expected to finally reveal the given name of `lust0` (Gen -6 on the Greenberg–Lustigman line)!"
+        "summary": "דור −5 (ענף לוסטיגמן בברונקס · Mt. Zion Cemetery) · נפטר בברונקס (1057 Boynton Ave.) ב־21.5.1931 (#4833) בגיל 54 (יליד ~1877, רוסיה/פולין). חייט (30 שנות ותק), נשוי, 27 שנה בניו יורק (~1904), קבור ב־Mt. Zion (Riverside Memorial Chapel). הוריו בתעודה המקורית: פרנק (אפרים/פייבל?) לוסטיגמן (`Frank Lustigman`, רוסיה) ולאה גולדן (`Leah Golden`, רוסיה — להשוואה מול שם נכדת `lust0`, פריידל לאה `fraidellust`!).\n\n[[EN]]\nGen -5 (Bronx Lustigman Branch · Mt. Zion Cemetery) · Died in the Bronx (1057 Boynton Ave.) May 21, 1931 (#4833) at age 54 (b. c. 1877, Russia/Poland). Tailor (30 yrs), married, 27 yrs in NYC (~1904), buried at Mt. Zion (Riverside Memorial Chapel). Parents on primary certificate: Frank Lustigman (Russia) & Leah Golden (Russia — compare `lust0`'s granddaughter Fraidel Leah `fraidellust`!)."
       },
       {
         "id": "hermanraff130",
@@ -9460,6 +9530,29 @@
         "summary": "דור אפשרי נוסף בפולין\n\nהשם וואלף מופיע כהצעה לאביו של חיים במחקר יוחסין. אין תאריך, מקום לידה או מקור ראשוני שנבדק.\n\n[[EN]]\nPossible earlier generation in Poland\n\nWolf is proposed as the father of Chaim in a genealogy. No date, birthplace or primary record has been verified."
       },
       {
+        "id": "leahgolden141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "possible",
+        "name": "לאה גולדן לוסטיגמן (רוסיה/פולין, ~1852) ?",
+        "aliases": [
+          "Leah Golden"
+        ],
+        "names": [
+          {
+            "value": "Leah Golden Lustigman (Russia/Poland, c. 1852) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1852",
+        "life": "deceased",
+        "summary": "דור −6 (ענף לוסטיגמן) · רעיית פרנק לוסטיגמן ואמו של הרמן לוסטיגמן (#4833, ברונקס 1931).\n\n[[EN]]\nGen -6 (Lustigman Branch) · Wife of Frank Lustigman and mother of Herman Lustigman (#4833, Bronx 1931)."
+      },
+      {
         "id": "leibasenter",
         "published": true,
         "sources": [
@@ -9759,6 +9852,27 @@
         "summary": "אחיו הצעיר של ישראל · ארצות הברית\n\nישראל זכר איך ביקש שוב ושוב מאמו אח קטן. כעבור כשש שנים שבהן היה בן יחיד הגיע לואיס. לימים טקס סיום התיכון של לואיס היה הסיבה הגלויה לטיסתו של ישראל לפגישה עם חב״ד.\n\nאסתר סיפרה שפגשה בבוסטון את אחיו של אביה ואת בניו. מהביקור לבדו אי אפשר לקבוע מקום מגורים קבוע. שניאור אישר שלואיס חי בארצות הברית.\n\n[[EN]]\nIsrael’s younger brother · USA\n\nIsrael said he repeatedly asked for a little brother. Louis arrived after about six years. Esther remembered meeting her paternal uncle and his family in Boston."
       },
       {
+        "id": "louisisaacschnitt141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "possible",
+        "name": "לואיס יצחק שניט (~1857–1937) ?",
+        "names": [
+          {
+            "value": "Louis Isaac Schnitt (c. 1857–1937) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1857",
+        "died": "6.4.1937",
+        "life": "deceased",
+        "summary": "דור −6 (אשכול שניט, Washington Cem.) · נולד ~1857 ברוסיה, קצב בגמלאות, אלמן רבקה שניט, נפטר בברוקלין (1599 Lincoln Pl.) ב־6.4.1937 (#8257) בגיל 80. הורים: מרטין סימור שניט ושרה (רוסיה).\n\n[[EN]]\nGen -6 (Schnitt Cluster, Washington Cem.) · Born c. 1857 Russia, retired butcher, widower of Rebecca Schnitt, died Brooklyn (1599 Lincoln Pl.) Apr 6, 1937 (#8257) age 80. Parents: Martin Seymour Schnitt & Sarah (Russia)."
+      },
+      {
         "id": "louisnaleboff",
         "published": true,
         "sources": [
@@ -9803,6 +9917,26 @@
         ],
         "life": "unknown",
         "summary": "עדות משפחתית · אלבום ראף\n\nאח למחצה של מאייר לפי עדותה של אתל; לא ידוע איזה הורה משותף.\n\n[[EN]]\nFamily testimony · Raff album\n\nHalf-brother of Meyer per Ethel’s testimony; shared parent unknown."
+      },
+      {
+        "id": "louisschnitt141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "possible",
+        "name": "לואיס שניט (רוסיה, ~1820) ?",
+        "names": [
+          {
+            "value": "Louis Schnitt (Russia, c. 1820) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1820",
+        "life": "deceased",
+        "summary": "דור −7 (אשכול שניט) · אביו של סיימון שניט (~1850–1930, #22842 מנהטן).\n\n[[EN]]\nGen -7 (Schnitt Cluster) · Father of Simon Schnitt (c. 1850–1930, #22842 Manhattan)."
       },
       {
         "id": "louisweissman137",
@@ -10188,6 +10322,31 @@
         "summary": "מועמד לקשר משפחתי · וולורה · עדות הישרדות ביד ושם\n\nספר יוסף יאקואל מתאר את Mateo, בן יוסף מתתיה, שנולד לפי הספר בשנת 1885 בוולורה. מאגר יד ושם מציג Mateo Matathia מוולורה, ניצול, מתוך רשימת אנשים המתועדים בתיקי חסידי אומות העולם (רשומה 9362032). השם והעיר תואמים, אך רשומת יד ושם אינה מציינת שנת לידה או שמות הורים. אין להניח קשר מוכח לענף מתתיה שלנו.\n\n[[EN]]\nCandidate family connection · Vlora · Yad Vashem survivor record\n\nJosef Jakoel’s book describes Mateo as Josef Matathia’s son, reportedly born in 1885 in Vlora. Yad Vashem records a Mateo Matathia of Vlore as a survivor, from a list of people documented in Righteous among the Nations files (record 9362032). Name and town agree but that record does not provide his parents or birth year. No kinship to our Matathia line is proven."
       },
       {
+        "id": "mauricedalvan141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "documented",
+        "name": "מוריס ג׳. דלוון (18.7.1865–1927)",
+        "aliases": [
+          "Maurice J. Dalvan",
+          "Maurice Dalven"
+        ],
+        "names": [
+          {
+            "value": "Maurice J. Dalvan (1865–1927)",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "18.7.1865",
+        "died": "21.3.1927",
+        "life": "deceased",
+        "summary": "דור −4 (אחיו האפשרי של ישראל דלוון `old` — שניהם בני Joseph Dalven מטורקיה וקבורים ב־Mt. Carmel!) · נולד ב־18.7.1865 בטורקיה (פרבזה/יואנינה העות׳מאנית), נפטר במנהטן (1487 5th Ave.) ב־21.3.1927 (#7498) בגיל 62. רוכל, נשוי, 14 שנה בניו יורק (~1913), קבור ב־Mt. Carmel Cemetery. הוריו בתעודה המקורית: יוסף דלוון (`Joseph Dalvan`, טורקיה) ואמילה גרשון (`Emila Gherson`, טורקיה)!\n\n[[EN]]\nGen -4 (Direct Brother Candidate of Israel Dalven `old` — both sons of Joseph Dalven of Turkey, both buried at Mt. Carmel!) · Born Jul 18, 1865 in Turkey (Ottoman Epirus), died in Manhattan (1487 5th Ave.) Mar 21, 1927 (#7498) at age 62. Peddler, married, 14 yrs in NYC (~1913), buried at Mt. Carmel Cemetery. Parents on primary certificate: Joseph Dalvan (Turkey) & Emila Gherson (Turkey)!"
+      },
+      {
         "id": "max",
         "published": true,
         "sources": [
@@ -10546,6 +10705,26 @@
         "died": "16.2.1949",
         "life": "deceased",
         "summary": "Raff\n\nבן Smerel ו־Hene וכהן לפי העדות. נולד בתחילת שנות ה־1880 באזור קובנה בליטא תחת שלטון רוסי. שם המשפחה נמסר כ־Rafoloviz. הגיע לאמריקה בסביבות 1900 והתגורר בפורט וושינגטון בלונג איילנד. לפי העדות נישא לאנני ב־1907.\n\nפריצת דרך ב־NARA RG 47 NUMIDENT (רשומת בקשת SS-5 מדצמבר 1936 במפתח NUMIDENT, ref 65228017663, AAD dt=3433 rid=4805606): תאריך לידה מדויק 15 במאי 1884, מקום לידה Kovno (קובנה, מקודד ברה״מ), אב Samuel Raff (ייתכן שהשם שימש במקום שמריהו/Smerel; לא הוכח), ואם Mildred (שם נעורים UNKNOWN — מתועד במפורש לצד המסורת המשפחתית Hene מבלי לדרוס אותה).  בנוסף, בקטלוג הארכיון האזורי בקובנה (KRA, LitvakSIG) אותרו מספרי התיקים המדויקים של פומפנאי: רשימת משפחות 1876 (I-215/1/3), רשימת משפחות 1887 (I-215/1/4) וספר הדרכונים 1900 (I-215/1/1).\n\nעדכון v35: בארכיון מכבי האש של פורט וושינגטון (pwfdhistory.com) אותרה מודעה היסטורית: FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET.\n\nאלבום משפחתי (2026): מכתב משנת 1927 מגגוברסט (עמ׳ 5) מזהה במפורש את מאייר כבן שמערעל רופולוביץ׳ ואת אברהם כנכדו. זהו חיזוק ישיר מעבר לעדות בעל פה. כרטיסי הגיוס (עמ׳ 2) מוסרים 17.6.1883 ו־15.5.1883 בקובנה; המצבה (עמ׳ 29) מוסרת 15.5.1884 ופטירה 16.2.1949. מפקד 1910 (עמ׳ 4, 15) מצביע על הגירה ב־1900. לפי האלבום התאזרח עד 1905 בבית משפט במינאולה; יש לאתר תיק מקור. פתח עסק בגדים בפורט וושינגטון סביב 1905, התחתן עם אנני ב־2.6.1907 (מפתח מס׳ 10533, עמ׳ 14), ובנה חנות ב־284 Main St סביב 1908. היה מזכיר האגודה העברית ב־1916 (עמ׳ 22), ובני הזוג עברו לקווינס ב־1940 וייסדו/סייעו לייסד את שערי תפילה בפלאשינג לפי האלבום (עמ׳ 26).\n\n[[EN]]\nThe Port Washington Public Library guide to the Charles Wysong collection lists Meyer Raff among payment receipts, box 3, folder 15, pp. 10–11. The folder covers 1905–1924. The name is clear, but the receipt itself has not been examined. The date of this transaction, identity with the clothing shop proprietor and spouse are unconfirmed. Compare the receipt’s trade name, address and date with the 1938 directory. Major NARA RG 47 NUMIDENT breakthrough (Dec 1936 SS-5 application index record, ref 65228017663, AAD dt=3433 rid=4805606): exact DOB May 15, 1884, birthplace Kovno (coded Soviet Union), father Samuel Raff (possibly corresponding to Smerel/Shmaryahu; unproved), mother Mildred (maiden name UNKNOWN — preserved alongside family testimony Hene without overwriting it).  Also located exact Kaunas Regional State Archive (KRA) Pumpėnai call numbers: 1876 Family List (I-215/1/3), 1887 Family List (I-215/1/4), and 1900 Passport Book (I-215/1/1). v35 update: Port Washington Fire Dept. historical archives (pwfdhistory.com) preserve a vintage Firemen's Day display ad: 'Meyer Raff's Department Store, MAIN STREET'. \n\n Family album: A 1927 letter from Gegobrest (p. 5) directly names Meyer as the son of Smerel Rofoloviz and Abraham as his grandson. Draft cards (p. 2) give 17 June 1883 and 15 May 1883, Kovno; the headstone (p. 29) reads 15 May 1884 and 16 February 1949. The 1910 census (pp. 4, 15) indicates immigration in 1900. The album reports naturalization by 1905 at Mineola; locate the original petition. He established a clothing business in Port Washington around 1905, married Annie on 2 June 1907 (index no. 10533, p. 14), and built a shop at 284 Main St around 1908. He served as secretary of the Hebrew Association in 1916 (p. 22). They moved to Queens in 1940; the album credits both with helping found Shaarei Tefilla in Flushing (p. 26).\n\nעדכון מחקר #282: במדריכי העסקים של פורט וושינגטון מתועדת חנותו בשם Raff's Apparel Shop Inc. בכתובת 107 Main Street, Port Washington.\n[[EN]]\nResearch Update #282: Nassau County business directories document his store as Raff's Apparel Shop Inc. at 107 Main Street, Port Washington."
+      },
+      {
+        "id": "meyerchait141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "possible",
+        "name": "מאיר חייט (רוסיה, ~1815) ?",
+        "names": [
+          {
+            "value": "Meyer Chait (Russia, c. 1815) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1815",
+        "life": "deceased",
+        "summary": "דור −7 (אשכול חאייט/קאייט) · אביו של האריס חייט (~1844–1909, #6459 ברוקלין).\n\n[[EN]]\nGen -7 (Chayet/Kayet Cluster) · Father of Harris Chait (c. 1844–1909, #6459 Brooklyn)."
       },
       {
         "id": "meyerstrongen",
@@ -13214,25 +13393,26 @@
         "id": "pincusraff136",
         "published": true,
         "sources": [
-          "src-wikitree-litvaksig-nycod-r136"
+          "src-wikitree-litvaksig-nycod-r136",
+          "src-nyc-primary-certs-visual-audit-r141"
         ],
         "status": "possible",
-        "name": "פנחס ראף (~1850–1920) ?",
+        "name": "פנחס ראף (הונגריה, 1850–1920) ?",
         "aliases": [
           "Pincus Raff"
         ],
         "names": [
           {
-            "value": "Pincus Raff (c. 1850–1920) ?",
+            "value": "Pincus Raff (Hungary, 1850–1920) ?",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
-        "born": "c. 1850",
+        "born": "1850",
         "died": "6.12.1920",
         "life": "deceased",
-        "summary": "דור −6 (מועמד/ת ענף ראף) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Bronx #7665 (age 70). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Raff Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Bronx #7665 (age 70). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
+        "summary": "ענף ראף ההונגרי (נפרד מהענף הליטאי) · נולד 1850 בהונגריה, חנווני, נפטר בברונקס (3985 3rd Ave.) ב־6.12.1920 (#7665) בגיל 70, קבור ב־Baron Hirsch Cem. הורים: יוסף ראף ואסתר שוורץ (הונגריה).\n\n[[EN]]\nHungarian Raff Branch (distinct from Lithuanian Rafalovicius) · Born 1850 Hungary, grocer, died Bronx (3985 3rd Ave.) Dec 6, 1920 (#7665) age 70, Baron Hirsch Cem. Parents: Joseph Raff & Esther Schwartz (Hungary)."
       },
       {
         "id": "pr",
@@ -14970,6 +15150,27 @@
         "died": "19.2.1931",
         "life": "deceased",
         "summary": "דור −7 (זקן משפחת ראף בברוקלין!) · נולד ~1836 ברוסיה, נפטר בברוקלין (United Israel Zion Hospital, כתובת מגורים 1618 61st St.) ב־19.2.1931 (#4988) בגיל 95!\n\nסוחר, נשוי, 60 שנה בארה״ב ובניו יורק (היגר ~1871!). נקבר בבית העלמין Montefiore — אותו בית עלמין של ענף ראף בברוקלין! הוריו פותחים דור −8 בענף ראף: הארי ראף (יליד ~1805–1810, רוסיה) ושרה כהן (רוסיה).\n\n[[EN]]\nGen -7 Brooklyn Raff Patriarch · Born c. 1836 in Russia, died in Brooklyn (United Israel Zion Hospital, res. 1618 61st St.) Feb 19, 1931 (#4988) at age 95!\n\nMerchant, married, 60 years in US/NYC (immigrated c. 1871!). Buried at Montefiore Cemetery — the same cemetery as our Brooklyn Raff cluster! Primary certificate unlocks Gen -8 Raff parents: Harry Raff (b. c. 1805–1810, Russia) & Sarah Cohen (Russia)."
+      },
+      {
+        "id": "simonschnitt141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "possible",
+        "name": "סיימון שניט (~1850–1930) ?",
+        "names": [
+          {
+            "value": "Simon Schnitt (c. 1850–1930) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1850",
+        "died": "6.10.1930",
+        "life": "deceased",
+        "summary": "דור −6 (אשכול שניט/סניט, Washington Cem.) · נולד ~1850 ברוסיה, נפטר במנהטן (224 Clinton St.) ב־6.10.1930 (#22842) בגיל 80, 26 שנה בארה״ב (~1904), אביו לואיס שניט (רוסיה).\n\n[[EN]]\nGen -6 (Schnitt Cluster, Washington Cem.) · Born c. 1850 Russia, died Manhattan (224 Clinton St.) Oct 6, 1930 (#22842) age 80, 26 yrs in US (~1904), father Louis Schnitt (Russia)."
       },
       {
         "id": "sion",
@@ -19569,6 +19770,28 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-emilagherson141-mauricedalvan141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "documented",
+        "from": "emilagherson141",
+        "to": "mauricedalvan141",
+        "kind": "parent"
+      },
+      {
+        "id": "parent-emilagherson141-old",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "possible",
+        "from": "emilagherson141",
+        "to": "old",
+        "kind": "parent"
+      },
+      {
         "id": "parent-est-n1x0",
         "published": true,
         "sources": [
@@ -19985,6 +20208,17 @@
         "to": "sim",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-franklustigman141-hermanlustigman140",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "documented",
+        "from": "franklustigman141",
+        "to": "hermanlustigman140",
+        "kind": "parent"
       },
       {
         "id": "parent-frein-alvins",
@@ -21045,6 +21279,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-josdalven-mauricedalvan141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "possible",
+        "from": "josdalven",
+        "to": "mauricedalvan141",
+        "kind": "parent"
+      },
+      {
         "id": "parent-josdalven-old",
         "published": true,
         "sources": [
@@ -21222,6 +21467,17 @@
         "kind": "parent"
       },
       {
+        "id": "parent-leahgolden141-hermanlustigman140",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "documented",
+        "from": "leahgolden141",
+        "to": "hermanlustigman140",
+        "kind": "parent"
+      },
+      {
         "id": "parent-leibasenter-hymsenter",
         "published": true,
         "sources": [
@@ -21351,6 +21607,17 @@
         "to": "pearlraffsiegel",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-louisschnitt141-simonschnitt141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "documented",
+        "from": "louisschnitt141",
+        "to": "simonschnitt141",
+        "kind": "parent"
       },
       {
         "id": "parent-lust0-beryllust",
@@ -21579,6 +21846,17 @@
         "to": "mild",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-meyerchait141-harrischait136",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "documented",
+        "from": "meyerchait141",
+        "to": "harrischait136",
+        "kind": "parent"
       },
       {
         "id": "parent-mi-a",
@@ -25098,6 +25376,17 @@
         "kind": "partner"
       },
       {
+        "id": "partner-franklustigman141-leahgolden141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "documented",
+        "from": "franklustigman141",
+        "to": "leahgolden141",
+        "kind": "partner"
+      },
+      {
         "id": "partner-gershondalven-sarrinadalven",
         "published": true,
         "sources": [
@@ -25282,6 +25571,17 @@
         "status": "documented",
         "from": "joe",
         "to": "ruthnewton",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-josdalven-emilagherson141",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "status": "possible",
+        "from": "josdalven",
+        "to": "emilagherson141",
         "kind": "partner"
       },
       {
@@ -30786,6 +31086,19 @@
         "kind": "document"
       },
       {
+        "id": "cert-chaie-schnitt-1926",
+        "published": true,
+        "status": "documented",
+        "sha256": "e86ff45a5299e483af0151cac83abdd85e5dc1c9dd1dfc65ec1befb9db66b100",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: חיה שניט (בת אריה פייצל וליפשה גיטל כהן, Washington Cem.) — מנהטן 1926 (#20874)",
+        "translation": "Death Certificate: Chaie Schnitt (d/o Aria Feitzel & Lifshe Gittie Cohen, Washington Cem.) — Manhattan 1926 (#20874)",
+        "people": [
+          "chaieschnitt141"
+        ],
+        "kind": "document"
+      },
+      {
         "id": "cert-esther-pearlman-1926",
         "published": true,
         "sources": [
@@ -30925,6 +31238,20 @@
         "kind": "document"
       },
       {
+        "id": "cert-harris-chait-1909",
+        "published": true,
+        "status": "documented",
+        "sha256": "e27cfca55abef79fd8804df94fcb06bd2625b90a622296aa4f282f9b51c32516",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: האריס חייט (בן מאיר חייט, רוסיה) — ברוקלין 1909 (#6459)",
+        "translation": "Death Certificate: Harris Chait (s/o Meyer Chait, Russia) — Brooklyn 1909 (#6459)",
+        "people": [
+          "harrischait136",
+          "meyerchait141"
+        ],
+        "kind": "document"
+      },
+      {
         "id": "cert-harry-senter-1936",
         "published": true,
         "sources": [
@@ -30944,18 +31271,15 @@
       {
         "id": "cert-herman-lustigman-1931",
         "published": true,
-        "sources": [
-          "src-nyc-primary-certs-visual-audit-r130"
-        ],
         "status": "documented",
-        "sha256": "395a480673ae69d05261d02fd2a5a6f14674e01edad7b600c399ffc5663927dd",
+        "sha256": "f3ff1de76c5e4d6e44c7fb963b3735f40cfd9630c6b8809a46959a42ada7df6c",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: הרמן לוסטיגמן (#4833, ברונקס 21.5.1931, גיל 54, חייט) — בן Frank Lustigman ו־Leah Golden (רוסיה), קבורה Mt. Zion",
-        "translation": "Death Certificate: Herman Lustigman (#4833, Bronx May 21, 1931, 1057 Boynton Ave., age 54, tailor) — son of Frank Lustigman & Leah Golden (Russia), Mt. Zion Cem.",
+        "caption": "תעודת פטירה: הרמן לוסטיגמן (בן פרנק לוסטיגמן ולאה גולדן, Mt. Zion!) — ברונקס 1931 (#4833)",
+        "translation": "Death Certificate: Herman Lustigman (s/o Frank Lustigman & Leah Golden, Mt. Zion!) — Bronx 1931 (#4833)",
         "people": [
-          "franklustigman130",
-          "fraidellust",
-          "yitzlust"
+          "hermanlustigman140",
+          "franklustigman141",
+          "leahgolden141"
         ],
         "kind": "document"
       },
@@ -31069,6 +31393,19 @@
         "kind": "document"
       },
       {
+        "id": "cert-lazar-rosenthal-1939",
+        "published": true,
+        "status": "documented",
+        "sha256": "7b15ed59b30dba87be1f2b739d602b54eea88dd586bee7d3b70e486804a3ddd3",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה (שלילת GPS לרוזנטל): לאזר רוזנטל (South Amboy NJ) — מנהטן 1939 (#1921)",
+        "translation": "Death Certificate (GPS Exclusion): Lazar Rosenthal (South Amboy NJ) — Manhattan 1939 (#1921)",
+        "people": [
+          "eliezermordechai"
+        ],
+        "kind": "document"
+      },
+      {
         "id": "cert-lena-senter-1939",
         "published": true,
         "status": "documented",
@@ -31093,6 +31430,32 @@
         "people": [
           "hermanraff130",
           "mey"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-louis-rosenthal-1937",
+        "published": true,
+        "status": "documented",
+        "sha256": "95d4feb21074018d14d5d0d2b60bfc83ba89f61f8f09831c407e1f76018205db",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה (שלילת GPS לרוזנטל): לואיס מ. רוזנטל (יליד ארה״ב) — מנהטן 1937 (#10478)",
+        "translation": "Death Certificate (GPS Exclusion): Louis M. Rosenthal (born USA) — Manhattan 1937 (#10478)",
+        "people": [
+          "eliezermordechai"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-louis-schnitt-1937",
+        "published": true,
+        "status": "documented",
+        "sha256": "284272c6f3c198060b22d8a55b1a6630a5f33e32d1be7edadc18c42c05b63e8f",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: לואיס יצחק שניט (בן מרטין סימור שניט ושרה, Washington Cem.) — ברוקלין 1937 (#8257)",
+        "translation": "Death Certificate: Louis Isaac Schnitt (s/o Martin Seymour Schnitt & Sarah, Washington Cem.) — Brooklyn 1937 (#8257)",
+        "people": [
+          "louisisaacschnitt141"
         ],
         "kind": "document"
       },
@@ -31134,6 +31497,34 @@
           "loulanegrin136",
           "josephcohennegrin137",
           "hannahbasso137"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-mary-dalian-1930",
+        "published": true,
+        "status": "documented",
+        "sha256": "696c5fc81f1bb9689f379af1c8bc7c27f87912e119256f5b6c7140b2f4e34611",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה (שלילת GPS לדלוון): Mary S. Dallon (ילידת ארה״ב, אונדקס בטעות כ־Dalian) — מנהטן 1930 (#8240)",
+        "translation": "Death Certificate (GPS Exclusion): Mary S. Dallon (USA, misindexed as Dalian) — Manhattan 1930 (#8240)",
+        "people": [
+          "old"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-maurice-dalvan-1927",
+        "published": true,
+        "status": "documented",
+        "sha256": "763c8475f4f6fe23e81b447056310699114d88c514874434d3afac39afd23dfa",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: מוריס ג׳. דלוון (בן יוסף דלוון ואמילה גרשון, Mt. Carmel!) — מנהטן 1927 (#7498)",
+        "translation": "Death Certificate: Maurice J. Dalvan (s/o Joseph Dalvan & Emila Gherson, Mt. Carmel!) — Manhattan 1927 (#7498)",
+        "people": [
+          "mauricedalvan141",
+          "josdalven",
+          "emilagherson141"
         ],
         "kind": "document"
       },
@@ -31186,6 +31577,19 @@
         "kind": "document"
       },
       {
+        "id": "cert-pincus-raff-1920",
+        "published": true,
+        "status": "documented",
+        "sha256": "42537c70702e9122b892310757c6e1962f676d95c39f86a3eaf2081ea2d75677",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: פנחס ראף (הונגריה, בן יוסף ראף ואסתר שוורץ) — ברונקס 1920 (#7665)",
+        "translation": "Death Certificate: Pincus Raff (Hungary, s/o Joseph Raff & Esther Schwartz) — Bronx 1920 (#7665)",
+        "people": [
+          "pincusraff136"
+        ],
+        "kind": "document"
+      },
+      {
         "id": "cert-rachel-blumenkranz-1934",
         "published": true,
         "status": "documented",
@@ -31213,6 +31617,19 @@
         "translation": "GPS Exclusion: Rachel V. Raff (#3179, Queens Apr 16, 1944, b. NYC 1871) — wife of Charles F., d/o DeWitt Clinton Hickok & Jane Malone; unrelated NYC line.",
         "people": [
           "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-rachel-weissman-1933",
+        "published": true,
+        "status": "documented",
+        "sha256": "188179b49d740958050daefc83a58d1a198e40b62b62d970553d4e87a77978bb",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה (שלילת GPS ל־rw): רחל וייסמן (רוסיה, בת אהרן כץ) — ברונקס 1933 (#5350)",
+        "translation": "Death Certificate (GPS Exclusion for rw): Rachel Weissman (Russia, d/o Aaron Katz) — Bronx 1933 (#5350)",
+        "people": [
+          "rw"
         ],
         "kind": "document"
       },
@@ -31351,6 +31768,20 @@
           "simonraff134",
           "harryraff134",
           "sarahcohenraff134"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-simon-schnitt-1930",
+        "published": true,
+        "status": "documented",
+        "sha256": "3873d9a8f6f63291c99e76321d8a1dc037dfea15e5c4fd7692de47a6aa3c0e05",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: סיימון שניט (בן לואיס שניט, Washington Cem.) — מנהטן 1930 (#22842)",
+        "translation": "Death Certificate: Simon Schnitt (s/o Louis Schnitt, Washington Cem.) — Manhattan 1930 (#22842)",
+        "people": [
+          "simonschnitt141",
+          "louisschnitt141"
         ],
         "kind": "document"
       },
@@ -41345,6 +41776,15 @@
         "kind": "vital"
       },
       {
+        "id": "src-nyc-primary-certs-visual-audit-r141",
+        "published": true,
+        "title": "Visual Primary Transcription of 11 NYC Death Certificates (1909–1939) — Maurice J. Dalvan (Emila Gherson!), Herman Lustigman (Frank & Leah Golden!), Schnitt, Chait, Raff & GPS Exclusions",
+        "repository": "NYC Department of Health — Bureau of Records (Primary Scans in Archive)",
+        "reference": "Maurice J. Dalvan 1927 #7498 (s/o Joseph Dalvan & Emila Gherson, Mt. Carmel); Herman Lustigman 1931 #4833 (s/o Frank Lustigman & Leah Golden, Mt. Zion); Chaie Schnitt 1926 #20874; Simon Schnitt 1930 #22842; Louis Isaac Schnitt 1937 #8257; Harris Chait 1909 #6459; Pincus Raff 1920 #7665; GPS exclusions: Lazar Rosenthal 1939 #1921, Louis M. Rosenthal 1937 #10478, Rachel Weissman 1933 #5350, Mary S. Dallon 1930 #8240",
+        "accessed": "2026-12-29",
+        "kind": "vital"
+      },
+      {
         "id": "src-odesa-and-romanian-archives-a-se-06ae3020",
         "published": true,
         "title": "Odesa and Romanian archives: a search path",
@@ -48732,6 +49172,29 @@
           "lust0"
         ],
         "text": "פרק #287: מיקוד מלא ב־3 הענפים (דלוון · גרינברג · ראף) — הוספת גגוברסטה לגלובוס (`LVIA 1817/1/223` ט״ז באלול תרצ״ב), בית הכנסת בפרבזה (1903), קהילת JCC Paramus, וכרטיס הזהב `Herman Lustigman` (ברונקס 1931 `#4833`)!\n\n1. ענף ראף (`Gegabrasta`, ליטא): הוספנו למפת הגלובוס את הכפר גגוברסטה (`place-gegabrasta`, מועצת פומפן, מחוז פסוואליס), ותועד תאריך הפטירה העברי המדויק של שמערעל רפאלוביץ׳ (`smr`): ט״ז באלול תרצ״ב (`17.9.1932`, רשומה 146/147 ב־`LVIA 1817/1/223`, זמין ב־`archyvai.lt`).\n\n2. ענף גרינברג–לוסטיגמן (`lust0`): בסריקת כל מפתח הפטירות של ניו יורק (1866–1949) נמצאו רק 4 רשומות `Lustigman` מדויקות — ובראשן `Herman Lustigman` (`Bronx 31.5.1931 #4833`, גיל 54), מועמד מוביל ל'הרשל' בן `lust0`, שתעודת הפטירה שלו צפויה לחשוף סוף־סוף את שם האב המייסד `lust0` בדור −6!\n\n3. ענף דלוון (פרבזה ← פארמוס NJ): תועדו הקמת בית הכנסת הרומניוטי 'קהל קדוש תפילה למשה' בפרבזה ב־1903 (תקופת מגורי ישראל ואסתר דלוון), וכן רישומי 'Mr. & Mrs. Charles Dalven' ולוח ההנצחה 'Esther Dalven' ב־JCC of Paramus (`jccparamus.org`).\n\n[[EN]]\nChapter #287: Laser Focus on the 3 Core Branches (Dalven · Greenberg · Raff) — Gegabrasta Added to Globe (`LVIA 1817/1/223`, 16 Elul 5692), Preveza 1903 Synagogue, JCC of Paramus & Golden Lead `Herman Lustigman` (Bronx 1931 `#4833`)!\n\n1. Raff Branch (`Gegabrasta`, Lithuania): Added Gegabrasta (`place-gegabrasta`, Pumpėnai/Pasvalys) to the 3D Globe, with Smerelis Rafalovicius's exact Hebrew death date 16 Elul 5692 (`Sep 17, 1932`, rec. #146/147 in `LVIA 1817/1/223`).\n\n2. Greenberg–Lustigman Branch (`lust0`): Full NYC Open Data scan (1866–1949) found only 4 exact `Lustigman` deaths — highlighting `Herman Lustigman` (`Bronx May 31, 1931 #4833`, age 54) as the #1 candidate for Hershel s/o `lust0`.\n\n3. Dalven Branch (Preveza → Paramus, NJ): Documented Preveza's Romaniote synagogue Kaal Kadosh Tefilah Limose (built 1903) and JCC of Paramus records for 'Mr. & Mrs. Charles Dalven' & 'Esther Dalven'."
+      },
+      {
+        "id": "blog-288",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r141"
+        ],
+        "kind": "research",
+        "people": [
+          "mauricedalvan141",
+          "emilagherson141",
+          "josdalven",
+          "old",
+          "hermanlustigman140",
+          "franklustigman141",
+          "leahgolden141",
+          "simonschnitt141",
+          "louisschnitt141",
+          "harrischait136",
+          "meyerchait141",
+          "pincusraff136"
+        ],
+        "text": "פרק #288: פריצת דרך כפולה ב־11 תעודות חדשות (חציית רף 400 המסמכים החתומים!) — נחשפה אמו האפשרית של ישראל דלוון: אמילה גרשון (`#7498`, Mt. Carmel), והורי הרמן לוסטיגמן בברונקס: פרנק לוסטיגמן ולאה גולדן (`#4833`)!\n\n1. 🔥 פיצוח ענף דלוון (`q-israel-dalven-parents`): תעודת הפטירה של מוריס ג׳. דלוון (`Maurice J. Dalvan`, מנהטן 21.3.1927 `#7498`, יליד 18.7.1865 טורקיה, קבור ב־Mt. Carmel!) רשומה על שם אביו `Joseph Dalvan` (טורקיה — אותו אב בדיוק של ישראל דלוון `old`!) ואמו **`Emila Gherson`** (אמילה גרשון, טורקיה)! שם המשפחה `Gherson` אף מסביר מדוע אחיו של ישראל דלוון נקרא גרשון דלוון (`#8374`)! אמילה גרשון? חוברה כעת למניפה שלך לצד יוסף דלוון (`possible` / `?`).\n\n2. 🔥 פיצוח ענף לוסטיגמן בברונקס: תעודת הפטירה של הרמן לוסטיגמן (`#4833`, ברונקס 21.5.1931, גיל 54, חייט ב־1057 Boynton Ave., קבור ב־Mt. Zion) חושפת את הוריו: **`Frank Lustigman`** (פרנק/אפרים? לוסטיגמן, רוסיה) ו**`Leah Golden`** (לאה גולדן, רוסיה — להשוואה מול נכדת `lust0`, פריידל לאה `fraidellust`!).\n\n3. אשכולות שניט, חייט וראף: סיימון שניט (`#22842`, בן לואיס שניט ~1820), חיה שניט (`#20874`, בת אריה פייצל וליפשה גיטל כהן) ולואיס יצחק שניט (`#8257`, בן מרטין סימור שניט ושרה) — כולם קבורים ב־Washington Cem.; האריס חייט (`#6459`, בן מאיר חייט ~1815); פנחס ראף (`#7665`, ענף הונגרי, בן יוסף ראף ואסתר שוורץ); ועוד 4 שלילות GPS נקיות לרוזנטל, וייסמן ו־Dallon.\n\n[[EN]]\nChapter #288: Double Breakthrough Across 11 Primary Certificates (Crossing 400 Sealed Media Files!) — Israel Dalven's Likely Mother Revealed: Emila Gherson (`#7498`, Mt. Carmel), plus Bronx Lustigman Parents Frank Lustigman & Leah Golden (`#4833`)!\n\n1. 🔥 Dalven Breakthrough (`q-israel-dalven-parents`): The death certificate of Maurice J. Dalvan (`#7498`, Manhattan Mar 21, 1927, b. Jul 18, 1865 Turkey, buried at Mt. Carmel!) names father `Joseph Dalvan` (Turkey — exact match to Israel Dalven `old`!) and mother **`Emila Gherson`** (Turkey)! Her maiden surname `Gherson` also explains why Israel's brother was named Gershon Dalven (`#8374`)! Emila Gherson? is now linked into Shneur's Fan Chart alongside Joseph Dalven (`possible` / `?`).\n\n2. 🔥 Bronx Lustigman Breakthrough: Herman Lustigman (`#4833`, Bronx May 21, 1931, age 54, tailor at 1057 Boynton Ave., Mt. Zion Cem.) reveals parents **`Frank Lustigman`** (Russia) & **`Leah Golden`** (Russia — compare `lust0`'s granddaughter Fraidel Leah `fraidellust`!).\n\n3. Schnitt, Chait & Raff Clusters + 4 Clean GPS Exclusions: Simon Schnitt (`#22842`, s/o Louis Schnitt c. 1820), Chaie Schnitt (`#20874`), Louis Isaac Schnitt (`#8257`), Harris Chait (`#6459`, s/o Meyer Chait c. 1815), Pincus Raff (`#7665`, Hungarian branch), plus 4 clean GPS exclusions for Rosenthal, Weissman, and Mary S. Dallon."
       }
     ],
     "root": "s",
@@ -48857,6 +49320,7 @@
     "cert-benjamin-rein-1932",
     "cert-beryl-toppel-1941",
     "cert-bessie-strongin-1948",
+    "cert-chaie-schnitt-1926",
     "cert-esther-pearlman-1926",
     "cert-esther-perlman-1938",
     "cert-ethel-raff-1924",
@@ -48866,6 +49330,7 @@
     "cert-frieda-leikin-1934",
     "cert-gershan-topel-1939",
     "cert-hannah-rein-1946",
+    "cert-harris-chait-1909",
     "cert-harry-senter-1936",
     "cert-herman-lustigman-1931",
     "cert-herman-raff-1940",
@@ -48875,16 +49340,23 @@
     "cert-joseph-raffalovitz-1916",
     "cert-joseph-suller-1948",
     "cert-kalman-seplowitz-1941",
+    "cert-lazar-rosenthal-1939",
     "cert-lena-senter-1939",
     "cert-louis-raff-1918",
+    "cert-louis-rosenthal-1937",
+    "cert-louis-schnitt-1937",
     "cert-louis-weissman-1937",
     "cert-louis-weissman-1942",
     "cert-loula-negrin-1920",
+    "cert-mary-dalian-1930",
+    "cert-maurice-dalvan-1927",
     "cert-minnie-raff-1918",
     "cert-mor-blumenkrantz-1948",
     "cert-ovadia-solomon-1925",
+    "cert-pincus-raff-1920",
     "cert-rachel-blumenkranz-1934",
     "cert-rachel-raff-1944",
+    "cert-rachel-weissman-1933",
     "cert-rachel-weissman-1940",
     "cert-rine-rafalowitz-1904",
     "cert-samuel-raff-1934-bklyn",
@@ -48894,6 +49366,7 @@
     "cert-sarah-raff-1923",
     "cert-shome-chayet-1931",
     "cert-simon-raff-1931",
+    "cert-simon-schnitt-1930",
     "cert-wolff-strongin-1917",
     "cert-yetta-lustigman-1944",
     "doc-abe_lustigman_1944",
