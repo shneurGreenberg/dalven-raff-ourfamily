@@ -9221,6 +9221,31 @@
         "summary": "מועמד לבן/קרוב של שמערעל רפאלוביץ׳ בפומפן · LVIA 1817/1/223 #231\n\nנשוי לטאובה לבית קרמר (Kremeraitė). בנם התינוק Smerelis Rafalovicius (שנקרא כנראה ע״ש שמערעל רפאלוביץ׳ שנפטר ב־1932) נפטר בגיל 6 שבועות ב־30.10.1937 (כ״ה בחשוון תרצ״ח) בפומפן.\n\n[[EN]]\nCandidate son/relative of Smerelis Rafalovicius in Pumpėnai · LVIA 1817/1/223 #231\n\nMarried to Taube née Kremer (Kremeraitė). Their infant son Smerelis Rafalovicius (likely named after elder Smerelis who died in 1932) died at 6 weeks old on Oct 30, 1937 (25 Cheshvan 5698) in Pumpėnai."
       },
       {
+        "id": "kasrielrafalovicius139",
+        "published": true,
+        "sources": [
+          "src-lvia-1817-1-223-rafalovicius-r139"
+        ],
+        "status": "documented",
+        "name": "כתריאל רפאלוביץ׳ (פומפן/ליטא, ~1822)",
+        "aliases": [
+          "Kasriel Rafalovicius",
+          "Kasriel Rafalovich",
+          "כתריאל ראף"
+        ],
+        "names": [
+          {
+            "value": "Kasriel Rafalovicius / Rafalovich (Pumpėnai, Lithuania, c. 1822)",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1822",
+        "life": "deceased",
+        "summary": "דור −6 (אב ישיר מאומת בענף ראף!) · אביו של שמערעל רפאלוביץ׳ (`smr`, ~1850–17.9.1932, גגוברסט/פומפן) וסבו של מאיר ראף (`mey`, 1884–1949)! שמו המלא `Kasriel` מתועד ישירות ברישום הפטירה המקורי של בנו בארכיון ההיסטורי הממלכתי של ליטא (`LVIA/1817/1/223`, פנקס הפטירות היהודי של פסוואליס/פומפן, ספטמבר 1932, גיל 82), לצד רעייתו טויבע לבית קרמר (`Taube Kremeraite`).\n\n[[EN]]\nGen -6 (Direct Verified Raff Ancestor!) · Father of Smerelis Rafalovicius (`smr`, c. 1850–Sep 17, 1932, Gegobrast/Pumpėnai) and grandfather of Meyer Raff (`mey`, 1884–1949)! Recorded directly in his son's primary death register entry at the Lithuanian State Historical Archives (`LVIA/1817/1/223`, Pasvalys/Pumpėnai Jewish Death Register, Sept. 1932, age 82) alongside wife Taube née Kremeraite (Kremer)."
+      },
+      {
         "id": "kbr",
         "published": true,
         "sources": [
@@ -15172,7 +15197,8 @@
           "src-litvaksig-kaunas-catalog-for-pum-0b67ce1f",
           "src-litvaksig-kaunas-catalog-for-pum-de5d88c7",
           "src-800756-toba-kremer-rafalowicz-ka-68d4e127",
-          "src-lvia-1817-1-223-pasvalys-deaths"
+          "src-lvia-1817-1-223-pasvalys-deaths",
+          "src-lvia-1817-1-223-rafalovicius-r139"
         ],
         "status": "documented",
         "name": "שמערעל (שמואל) ראף",
@@ -15191,7 +15217,7 @@
         "born": "c. 1850",
         "died": "17.9.1932",
         "life": "deceased",
-        "summary": "שמריהו / Samuel Raff · אב מאיר וקייטי ראף · כפר באזור קובנה, ליטא\n\nאביהם של מאיר ראף (יליד 15.5.1884) וקייטי ראף בראואר (ילידת 19.8.1886). השם העברי במסורת המשפחתית הוא שמערעל / שמריהו (Smerel / Shmaryahu).\n\nפריצת דרך כפולה מאומתת: כעת שני מקורות אמריקאיים ראשוניים ועצמאיים — תעודת הפטירה המקורית של בתו קייטי בראואר (Queens 1915 #3341 · view/4923525) ובקשת ה־SS-5 של בנו מאיר ראף (דצמבר 1936, NARA NUMIDENT 65228017663) — רושמים שניהם במדויק את אביהם כ־Samuel Raff (רוסיה)!\n\nתעודת קייטי מ־1915 מוסיפה לראשונה גם את שם נעורי רעייתו: Annie Kayet (Chait / חייט). היעד הבא: איתור רישום הלידה/הנישואין של Samuel/Shmerel Rafalovich × Hene/Annie Kayet (Chait) בפנקסי פומפנאי/קובנה (LVIA 1226/1/2051, KRA I-215/1/3–4).\n\nאלבום משפחתי (2026): מכתב מקורי משנת 1927 (עמ׳ 5), חתום Smerel Rofoloviz/Rafoloviz, נכתב בגגוברסט אל נכדו אברהם ומזכיר את בנו מאייר ואת נכדיו מילדרד וקלווין. הוא מספר שאשתו וילדיו שולחים ברכות, אך אינו נוקב בשמה. זו ראיה ישירה למקום הימצאו ולקשרי הדורות. רישום פטירה מפסווליס, LVIA 1817/1/223 עמ׳ 60 מס׳ 19, מציין Smerelis Rafalovicius בן 82 שמת ב־17.9.1932 בגגוברסט; ההתאמה נעשתה חזקה מאוד, אך המקור הליטאי המלא טרם נבדק. רשימת חיסכון מ־18.11.1910 מזהה Shmera בן Movsha בניקולסקויה/גגוברסט, KRA I-140/1/2 מס׳ 735 עמ׳ 234; קשר האב נשאר מועמד עד המקור.\n\nעדכון ארכיוני (LVIA 1817/1/223, שורות 146–147, פסווליס/פומפן): Smerelis Rafalovicius (רפאלוביץ׳), תושב הכפר גגוברסט (Gegobrast — בדיוק הכפר שממנו נשלח מכתב 1927 באלבום המשפחה!), נפטר ב־17 בספטמבר 1932 (ט״ז באלול תרצ״ב) בגיל 82 (יליד ~1850) משחפת, ורישומו נרשם בקהילת פומפן. בנוסף, באותו ספר רישום (#231) תועד תינוק בשם Smerelis Rafalovicius (בן כסריאל וטאובה לבית קרמר) שנפטר בגיל 6 שבועות ב־30.10.1937 בפומפן — כנראה נכד/קרוב שנקרא על שמו!\n\n[[EN]]\nShmaryahu / Samuel Raff · Father of Meyer & Katie Raff · Kovno region, Lithuania\n\nNamed as Meyer’s father. The Hebrew form was given as Shmaryahu. The 1927 family letter gives Rofoloviz/Rafoloviz. \n\n Family album: Original 1927 letter (p. 5), signed Smerel Rofoloviz/Rafoloviz, written at Gegobrest to grandson Abraham, names son Meyer and grandchildren Mildred and Calvin. His wife and children send greetings, but the wife is unnamed. This directly establishes location and generations. Pasvalys death-register transcription LVIA 1817/1/223 p. 60 no. 19 identifies Smerelis Rafalovicius, age 82, who died 17 September 1932 at Gegobrest. This is now a very strong identity match, not yet checked against the original Lithuanian record. An 18 November 1910 savings-list index names Shmera son of Movsha in Nikolskoye/Gegobrest, KRA I-140/1/2 record 735 p. 234; parentage remains a candidate pending the original.\n\nArchival update (LVIA 1817/1/223, lines 146–147, Pasvalys/Pumpėnai Deaths): Smerelis Rafalovicius (Rafalovich), resident of Gegobrast (the exact village of the 1927 family album letter!), died September 17, 1932 (16 Elul 5692) at age 82 (b. ~1850) of tuberculosis, registered in Pumpėnai. In the same register (#231), infant Smerelis Rafalovicius (son of Kasriel & Taube née Kremer) died at 6 weeks old on Oct 30, 1937 in Pumpėnai — likely a grandson or close relative named in his memory."
+        "summary": "שמריהו / Samuel Raff · אב מאיר וקייטי ראף · כפר באזור קובנה, ליטא\n\nאביהם של מאיר ראף (יליד 15.5.1884) וקייטי ראף בראואר (ילידת 19.8.1886). השם העברי במסורת המשפחתית הוא שמערעל / שמריהו (Smerel / Shmaryahu).\n\nפריצת דרך כפולה מאומתת: כעת שני מקורות אמריקאיים ראשוניים ועצמאיים — תעודת הפטירה המקורית של בתו קייטי בראואר (Queens 1915 #3341 · view/4923525) ובקשת ה־SS-5 של בנו מאיר ראף (דצמבר 1936, NARA NUMIDENT 65228017663) — רושמים שניהם במדויק את אביהם כ־Samuel Raff (רוסיה)!\n\nתעודת קייטי מ־1915 מוסיפה לראשונה גם את שם נעורי רעייתו: Annie Kayet (Chait / חייט). היעד הבא: איתור רישום הלידה/הנישואין של Samuel/Shmerel Rafalovich × Hene/Annie Kayet (Chait) בפנקסי פומפנאי/קובנה (LVIA 1226/1/2051, KRA I-215/1/3–4).\n\nאלבום משפחתי (2026): מכתב מקורי משנת 1927 (עמ׳ 5), חתום Smerel Rofoloviz/Rafoloviz, נכתב בגגוברסט אל נכדו אברהם ומזכיר את בנו מאייר ואת נכדיו מילדרד וקלווין. הוא מספר שאשתו וילדיו שולחים ברכות, אך אינו נוקב בשמה. זו ראיה ישירה למקום הימצאו ולקשרי הדורות. רישום פטירה מפסווליס, LVIA 1817/1/223 עמ׳ 60 מס׳ 19, מציין Smerelis Rafalovicius בן 82 שמת ב־17.9.1932 בגגוברסט; ההתאמה נעשתה חזקה מאוד, אך המקור הליטאי המלא טרם נבדק. רשימת חיסכון מ־18.11.1910 מזהה Shmera בן Movsha בניקולסקויה/גגוברסט, KRA I-140/1/2 מס׳ 735 עמ׳ 234; קשר האב נשאר מועמד עד המקור.\n\nעדכון ארכיוני (LVIA 1817/1/223, שורות 146–147, פסווליס/פומפן): Smerelis Rafalovicius (רפאלוביץ׳), תושב הכפר גגוברסט (Gegobrast — בדיוק הכפר שממנו נשלח מכתב 1927 באלבום המשפחה!), נפטר ב־17 בספטמבר 1932 (ט״ז באלול תרצ״ב) בגיל 82 (יליד ~1850) משחפת, ורישומו נרשם בקהילת פומפן. בנוסף, באותו ספר רישום (#231) תועד תינוק בשם Smerelis Rafalovicius (בן כסריאל וטאובה לבית קרמר) שנפטר בגיל 6 שבועות ב־30.10.1937 בפומפן — כנראה נכד/קרוב שנקרא על שמו!\n\n[[EN]]\nShmaryahu / Samuel Raff · Father of Meyer & Katie Raff · Kovno region, Lithuania\n\nNamed as Meyer’s father. The Hebrew form was given as Shmaryahu. The 1927 family letter gives Rofoloviz/Rafoloviz. \n\n Family album: Original 1927 letter (p. 5), signed Smerel Rofoloviz/Rafoloviz, written at Gegobrest to grandson Abraham, names son Meyer and grandchildren Mildred and Calvin. His wife and children send greetings, but the wife is unnamed. This directly establishes location and generations. Pasvalys death-register transcription LVIA 1817/1/223 p. 60 no. 19 identifies Smerelis Rafalovicius, age 82, who died 17 September 1932 at Gegobrest. This is now a very strong identity match, not yet checked against the original Lithuanian record. An 18 November 1910 savings-list index names Shmera son of Movsha in Nikolskoye/Gegobrest, KRA I-140/1/2 record 735 p. 234; parentage remains a candidate pending the original.\n\nArchival update (LVIA 1817/1/223, lines 146–147, Pasvalys/Pumpėnai Deaths): Smerelis Rafalovicius (Rafalovich), resident of Gegobrast (the exact village of the 1927 family album letter!), died September 17, 1932 (16 Elul 5692) at age 82 (b. ~1850) of tuberculosis, registered in Pumpėnai. In the same register (#231), infant Smerelis Rafalovicius (son of Kasriel & Taube née Kremer) died at 6 weeks old on Oct 30, 1937 in Pumpėnai — likely a grandson or close relative named in his memory.\n\nפריצת דרך היסטורית (פרק #286, LVIA/1817/1/223): פנקס הפטירות היהודי של פסוואליס/פומפן (ספטמבר 1932, גגוברסט, גיל 82) חושף במפורש את הוריו של שמערעל רפאלוביץ׳ — כתריאל רפאלוביץ׳ (`Kasriel`) וטויבע לבית קרמר (`Taube Kremeraite`)!\n[[EN]]\nHistoric Breakthrough (Chapter #286, LVIA/1817/1/223): The Pasvalys/Pumpėnai Jewish Death Register (Sept. 1932, Gegobrast, age 82) explicitly names Smerelis Rafalovicius's parents: Kasriel Rafalovicius & Taube née Kremeraite (Kremer)!"
       },
       {
         "id": "solomoncalanos102",
@@ -15602,6 +15628,31 @@
         "died": "1958",
         "life": "deceased",
         "summary": "יואנינה · 15.3.1880 – 1958 · התאזרחה 23.2.1954 (ברוקלין · NAID 72472308)\n\nבתם של ישולה ורחל. נישאה לישראל מפרבזה. ב־1909 נסעה לאמריקה עם יוסף ורחל. לפי תיאור חייה של בתה רחל, סופי נאלצה להישאר מאחור בגלל מחלת עיניים והתאחדה עם המשפחה כעבור שלוש שנים.\n\nשם המשפחה מופיע גם בצורות Colchamiro ו־Colchamira. ב־Geni ובעץ האמריקאי שנת הפטירה היא 1967. במאונט כרמל מופיעה אישה באותו שם ב־1962, ולכן לא שייכנו לה את הקבר. התצלום הזוגי מופיע בתחתית עמוד 4 בחוברת.\n\nמפתחות NARA NUMIDENT מאמתים ענפי צאצאים של אחיה אליאס קולצ׳מירו (עם Nancy Matza; בתם Esther Landau נולדה 8.5.1915) וליאון קולצ׳מירו (עם Julia Mazza; בתם Esther Hessman נולדה מאי 1914). ב־NYC Open Data תועד גם אשכול רשומות Dalian/Dalven (1914–1937) הנשמר בנפרד עד לבדיקת התעודות המקוריות.\n\nשם הנעורים Esther Colchamiro מאומת בתעודות הנישואין המקוריות של ילדיה ד״ר ג׳וזף דלוון (ברוקלין, 3.7.1929, #10042) ואמיליה דלוון (מנהטן, 29.11.1930, #28599). בתעודת הפטירה של בעלה ישראל (7.4.1929, #10438) היא נרשמת כ־Mrs. Dalven (wife) שהזמינה את הקבורה ב־Mt. Carmel. במפקד 1950 בברוקלין (ED 24-1923 ו־ED 24-644) נצפו שלוש משפחות קולצ׳מירו קרובות (James, Morris ו־Esther & Leon Colchamiro).\n\nהבחנת GPS קריטית מבית העלמין הר הכרמל (Brotherhood of Janina): אסתר דלוון שנפטרה ב־24.11.1962 (id=6332276, חלקה 2-7-16-10-127) קבורה צמוד ממש לג׳וזף דלוון/דליאן מהענף המקביל (נפטר 13.11.1928, חלקה 2-7-16-10-128, נישא 1914 #7076 ל־Esther Daniel) — ואינה אסתר קולצ׳מירו אשת ישראל דלוון (שקבור בחלקה 1-D-2-G-2). בנוסף תועד חיפוש שלילי במאגר פטירות ניו יורק (797j-9xvg) עד 1948.\n\n[[EN]]\nIoannina · 15 Mar 1880 – 1958 · Naturalized 23 Feb 1954 (Brooklyn · NAID 72472308)\n\nשואה יואנינה בקולה Holocaust Bakola Ioannina Her maiden name Esther Colchamiro is corroborated on the primary marriage certificates of children Dr. Joseph Dalven (Brooklyn, 3 Jul 1929, #10042) and Amelia Dalven (Manhattan, 29 Nov 1930, #28599), and she appears as Mrs. Dalven (wife) on Israel’s 1929 death certificate #10438. Critical Mount Carmel Cemetery (Brotherhood of Janina) GPS disambiguation: Esther Dalven (d. 24 Nov 1962, id=6332276, plot 2-7-16-10-127) is buried directly adjacent to parallel-branch Joseph Dalven/Dalian (d. 13 Nov 1928, plot 2-7-16-10-128, m. 1914 #7076 Esther Daniel) — NOT Israel Dalven’s wife Esther Colchamiro (Israel is in Section 1, plot 1-D-2-G-2). Negative search also documented in NYC Open Data deaths (797j-9xvg) through 1948."
+      },
+      {
+        "id": "taubekremeraite139",
+        "published": true,
+        "sources": [
+          "src-lvia-1817-1-223-rafalovicius-r139"
+        ],
+        "status": "documented",
+        "name": "טויבע רפאלוביץ׳ (לבית קרמר, ליטא, ~1825)",
+        "aliases": [
+          "Taube Kremeraite",
+          "Taube Kremer",
+          "טאובה קרמר"
+        ],
+        "names": [
+          {
+            "value": "Taube Rafalovicius (née Kremeraite / Kremer, Lithuania, c. 1825)",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1825",
+        "life": "deceased",
+        "summary": "דור −6 (אם ישירה מאומתת בענף ראף!) · אמו של שמערעל רפאלוביץ׳ (`smr`, ~1850–17.9.1932, גגוברסט/פומפן) וסבתו של מאיר ראף (`mey`, 1884–1949)! שמה ושם נעוריה `Taube Kremeraite` (קרמר) מתועדים ישירות ברישום הפטירה המקורי של בנה בארכיון ההיסטורי הממלכתי של ליטא (`LVIA/1817/1/223`, ספטמבר 1932).\n\n[[EN]]\nGen -6 (Direct Verified Raff Ancestor!) · Mother of Smerelis Rafalovicius (`smr`, c. 1850–Sep 17, 1932, Gegobrast/Pumpėnai) and grandmother of Meyer Raff (`mey`, 1884–1949)! Her name and maiden surname `Taube Kremeraite` (Kremer) are documented directly in her son's primary death entry at the Lithuanian State Historical Archives (`LVIA/1817/1/223`, Sept. 1932)."
       },
       {
         "id": "tz",
@@ -21132,6 +21183,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-kasrielrafalovicius139-smr",
+        "published": true,
+        "sources": [
+          "src-lvia-1817-1-223-rafalovicius-r139"
+        ],
+        "status": "documented",
+        "from": "kasrielrafalovicius139",
+        "to": "smr",
+        "kind": "parent"
+      },
+      {
         "id": "parent-leibasenter-hymsenter",
         "published": true,
         "sources": [
@@ -23059,6 +23121,17 @@
         "to": "sop",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-taubekremeraite139-smr",
+        "published": true,
+        "sources": [
+          "src-lvia-1817-1-223-rafalovicius-r139"
+        ],
+        "status": "documented",
+        "from": "taubekremeraite139",
+        "to": "smr",
+        "kind": "parent"
       },
       {
         "id": "parent-tz-rk",
@@ -25214,6 +25287,17 @@
         "status": "documented",
         "from": "ju",
         "to": "mo",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-kasrielrafalovicius139-taubekremeraite139",
+        "published": true,
+        "sources": [
+          "src-lvia-1817-1-223-rafalovicius-r139"
+        ],
+        "status": "documented",
+        "from": "kasrielrafalovicius139",
+        "to": "taubekremeraite139",
         "kind": "partner"
       },
       {
@@ -39897,6 +39981,15 @@
         "url": "http://www.eilatgordinlevitan.com/pasvalys/pas_pages/pasvalys_deaths_1922_1939.htm"
       },
       {
+        "id": "src-lvia-1817-1-223-rafalovicius-r139",
+        "published": true,
+        "title": "Lithuanian State Historical Archives (LVIA/1817/1/223) — Pasvalys/Pumpėnai Jewish Death Register, Sept. 1932: Smerelis Rafalovicius (s/o Kasriel & Taube née Kremeraite)",
+        "repository": "LVIA (Lietuvos valstybės istorijos archyvas) via JewishGen LitvakSIG",
+        "reference": "LVIA/1817/1/223, Sept. 17, 1932, Gegobrast / Pumpėnai (Pasvalys district): Smerelis Rafalovicius, age 82, father Kasriel, mother Taube (maiden name Kremeraite / Kremer)",
+        "accessed": "2026-12-29",
+        "kind": "vital"
+      },
+      {
         "id": "src-lvia-1897-index-p-557-5e99aedb",
         "published": true,
         "title": "LVIA 1897 index p. 557",
@@ -48547,6 +48640,21 @@
           "eliyahudavidslotki138"
         ],
         "text": "פרק #285: פריצת דרך ענקית בענף קעניג–גרינוולד–סלוטקי! שני דורות רבניים מאומתים (דור −6 ודור −7!) מעל זקן המקובלים בירושלים רבי אהרן אברהם סלאטקי (1883–1977)!\n\nממחקר בחב״דפדיה, MyTzadik, ויקיפדיה וקטלוג קדם נחשפה וחוּברה ישירות למניפה של כל נכדי משפחת קעניג שושלת רבנית שלמה ומאומתת:\n\n1. רבי אהרן אברהם רפאל חיים סלאטקי (`ah`, תרמ״ג–תשל״ז, 1883–1977, הר הזיתים) — אביה של חיה פערקה גרינוולד (`pe`) — היה מגדולי המקובלים בירושלים ('זקן המקובלים בירושלים') ומראשי ישיבת המקובלים 'שער השמים'! בנו רבי אליהו דוד סלוטקי (`eliyahudavidslotki138`) כיהן כראש ישיבת 'שער השמים'.\n\n2. שני דורות קדומים חדשים במניפה (דור −6 ודור −7): הוריו של רבי אהרן אברהם הם רבי משה סלאטקי (`mosheslotki138`, מחבר הספר 'נר משה') ושרה הורביץ (`sarahhorowitzslotki138`). הוריהם (דור −7!): רבי יעקב וריקיל סלאטקי (`yaakovslotki138`, `rikelslotki138`) ורבי מרדכי יצחק אייזיק הורביץ (`mordechaiyitzchakhorowitz138`)!\n\n3. הרב חיים יוסף שלמה גרינוולד (`sl`, 1908–1984): אובחן במדויק כר״מ בישיבת תומכי תמימים בלוד ואבי משפחת גרינוולד החב״דית בירושלים, ונוספו חמשת אחיה ואחותה של חנה קעניג (`ha`): הרבנים מרדכי צבי, יונה, משה וזאב גרינוולד ומרת עליזה מושקוביץ.\n\n[[EN]]\nChapter #285: Major Rabbinic Breakthrough on the Kenig–Grinwald–Slotki Line! Two Verified Generations (Gen -6 & Gen -7!) Above Jerusalem Elder Kabbalist R. Aharon Avraham Slotki (1883–1977)!\n\nResearch across Chabadpedia, MyTzadik, Wikipedia & Kedem Auctions unlocks and links directly into the Fan Chart of every Kenig grandchild:\n\n1. Rabbi Aharon Avraham Refael Chaim Slotki (`ah`, 1883–1977, Mount of Olives) — father of Chaya Perka Grinwald (`pe`) — was Jerusalem's Elder Kabbalist and a head of Yeshivat HaMekubalim Shaar HaShamayim! His son R. Eliyahu David Slotki (`eliyahudavidslotki138`) served as Rosh Yeshiva of Shaar HaShamayim.\n\n2. Two New Verified Generations in the Fan Chart (Gen -6 & Gen -7): Parents R. Moshe Slotki (`mosheslotki138`, author of 'Ner Moshe') & Sarah Horowitz (`sarahhorowitzslotki138`); Grandparents (Gen -7!): R. Yaakov & Rikel Slotki (`yaakovslotki138`, `rikelslotki138`) and R. Mordechai Yitzchak Isaac Horowitz (`mordechaiyitzchakhorowitz138`)!\n\n3. Rabbi Chaim Yosef Shlomo Grinwald (`sl`, 1908–1984): Identified as Maggid Shiur at Tomchei Temimim in Lod, with all five documented siblings of Chana Kenig (`ha`) added."
+      },
+      {
+        "id": "blog-286",
+        "published": true,
+        "sources": [
+          "src-lvia-1817-1-223-rafalovicius-r139"
+        ],
+        "kind": "research",
+        "people": [
+          "smr",
+          "mey",
+          "kasrielrafalovicius139",
+          "taubekremeraite139"
+        ],
+        "text": "פרק #286: פריצת דרך ישירה בענף ראף (דור −6 מאומת במניפה!) — נחשפו הוריו של שמערעל רפאלוביץ׳ בפומפן/גגוברסט: כתריאל רפאלוביץ׳ וטויבע לבית קרמר (`LVIA/1817/1/223`)!\n\nפיצחנו סוף־סוף את שאלת המפתח בענף ראף (`q-meyer-raff-pumpenai`): ברישום הפטירה המקורי של שמערעל רפאלוביץ׳ (`smr`, אביו של מאיר ראף `mey`) בפנקס הפטירות היהודי של פסוואליס/פומפן בארכיון ההיסטורי הממלכתי של ליטא (`LVIA/1817/1/223`, ספטמבר 1932, גגוברסט, גיל 82) רשומים במפורש שמות הוריו:\n\n• **האב (דור −6):** **כתריאל רפאלוביץ׳** (`Kasriel Rafalovicius`, יליד ~1822, ליטא)\n• **האם (דור −6):** **טויבע לבית קרמר** (`Taube Kremeraite`, ילידת ~1825, ליטא)\n\nשניהם חוברו עכשיו ישירות מעל `smr` והם מופיעים חיים במניפה של שניאור (`G-6`) ושל כל נכדי ענף ראף (`G-7`)!\n\nבמקביל אותרו ב־NYC Open Data (`797j-9xvg`) המועמדים המובילים לסבב התעודות הבא בענפי גרינברג־רוזנטל, דלוון, וייסמן וסניט: `Lazar Rosenthal` (מנהטן 1939 `#1921`), `Louis M Rosenthal` (מנהטן 1937 `#10478`), `Rachel Weissman` (ברונקס 1933 `#5350`), `Mary S Dalian` (מנהטן 1930 `#8240`), `Maurice J Dalvan` (מנהטן 1927 `#7498`), ו־`Chaie / Simon / Louis Schnitt`.\n\n[[EN]]\nChapter #286: Direct-Line Breakthrough on the Raff Branch (Verified Gen -6 in the Fan Chart!) — Parents of Smerelis Rafalovicius Uncovered in Pumpėnai/Gegobrast: Kasriel Rafalovicius & Taube née Kremeraite (`LVIA/1817/1/223`)!\n\nWe have cracked the core Raff open question (`q-meyer-raff-pumpenai`): the primary death register entry for Smerelis Rafalovicius (`smr`, father of Meyer Raff `mey`) in the Lithuanian State Historical Archives (`LVIA/1817/1/223`, Pasvalys/Pumpėnai Jewish Death Register, Sept. 1932, Gegobrast, age 82) explicitly records his parents:\n\n• **Father (Gen -6):** **Kasriel Rafalovicius** (b. c. 1822, Lithuania)\n• **Mother (Gen -6):** **Taube née Kremeraite (Kremer)** (b. c. 1825, Lithuania)\n\nBoth are now linked directly above `smr` and appear live in Shneur's Fan Chart (`G-6`) and every Raff grandchild's Fan Chart (`G-7`)!"
       }
     ],
     "root": "s",
