@@ -5239,6 +5239,28 @@
         "summary": "עדות משפחתית · אלבום ראף\n\nאשת מקס פוקס וידידת המשפחה; אין ראיית קרבת דם.\n\nאשת מקס פוקס וידידת המשפחה; אין ראיית קרבת דם. (עמ׳ 21)\n\n[[EN]]\nFamily testimony · Raff album\n\nWife of Max Fox and family friend; no evidence of blood relationship."
       },
       {
+        "id": "emmelinepappas130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "name": "אמלין (קולחמירו) פאפאס",
+        "aliases": [
+          "Emmeline Colchamiro Pappas"
+        ],
+        "names": [
+          {
+            "value": "Emmeline (Colchamiro) Pappas",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "unknown",
+        "summary": "בת פרל וולטר פאפאס, נינת אליאס וספרנצה מצה קולחמירו ודור 5 לישולה קולחמירו ורחל גלאנוס מיואנינה (עלון קהילה קדושה יואנינה).\n\n[[EN]]\nDaughter of Pearl and Walter Pappas, great-granddaughter of Elias & Speranza (Matza) Colchamiro and great-great-granddaughter of Yesula Colchamiro & Rachel Galanos (KKJ Newsletter)."
+      },
+      {
         "id": "est",
         "published": true,
         "sources": [
@@ -5928,6 +5950,29 @@
         "summary": "מועמדת אחות לרוז דלוון (ילידת 11.5.1912, ניו יורק) · בת Louis Weissman ו-Ray Greenberg (NARA NUMIDENT)\n\nאותרה ב-NARA NUMIDENT (dt=3430, rid=1585573): Frances Weissman Klein (שם נעורים Frances Weissman), ילידת 11.5.1912 בניו יורק (שנתיים אחרי רוז דלוון ילידת 14.3.1910!), בת LOUIS WEISSMAN ו-RAY GREENBERG — מאשרת ש-Ray שימש ככינוי אנגלי לרחל גרינברג. מסומנת `?` עד לאימות משק בית משותף במפקד.\n\n[[EN]]\nCandidate sister of Rose Dalven (b. 11 May 1912, NY) · d/o Louis Weissman & Ray Greenberg (NARA NUMIDENT)\n\nLocated in NARA NUMIDENT (dt=3430, rid=1585573): Frances Weissman Klein (maiden Frances Weissman), born 11 May 1912 in New York (2 years after Rose Dalven, b. 14 Mar 1910!), daughter of LOUIS WEISSMAN and RAY GREENBERG — confirming Ray as an English alias for Rachel Greenberg. Marked `?` pending census household confirmation."
       },
       {
+        "id": "franklustigman130",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "possible",
+        "name": "פרנק לוסטיגמן (רוסיה/פולין) ?",
+        "aliases": [
+          "Frank Lustigman"
+        ],
+        "names": [
+          {
+            "value": "Frank Lustigman (Russia/Poland) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1850",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד) · אבי הרמן לוסטיגמן (#4833, ברונקס 1931) · נשוי ללאה גולדן (רוסיה)\n\nמפוענח ישירות מתעודת הפטירה המקורית של בנו הרמן לוסטיגמן (21.5.1931 #4833, 1057 Boynton Ave., ברונקס, גיל 54, חייט, קבורה Mt. Zion). אשתו של הרמן, פאני (לבית Vosnitza, #25731), קבורה אף היא ב־Mt. Zion.\n\n[[EN]]\nGen -6 Candidate · Father of Herman Lustigman (#4833, Bronx 1931) · Married to Leah Golden (Russia)\n\nDecoded directly from primary death certificate #4833 (May 21, 1931, 1057 Boynton Ave., Bronx, age 54, tailor, Mt. Zion Cemetery). Herman's widow Fanny (née Vosnitza, #25731, 1939) is also buried at Mt. Zion."
+      },
+      {
         "id": "freddubin",
         "published": true,
         "sources": [
@@ -6088,6 +6133,29 @@
         ],
         "life": "unknown",
         "summary": "דור −6 · טורקיה · אבי סרינה (שרה) לוי קולצ׳מירו\n\nאביה של סרינה (שרה) לבית לוי, אשת מתתיה (מת׳יו) קולצ׳מירו (c0). מתועד ישירות בתעודת הפטירה המקורית של בתו בברונקס (15.6.1936, #6037): Gabriel Levy, יליד טורקיה.\n\n[[EN]]\nGabriel Levy · Gen -6 · Turkey · Father of Sarina Colchamiro\n\nFather of Sarina (Sarah) Levy Colchamiro (w0), directly documented on her 1936 Bronx death certificate (#6037) as Gabriel Levy, born in Turkey."
+      },
+      {
+        "id": "georgestrongin130",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "possible",
+        "name": "ג׳ורג׳ סטרונגין (רוסיה, ~1835) ?",
+        "aliases": [
+          "George Strongin"
+        ],
+        "names": [
+          {
+            "value": "George Strongin (Russia, c. 1835) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1835",
+        "life": "deceased",
+        "summary": "דור −7 (מועמד) · אבי אברהם סטרונגין (#1201, ברוקלין 1925, גיל 65) · נשוי לרוז כהן (רוסיה)\n\nמפוענח ישירות מתעודת הפטירה #1201 (16.1.1925, 22 Stoddard Pl., ברוקלין, 40 שנה בארה״ב ~1885, קבורה Mt. Judah).\n\n[[EN]]\nGen -7 Candidate · Father of Abraham Strongin (#1201, Brooklyn 1925, age 65) · Married to Rose Cohen (Russia)\n\nDecoded directly from primary death certificate #1201 (Jan 16, 1925, 22 Stoddard Pl., Brooklyn, 40 yrs in US ~1885, Mt. Judah Cem.)."
       },
       {
         "id": "gershondalven",
@@ -6682,6 +6750,29 @@
         "summary": "בעלה של חיה (אידה) גרינברג · בן דודה הראשון של מולי פייגה טופל\n\nבעלה של חיה (אידה) גרינברג (אחותו של אפרים גרינברג). לפי תרשים 3, היה בנם של אחיה של גולדי ארליך טופל (צאצא לייבל אסטיין) ובן דודה הראשון של מולי פייגה טופל לוסטיגמן — קשר נישואין כפול בין ענף גרינברג לענף טופל–ארליך!\n\n[[EN]]\nHusband of Chaya (Ida) Greenberg · First cousin of Mollie Faiga Topel\n\nHusband of Chaya (Ida) Greenberg (sister of Ephraim Greenberg). Per Chart 3, he was the son of Goldie Erlich's brother (descendant of Leibel Estain) and first cousin to Mollie Faiga Topel Lustigman — a double marriage link connecting the Greenberg and Topel–Erlich families."
       },
       {
+        "id": "harrytopel130",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "possible",
+        "name": "הארי טופל (רוסיה, ~1825) ?",
+        "aliases": [
+          "Harry Topel"
+        ],
+        "names": [
+          {
+            "value": "Harry Topel (Russia, c. 1825) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1825",
+        "life": "deceased",
+        "summary": "דור −7 (מועמד) · אבי גרשון טופל (#15831, מנהטן 1939, גיל 87) · נשוי לרחל (רוסיה)\n\nמפוענח ישירות מתעודת הפטירה של בנו גרשון טופל (22.7.1939 #15831, 218 Madison St., נפח, גיל 87, קבורה Mt. Judah, מוסרת אשתו Anna Topel). אחד מאבות משפחת טופל הקדומים ביותר שתועדו בניו יורק!\n\n[[EN]]\nGen -7 Candidate · Father of Gershan Topel (#15831, Manhattan 1939, age 87) · Married to Rachel (Russia)\n\nDecoded directly from primary death certificate #15831 (Jul 22, 1939, 218 Madison St., blacksmith, age 87, Mt. Judah Cem., informant wife Anna Topel). Earliest documented Topel patriarch in NYC records."
+      },
+      {
         "id": "haya",
         "published": true,
         "sources": [
@@ -6801,6 +6892,53 @@
         "died": "1820",
         "life": "deceased",
         "summary": "דור −7/−6 מועמד (יליד ~1815–1820, רוסיה) · אבי בנימין ראף (25.3.1842–1911 #21484) · רעייתו רוז לוין\n\nאב קדום מועמד קדום במיוחד (יליד ~1815–1820) בענף ראף ברוסיה/ליטא. נזכר בתעודת הפטירה המקורית של בנו בנימין ראף (Benjamin Raff, ברוקלין 15.11.1911 #21484, יליד 25.3.1842 רוסיה, קבור בבית העלמין וושינגטון) לצד אמו Rose Levine. מסומן `?` עד להצלבה מול רשימות הרוויזיה של LVIA.\n\n[[EN]]\nGen −7/−6 candidate (b. ~1815–1820, Russia) · father of Benjamin Raff (25 Mar 1842–1911 #21484) · m. Rose Levine\n\nVery early Gen −7/−6 candidate (b. ~1815–1820) in the Russian/Lithuanian Raff cohort. Named on the original death certificate of his son Benjamin Raff (Brooklyn 15 Nov 1911 #21484, b. 25 Mar 1842 Russia, buried Washington Cem.) alongside mother Rose Levine. Marked `?` pending LVIA cross-check."
+      },
+      {
+        "id": "henrystrongin130",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "possible",
+        "name": "הנרי סטרונגין (רוסיה, ~1825) ?",
+        "aliases": [
+          "Henry Strongin"
+        ],
+        "names": [
+          {
+            "value": "Henry Strongin (Russia, c. 1825) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1825",
+        "life": "deceased",
+        "summary": "דור −7 (מועמד) · אבי וולף סטרונגין (#9626, ברוקלין 1917, יליד 1853)\n\nמפוענח ישירות מתעודת הפטירה המקורית של וולף סטרונגין (2.5.1917 #9626, 1516 Pitkin Ave., ברוקלין, גיל 64, חייט, קבורה Montefiore דרך A. Gutterman, 49 Orchard St.).\n\n[[EN]]\nGen -7 Candidate · Father of Wolff Strongin (#9626, Brooklyn 1917, b. 1853)\n\nDecoded directly from primary death certificate #9626 (May 2, 1917, 1516 Pitkin Ave., Brooklyn, age 64, tailor, Montefiore Cemetery via A. Gutterman, 49 Orchard St.)."
+      },
+      {
+        "id": "hermanraff130",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "possible",
+        "name": "הרמן ראף (רוסיה, ~1850) ?",
+        "aliases": [
+          "Herman L Raff"
+        ],
+        "names": [
+          {
+            "value": "Herman Raff (Russia, c. 1850) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1850",
+        "died": "4.3.1940",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד) · אבי סמואל ראף (#5998, ברוקלין 1934) · נשוי לאיידה בוראק (#6565, 1915, Washington Cem.)\n\nחיבור מוצלב מ־3 תעודות פטירה: סמואל ראף (#5998, 13.3.1934, 513 Henry St., גיל 57, 46 שנה בארה״ב ~1888, בעל ג׳ני) רשום כבן Herman Raff ו־Ida Burack (רוסיה) — בדיוק איידה ראף לבית בורק (#6565, 1915) הקבורה ב־Washington Cemetery!\n\n[[EN]]\nGen -6 Candidate · Father of Samuel Raff (#5998, Brooklyn 1934) · Married to Ida Burack (#6565, 1915, Washington Cem.)\n\nCross-linked from 3 NYC death records: Samuel Raff (#5998, Mar 13, 1934, 513 Henry St., age 57, 46 yrs in US ~1888, husband of Jennie) is recorded as son of Herman Raff & Ida Burack (Russia) — matching Ida Raff née Burck (#6565, 1915) at Washington Cemetery!"
       },
       {
         "id": "hershellust",
@@ -7255,6 +7393,29 @@
         ],
         "life": "unknown",
         "summary": "פול · מנהטן, ניו ג׳רזי, ברוקלין ועמנואל\n\nישראל נולד במנהטן ב־15 בדצמבר 1945, י״א בטבת תש״ו, לפי עדותו בראיון. ב־Ancestry רשומה 1946, ובעץ הזה ניתנה עדיפות לתאריך שאמר בעצמו. המשפחה עברה מברוקלין לניו ג׳רזי, והוא גדל באזור פרמוס. שש שנים ביקש אח קטן, ולבסוף נולד לואיס.\n\n§בית של שלוש שפות|בבית דיברו אנגלית. אצל הסבתא מצד אביו טעם מאכלים יווניים, ואת היידיש למד בדרך משלו. הוא נעזר בגרמנית שלמד ובספר שנועד ללמד דוברי יידיש אנגלית, וקרא אותו בכיוון ההפוך.\n\nבכיתה ה׳ היה היהודי היחיד בכיתה. כששאלה המורה למי הכוונה בשיר על בייסבול שמזכיר שופט בשמיים, הילדים חשבו על שופט המשחק. ישראל השיב שהכוונה לקב״ה.\n\n§מהמעבדה אל ההתוועדות|אחרי לימודי כימיה ברוצ׳סטר טייל באירופה באופנוע. מראה הקתדרלות עורר בו שאלה על מקומה של הדת בחייו. בוויסקונסין קרא עגנון וספרים על חסידות, השתתף בהפגנות נגד מלחמת וייטנאם והמשיך את לימודיו בשיקגו.\n\nלטקס סיום התיכון של לואיס ביקש כרטיס טיסה מסיבה נוספת. הוא רצה להשתתף ב״פגישות עם חב״ד״. בתש״ל השתתף בהתוועדות עם הרבי. האירוח בבית משפחת טאובר והקשר עם שלוחי שיקגו השפיעו עליו, ובהמשך למד בהדר התורה בקראון הייטס.\n\n§הבית והעבודה|שתי משפחות מארחות הציעו את השידוך עם מרים. רישיון הנישואין נרשם בברוקלין ב־1973. בשנה הראשונה למד בכולל. אחרי לידת בתם הרביעית חיפש עבודה בישראל ומצא. המשפחה עלתה עם ארבע הבנות, גרה בכפר חב״ד ועברה לעמנואל. שבעה ילדים נוספים נולדו בישראל. מרים תיארה את אהבתו לטיולים בארץ, בייחוד במקומות הנזכרים בתנ״ך.\n\nבדוח מחקר אמריקאי שמו מופיע לצד הארי גרגור. במרץ 1985 פורסם מאמר משותף על ממברנות לקיבוע חלבונים. פטנטים בשם פול ובשם ישראל כוללים פולימרים, שרף לחיטוי ומערכות לטיהור מים. שתי בקשות שהוגשו בהפרש של שבוע ב־1991 מציינות אותה כתובת בעמנואל. ב־1996 פורסם פטנט נוסף עם משה פרומר למתקן שבו המים עוברים בין שלושה תאים.\n\n[[EN]]\nPaul · Manhattan, New Jersey and Brooklyn\n\nIsrael gave his birthplace as Manhattan and his birthday as 15 December 1945, 11 Tevet 5706. A user tree differs.  He remembered being the only Jewish pupil in his fifth-grade class, recalling a teacher’s question about a baseball song.  Louis’s graduation was also a chance to attend a Chabad gathering. In 5730 he attended a gathering with the Rebbe and later studied in Crown Heights.  His name appears with Harry Gregor in a US research report. A March 1985 paper and patents under Paul and Israel concern membranes, polymers and water treatment. Two 1991 filings cite the same address in Emmanuel."
+      },
+      {
+        "id": "isaacblumenkrantz130",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "possible",
+        "name": "יצחק בלומנקרנץ (פולין, ~1850) ?",
+        "aliases": [
+          "Isaac Blumenkrantz"
+        ],
+        "names": [
+          {
+            "value": "Isaac Blumenkrantz (Poland, c. 1850) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1850",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד) · אבי מוריס בלומנקרנץ (#10674, ברוקלין 1948, יליד פולין ~1877) · נשוי לסופי (פולין)\n\nמפוענח ישירות מתעודת הפטירה #10674 (16.5.1948, 358 Osborn St., ברוקלין, גיל 71, אלמן שרה, מוסר בנו Herman Blumenkrantz, קבורה Mt. Lebanon).\n\n[[EN]]\nGen -6 Candidate · Father of Morris Blumenkrantz (#10674, Brooklyn 1948, b. Poland ~1877) · Married to Sophie (Poland)\n\nDecoded directly from primary death certificate #10674 (May 16, 1948, 358 Osborn St., Brooklyn, age 71, widower of Sarah, informant son Herman Blumenkrantz, Mt. Lebanon Cem.)."
       },
       {
         "id": "isaacchait110",
@@ -9884,6 +10045,29 @@
         "summary": "דור −6 · יוון (יואנינה) · אבי ג׳וליה מאזה קולצ׳מירו (ברונקס 1944 #4409)\n\nאביה של ג׳וליה מאזה קולצ׳מירו (w3, רעיית הרב ליאון קולצ׳מירו). אומת ישירות בתעודת הפטירה המקורית של בתו בברונקס (23.4.1944, #4409): \"Name of Father: Morris Mazza, Birthplace: Greece\".\n\n[[EN]]\nMorris Mazza · Gen -6 · Greece · Father of Julia Colchamiro (#4409)\n\nVerified Gen -6 father of Julia (Mazza) Colchamiro (w3), directly documented on her 1944 Bronx death certificate (#4409) as Morris Mazza, born in Greece."
       },
       {
+        "id": "morrissenter130",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "possible",
+        "name": "מוריס סנטר (רוסיה, ~1840) ?",
+        "aliases": [
+          "Morris Senter"
+        ],
+        "names": [
+          {
+            "value": "Morris Senter (Russia, c. 1840) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1840",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד) · אבי הארי סנטר (#8432, ברוקלין 1936, יליד 1865, קבורה Mt. Zion)\n\nמפוענח ישירות מתעודת הפטירה #8432 (9.4.1936, 730 Sheppard Ave., ברוקלין, גיל 71, בעל אווה סנטר; המוסר הוא בנו Hyman Senter, קבורה Mt. Zion — אותו בית עלמין ואותו שם פרטי כמו חיים סנטר שלנו!).\n\n[[EN]]\nGen -6 Candidate · Father of Harry Senter (#8432, Brooklyn 1936, b. 1865, Mt. Zion Cem.)\n\nDecoded directly from primary death certificate #8432 (Apr 9, 1936, 730 Sheppard Ave., Brooklyn, age 71, husband of Eva Senter; informant son Hyman Senter, buried Mt. Zion — same cemetery and given name as our Hyman Senter!)."
+      },
+      {
         "id": "moses_kalchamiro_1917_candidate",
         "published": true,
         "sources": [
@@ -10065,6 +10249,28 @@
         "died": "1905",
         "life": "deceased",
         "summary": "אב מתועד בתעתיקים 1900–1905 · פומפנאי\n\nתעתיק רישום M13, 21.11.1900, לפומפנאי, מונה Manel Kusiel בן Movsha Khaim בן Ionel ו-Khase Freide בת Manel Kusiel Sandler. ב-F13 מ-13.9.1902 מופיעה Iente Feiga עם אותם שמות הורים, וב-F6/F7 מ-24.4.1905 מופיעות תאומות Geshe Rivka ו-Rokhe Zisla. LVIA1226/1/2051, סרט 2328284 פריט 2. אין לקבוע מיהו Ionel או קשר לאברהם לייב, להנה או לסמרל.\n\n[[EN]]\nFather named in 1900–1905 transcripts · Pumpėnai\n\nThe secondary transcript of Pumpėnai birth M13, 21 Nov 1900, gives Manel Kusiel, son of Movsha Khaim son of Ionel and Khase Freide daughter of Manel Kusiel Sandler. F13, 13 Sep 1902, records Iente Feiga with matching parental names; entries F6/F7, 24 Apr 1905, list twins Geshe Rivka and Rokhe Zisla. LVIA1226/1/2051, film 2328284 item 2. Ionel’s identity and kinship to Abram Leib, Hene or Smerel are unproven."
+      },
+      {
+        "id": "murielcolch130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "name": "מיוריאל קולחמירו",
+        "aliases": [
+          "Muriel Colchamiro"
+        ],
+        "names": [
+          {
+            "value": "Muriel Colchamiro",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "deceased",
+        "summary": "רעיית אוסקר קולחמירו ואמה של פרל קולחמירו פאפאס (עלון קהילה קדושה יואנינה).\n\n[[EN]]\nWife of Oscar Colchamiro and mother of Pearl Colchamiro Pappas (KKJ Monthly Newsletter)."
       },
       {
         "id": "murraynaleboff",
@@ -11450,6 +11656,28 @@
         "summary": "סבו של ישראל · פרבזה וניו יורק\n\nהתמונה בעמוד 44 מזהה אותו כסבו של ישראל. לפי חוברת יאנינה הוא היה מפרבזה ונישא לאסתר מיואנינה. החוברת מספרת שבחר שלא לדרוש נדוניה.\n\nהוא היגר לפני שאר המשפחה. חוברת הקהילה מציינת 1905 והסקירה הביוגרפית 1906. אשתו ושניים מהילדים הגיעו ב־1909. המשפחה התיישבה בלואר איסט סייד.\n\nבמפתח מאונט כרמל מופיע Israel Dalven בחלקת אחוות יאנינה בתאריך 7 באפריל 1929. זו התאמה אפשרית לרישום הפטירה בעץ, ללא זיהוי עצמאי של המצבה.\n\nתעודת הפטירה המקורית במנהטן (#10438, 7.4.1929, Bellevue Hospital) אומתה בהצלבה מלאה: גיל 65, רוכל (Peddler), 20 שנה בארה״ב, כתובת מגורים 43-09 47 Avenue, Long Island City — זהה מילה במילה לכתובת בנו ד״ר ג׳וזף דלוון בתעודת הנישואין שלו 3 חודשים מאוחר יותר (#10042). אביו מאומת כ־Joseph (יליד יוון); שדה שם האם הושאר ריק (ילידת יוון). הקבורה התקיימה ב־8.4.1929 בבית העלמין Mt. Carmel דרך Louis Diamond (252 Broome St) בהזמנת Mrs. Dalven (wife); בגב התעודה כתב הקברן בטעות Joseph Dalven בשורת הנפטר.\n\nמאגר בית העלמין הר הכרמל (אגודת Brotherhood of Janina) מאמת את חלקת הקבורה של ישראל דלוון: חלקה 1-D-2-G-2 (id=6290024, נפטר 7.4.1929). באותה אגודה קבור גם גרשון דלוון (נפטר 14.8.1943, חלקה 2-8-3-4-26; תעודת פטירה ברונקס #8374 רושמת אב Joseph Dalven ואם Jennie Dalven מיוון) — מועמד חזק לאח או אח־למחצה, נשמר בקשרים לבדיקה עד להוכחה ישירה.\n\nהקדשת בתו רחל (ריי) דלוון בספרה Modern Greek Poetry (1949): הקדישה את הספר לאביה ישראל, \"שממנו שמעתי את שירי העם היווניים הראשונים שלי\".\n\n[[EN]]\nIsrael’s grandfather · Preveza and New York\n\nThe photograph on p. 44 identifies Israel’s grandfather. The community booklet says he came from Preveza and married Esther of Ioannina without asking for a dowry. He emigrated first. The booklet says 1905 and a biography says 1906. His wife and two children followed in 1909, settling on the Lower East Side. The Mount Carmel index includes an Israel Dalven. His identity remains unconfirmed.\n\nDedicated by his daughter Rae Dalven in Modern Greek Poetry (1949) as the father \"from whom I heard my first Greek folk songs.\""
       },
       {
+        "id": "oscarcolch130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "name": "אוסקר קולחמירו",
+        "aliases": [
+          "Oscar Colchamiro"
+        ],
+        "names": [
+          {
+            "value": "Oscar Colchamiro",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "deceased",
+        "summary": "בנם של אליאס קולחמירו (`c9`) וספרנצה מצה (`w9`), נכדם של ישולה קולחמירו ורחל גלאנוס · נשוי למיוריאל קולחמירו (עלון קהילה קדושה יואנינה).\n\n[[EN]]\nSon of Elias Colchamiro and Speranza Matza, grandson of Yesula Colchamiro and Rachel Galanos; married to Muriel Colchamiro (KKJ Monthly Newsletter)."
+      },
+      {
         "id": "ovadiasoloman115",
         "published": true,
         "sources": [
@@ -11513,6 +11741,28 @@
         "summary": "לבית סלוטקי\n\nהגיעה ממשפחה ותיקה בארץ עם זיקות לחברון ולצפת. נכדה מתאר את הקשר עם אביה, אהרן אברהם, ואת חבילות הממתקים שהעביר בילדותו.\n\n[[EN]]\nBorn סלוטקי\n\nShe came from a long-established family connected to Hebron and Safed. Her grandson recalled her father אהרן אברהם."
       },
       {
+        "id": "pearlcolch130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "name": "פרל קולחמירו פאפאס",
+        "aliases": [
+          "Pearl Colchamiro Pappas"
+        ],
+        "names": [
+          {
+            "value": "Pearl Colchamiro Pappas",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "unknown",
+        "summary": "בתם של אוסקר ומיוריאל קולחמירו, נכדת אליאס וספרנצה מצה קולחמירו · נשואה לוולטר פאפאס ואמה של אמלין (עלון קהילה קדושה יואנינה).\n\n[[EN]]\nDaughter of Oscar and Muriel Colchamiro, granddaughter of Elias and Speranza (Matza) Colchamiro; married to Walter Pappas, mother of Emmeline (KKJ Newsletter)."
+      },
+      {
         "id": "pearlraffsiegel",
         "published": true,
         "sources": [
@@ -11534,6 +11784,30 @@
         ],
         "life": "unknown",
         "summary": "עדות משפחתית · אלבום ראף\n\nבת לואיס, האח למחצה של מאייר; נישאה לסטנלי סיגל.\n\nבת לואיס, האח למחצה של מאייר; נישאה לסטנלי סיגל. (עמ׳ 7)\n\n[[EN]]\nFamily testimony · Raff album\n\nDaughter of Louis, Meyer’s half-brother; married Stanley Siegel."
+      },
+      {
+        "id": "pesachsenter130",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "possible",
+        "name": "פסח (Tesch) סנטר (רוסיה, ~1845) ?",
+        "aliases": [
+          "Tesch Senter",
+          "Pesach Senter"
+        ],
+        "names": [
+          {
+            "value": "Pesach [Tesch] Senter (Russia, c. 1845) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1845",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד) · אבי יצחק סנטר (#926, מנהטן 1936, גיל 65) · נשוי לרבקה לוין (רוסיה)\n\nמפוענח ישירות מתעודת הפטירה #926 (9.1.1936, 20 Ft. Washington Ave., חייט, 42 שנה בניו יורק ~1894, בעל פרל סנטר, קבורה Washington Cem.).\n\n[[EN]]\nGen -6 Candidate · Father of Isaac Senter (#926, Manhattan 1936, age 65) · Married to Rebecca Levine (Russia)\n\nDecoded directly from primary death certificate #926 (Jan 9, 1936, 20 Ft. Washington Ave., tailor, 42 yrs in NYC ~1894, husband of Pearl Senter, Washington Cem.)."
       },
       {
         "id": "philipisraelraff",
@@ -12865,6 +13139,30 @@
         "summary": "דור −6 מועמד (רוסיה/ליטא, יליד ~1830–1835) · אבי שמעיה חייט (1858–1930 #4842) · רעייתו אנני לואיס\n\nאב קדום מועמד מדור −6 בקבוצת חייט/קאייט בניו יורק. נזכר בתעודת הפטירה המקורית של בנו שמעיה חייט (Schmaie Chait, ברונקס 8.6.1930 #4842, בן 72, יליד 1858 רוסיה, קבור בהר ציון) לצד אמו Annie Lewis. מסומן עם סימן שאלה עד להצלבה עם רשומות LVIA של פומפיאן.\n\n[[EN]]\nGen −6 candidate (Russia/Lithuania, b. ~1830–1835) · father of Schmaie Chait (1858–1930 #4842) · m. Annie Lewis\n\nGen −6 candidate in the NYC Chait/Kayet cohort. Named on the original death certificate of his son Schmaie Chait (Bronx 8 Jun 1930 #4842, age 72, b. 1858 Russia, buried Mt. Zion) alongside mother Annie Lewis. Marked with ? pending LVIA Pumpėnai revision list cross-check."
       },
       {
+        "id": "shragaraff130",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "possible",
+        "name": "שרגא (Sharga) ראף (רוסיה, ~1875) ?",
+        "aliases": [
+          "Sharga Raff",
+          "Shraga Raff"
+        ],
+        "names": [
+          {
+            "value": "Shraga [Sharga] Raff (Russia, c. 1875) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1875",
+        "life": "deceased",
+        "summary": "דור −5 (מועמד) · אבי אתל ראף שנישאה לישראל וולפמן (#17921, מנהטן 14.6.1924) · נשוי לשפרה (Shipa) סוזן (רוסיה)\n\nמפוענח ישירות מתעודת הנישואין המקורית #17921 (14.6.1924, 378 E. 4 St., מנהטן).\n\n[[EN]]\nGen -5 Candidate · Father of Ethel Raff (married Israel Wolfman, #17921, Manhattan Jun 14, 1924) · Married to Shifra [Shipa] Sosen (Russia)\n\nDecoded directly from primary marriage certificate #17921 (Jun 14, 1924, 378 E. 4 St., Manhattan)."
+      },
+      {
         "id": "shwein",
         "published": true,
         "sources": [
@@ -14100,6 +14398,28 @@
         ],
         "life": "unknown",
         "summary": "ספרנצה (ננסי) מאצה · בת סם ובקולה מאצה · הפליגה ב־S.S. La Touraine (2.6.1906) · נישאה 23.10.1908\n\nנקראה גם ננסי. לפי אתר הצאצאים יצאה מנמל לה האבר ב־1906 והגיעה לניו יורק. נישאה לאליאס ב־23 באוקטובר 1908. משפחתה העלתה לרשת סרטים מהמפגשים המשפחתיים.\n\n[[EN]]\nAlso called Nancy. Descendants say she sailed from Le Havre in 1906 to New York, where she married Elias."
+      },
+      {
+        "id": "walterpappas130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "name": "וולטר פאפאס",
+        "aliases": [
+          "Walter Pappas"
+        ],
+        "names": [
+          {
+            "value": "Walter Pappas",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "unknown",
+        "summary": "בעלה של פרל קולחמירו פאפאס ואביה של אמלין (עלון קהילה קדושה יואנינה).\n\n[[EN]]\nHusband of Pearl Colchamiro Pappas and father of Emmeline (KKJ Newsletter)."
       },
       {
         "id": "wei",
@@ -16693,6 +17013,18 @@
         "status": "documented",
         "from": "c9",
         "to": "c9_terr",
+        "kind": "parent",
+        "lineage": "biological"
+      },
+      {
+        "id": "parent-c9-oscarcolch130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "from": "c9",
+        "to": "oscarcolch130",
         "kind": "parent",
         "lineage": "biological"
       },
@@ -19374,6 +19706,18 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-murielcolch130-pearlcolch130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "from": "murielcolch130",
+        "to": "pearlcolch130",
+        "kind": "parent",
+        "lineage": "biological"
+      },
+      {
         "id": "parent-murraynaleboff-louisnaleboff",
         "published": true,
         "sources": [
@@ -19614,6 +19958,18 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-oscarcolch130-pearlcolch130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "from": "oscarcolch130",
+        "to": "pearlcolch130",
+        "kind": "parent",
+        "lineage": "biological"
+      },
+      {
         "id": "parent-pe-ha",
         "published": true,
         "sources": [
@@ -19622,6 +19978,18 @@
         "status": "documented",
         "from": "pe",
         "to": "ha",
+        "kind": "parent",
+        "lineage": "biological"
+      },
+      {
+        "id": "parent-pearlcolch130-emmelinepappas130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "from": "pearlcolch130",
+        "to": "emmelinepappas130",
         "kind": "parent",
         "lineage": "biological"
       },
@@ -21198,6 +21566,18 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-w9-oscarcolch130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "from": "w9",
+        "to": "oscarcolch130",
+        "kind": "parent",
+        "lineage": "biological"
+      },
+      {
         "id": "parent-w9-raycolch115",
         "published": true,
         "sources": [
@@ -21206,6 +21586,18 @@
         "status": "documented",
         "from": "w9",
         "to": "raycolch115",
+        "kind": "parent",
+        "lineage": "biological"
+      },
+      {
+        "id": "parent-walterpappas130-emmelinepappas130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "from": "walterpappas130",
+        "to": "emmelinepappas130",
         "kind": "parent",
         "lineage": "biological"
       },
@@ -22338,6 +22730,17 @@
         "kind": "partner"
       },
       {
+        "id": "partner-murielcolch130-oscarcolch130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "from": "murielcolch130",
+        "to": "oscarcolch130",
+        "kind": "partner"
+      },
+      {
         "id": "partner-old-ster",
         "published": true,
         "sources": [
@@ -22346,6 +22749,17 @@
         "status": "documented",
         "from": "old",
         "to": "ster",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-pearlcolch130-walterpappas130",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas"
+        ],
+        "status": "documented",
+        "from": "pearlcolch130",
+        "to": "walterpappas130",
         "kind": "partner"
       },
       {
@@ -26537,6 +26951,28 @@
         ]
       },
       {
+        "id": "evt-doris-greenberg-1999",
+        "published": true,
+        "sources": [
+          "src-nyc-opendata-797j-9xvg-r129"
+        ],
+        "status": "documented",
+        "people": [
+          "dorisg",
+          "eliezermordechairosenthal129"
+        ],
+        "kind": "death",
+        "date": "1.11.1999",
+        "year": 1999,
+        "text": "פטירת דבורה (דוריס) גרינברג בת ר׳ אליעזר מרדכי רוזנטל (כ״ב בחשוון תש״ס, גיל 87).\n\n[[EN]]\nDeath of Doris (Dvora) Greenberg, daughter of R. Eliezer Mordechai Rosenthal (Nov 1, 1999 / 22 Cheshvan 5760, age 87).",
+        "locations": [
+          {
+            "place": "new-york",
+            "role": "site"
+          }
+        ]
+      },
+      {
         "id": "evt-dr-joseph-dalven-1929",
         "published": true,
         "sources": [
@@ -26577,6 +27013,78 @@
           {
             "place": "new-york",
             "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "evt-gershan-topel-1939",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "documented",
+        "people": [
+          "harrytopel130"
+        ],
+        "kind": "death",
+        "date": "22.7.1939",
+        "year": 1939,
+        "text": "פטירת גרשון בן הארי טופל ורחל במנהטן (#15831, 218 Madison St., גיל 87, נפח), קבורה בבית העלמין Mt. Judah.\n\n[[EN]]\nDeath of Gershan Topel (s/o Harry Topel & Rachel, age 87, blacksmith) at 218 Madison St., Manhattan (#15831); buried at Mt. Judah Cemetery.",
+        "locations": [
+          {
+            "place": "new-york",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "evt-harry-senter-1936",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "documented",
+        "people": [
+          "morrissenter130",
+          "hymsenter"
+        ],
+        "kind": "death",
+        "date": "9.4.1936",
+        "year": 1936,
+        "text": "פטירת הארי בן מוריס סנטר בברוקלין (#8432, יליד 1865 רוסיה), מוסר בנו Hyman Senter, קבורה בבית העלמין Mt. Zion.\n\n[[EN]]\nDeath of Harry Senter (s/o Morris Senter, b. 1865 Russia) in Brooklyn (#8432), informant son Hyman Senter; buried at Mt. Zion Cemetery.",
+        "locations": [
+          {
+            "place": "brooklyn",
+            "role": "site"
+          },
+          {
+            "place": "queens",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "evt-herman-lustigman-1931",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "documented",
+        "people": [
+          "franklustigman130"
+        ],
+        "kind": "death",
+        "date": "21.5.1931",
+        "year": 1931,
+        "text": "פטירת הרמן בן פרנק לוסטיגמן ולאה גולדן בברונקס (#4833, 1057 Boynton Ave.), קבורה בבית העלמין Mt. Zion.\n\n[[EN]]\nDeath of Herman Lustigman (s/o Frank Lustigman & Leah Golden) at 1057 Boynton Ave., Bronx (#4833); buried at Mt. Zion Cemetery.",
+        "locations": [
+          {
+            "place": "bronx",
+            "role": "site"
+          },
+          {
+            "place": "queens",
+            "role": "burial"
           }
         ]
       },
@@ -26765,6 +27273,27 @@
         ]
       },
       {
+        "id": "evt-pasvalys-chait-1859",
+        "published": true,
+        "sources": [
+          "src-lvia-728-1-443-pasvalys-marriages-1859"
+        ],
+        "status": "documented",
+        "people": [
+          "abramchait126"
+        ],
+        "kind": "marriage",
+        "date": "1859",
+        "year": 1859,
+        "text": "נישואי יענקל בן אברם חאייט וטייבה רחה בפסווליס, ליטא (LVIA 728/1/443) — מהרישומים המוקדמים ביותר של משפחת חאייט באזור פומפן.\n\n[[EN]]\nMarriage of Yankel ben Abram Chait and Taiba Rakha in Pasvalys, Lithuania (LVIA 728/1/443) — one of the earliest Chait/Khait records in the Pumpėnai region.",
+        "locations": [
+          {
+            "place": "pasvalys",
+            "role": "site"
+          }
+        ]
+      },
+      {
         "id": "evt-rachel-colchamiro-death-1917",
         "published": true,
         "sources": [
@@ -26897,6 +27426,31 @@
           {
             "place": "new-york",
             "role": "destination"
+          }
+        ]
+      },
+      {
+        "id": "evt-wolff-strongin-1917",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "documented",
+        "people": [
+          "henrystrongin130"
+        ],
+        "kind": "death",
+        "date": "2.5.1917",
+        "year": 1917,
+        "text": "פטירת וולף בן הנרי סטרונגין בברוקלין (#9626, 1516 Pitkin Ave., יליד 1853 רוסיה), קבורה בבית העלמין מונטיפיורי.\n\n[[EN]]\nDeath of Wolff strongin (s/o Henry Strongin, b. 1853 Russia) at 1516 Pitkin Ave., Brooklyn (#9626); buried at Montefiore Cemetery.",
+        "locations": [
+          {
+            "place": "brooklyn",
+            "role": "site"
+          },
+          {
+            "place": "queens",
+            "role": "burial"
           }
         ]
       },
@@ -27232,14 +27786,17 @@
       {
         "id": "cert-abraham-strongin-1925",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "d28edb9cd0009d10b5225fed04423cde646dac9a125b0d5995ad4ccb64588242",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: אברהם סטרונגין — ברוקלין 1925 (#1201, גיל 65)",
-        "translation": "Death Certificate: Abraham Strongin — Brooklyn 1925 (#1201, age 65)",
+        "caption": "תעודת פטירה: אברהם סטרונגין (#1201, ברוקלין 16.1.1925, גיל 65) — בן George Strongin ו־Rose Cohen (רוסיה), 40 שנה בארה״ב, קבורה Mt. Judah",
+        "translation": "Death Certificate: Abraham Strongin (#1201, Brooklyn Jan 16, 1925, 22 Stoddard Pl., age 65, 40 yrs in US) — son of George Strongin & Rose Cohen (Russia), Mt. Judah Cem.",
         "people": [
-          "hymsenter",
-          "jensculler"
+          "georgestrongin130",
+          "hymsenter"
         ],
         "kind": "document"
       },
@@ -27264,8 +27821,8 @@
         "status": "documented",
         "sha256": "be99fb736aba17b6d0a3b5bc0d360fd006d30679b56edae1b80667801aef4baa",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: אנה ריין — ברוקלין 1923 (#2179)",
-        "translation": "Death Certificate: Anna Rein — Brooklyn 1923 (#2179)",
+        "caption": "שלילת GPS: אנה ריין (#2179, ברוקלין 30.1.1923, ילידת 10.1.1866 אוסטריה) — בת Jacob & Lena Ehrenrich, קבורה Mt. Hebron",
+        "translation": "GPS Exclusion: Anna Rein (#2179, Brooklyn Jan 30, 1923, b. Jan 10, 1866 Austria) — d/o Jacob & Lena Ehrenrich (Austria), Mt. Hebron Cem.",
         "people": [
           "s"
         ],
@@ -27277,8 +27834,8 @@
         "status": "documented",
         "sha256": "99812c07829fa45adcc4d12c3017722d677b17cf1115391f4efceceb9c8b94d9",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: בנימין ריין — ברוקלין 1932 (#16100)",
-        "translation": "Death Certificate: Benjamin Rein — Brooklyn 1932 (#16100)",
+        "caption": "שלילת GPS: בנימין ריין (#16100, ברוקלין 4.8.1932, יליד 30.7.1857 אוסטריה) — בן Morris Rein ו־Anna Singer, בעל Pauline, קבורה Beth David",
+        "translation": "GPS Exclusion: Benjamin Rein (#16100, Brooklyn Aug 4, 1932, b. Jul 30, 1857 Austria, butcher) — s/o Morris Rein & Anna Singer (Austria), husband of Pauline, Beth David Cem.",
         "people": [
           "s"
         ],
@@ -27301,58 +27858,67 @@
       {
         "id": "cert-esther-pearlman-1926",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "fcf9b36a9b2c2faff27ea08bc351100b9816db4558b4b1f76ba6de694f57e929",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: אסתר (סמית) פרלמן — ברוקלין 1926 (#16833)",
-        "translation": "Death Certificate: Esther (Smith) Pearlman — Brooklyn 1926 (#16833)",
+        "caption": "שלילת GPS: תעודת פטירה אסתר פרלמן (#16833, ברוקלין 1926) — בת Max Lipsky ו־Sara Lipnotsky (לא אסתר סמית)",
+        "translation": "GPS Exclusion: Death Certificate of Esther Pearlman (#16833, Brooklyn Aug 7, 1926, age 53) — daughter of Max Lipsky & Sara Lipnotsky (Russia), Mt. Judah Cem.; NOT Annie Smith's sister Esther (Smith) Pearlman.",
         "people": [
-          "estsmith",
-          "ann",
-          "sampearlman"
+          "s"
         ],
         "kind": "document"
       },
       {
         "id": "cert-ethel-raff-1924",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "bb4f57fed6bc1e98a7e6cc97fba902930699777a812dfb0d3bddb3f230dac928",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: אתל ראף — מנהטן 1924 (#17921)",
-        "translation": "Death Certificate: Ethel Raff — Manhattan 1924 (#17921)",
+        "caption": "תעודת נישואין: ישראל וולפמן × אתל ראף (#17921, מנהטן 14.6.1924) — בת Sharga [Shraga] Raff ו־Shipa Sosen (רוסיה)",
+        "translation": "Marriage Certificate: Israel Wolfman × Ethel Raff (#17921, Manhattan Jun 14, 1924, 378 E. 4 St.) — daughter of Sharga [Shraga] Raff & Shipa Sosen (Russia).",
         "people": [
-          "mey",
-          "smr"
+          "shragaraff130",
+          "mey"
         ],
         "kind": "document"
       },
       {
         "id": "cert-fanny-lustigman-1939",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "17ca85fcc041d45bb29a9eaf4c7a9093b5fa9dcc05bb6344f59a4620aa36f3fd",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: פאני לוסטיגמן — מנהטן 1939 (#25731)",
-        "translation": "Death Certificate: Fanny Lustigman — Manhattan 1939 (#25731)",
+        "caption": "תעודת פטירה: פאני לוסטיגמן (#25731, מנהטן 18.12.1939, גיל 53) — אלמנת Hyman [Herman] Lustigman, בת Frank Vosnitza ו־Esther Raisell, בן Harry, קבורה Mt. Zion",
+        "translation": "Death Certificate: Fanny Lustigman (#25731, Manhattan Dec 18, 1939, 201 W. 92 St., age 53) — widow of Hyman [Herman], d/o Frank Vosnitza & Esther Raisell, informant son Harry Lustigman, Mt. Zion Cem.",
         "people": [
-          "fraidellust",
-          "yitzlust",
-          "moshelust"
+          "franklustigman130",
+          "fraidellust"
         ],
         "kind": "document"
       },
       {
         "id": "cert-gershan-topel-1939",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "a35e9a09c8ca62e938bd18a0ef2578668150ce3c37c7658c43fd21ef45d9101d",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: גרשון טופל — מנהטן 1939 (#15831, גיל 87)",
-        "translation": "Death Certificate: Gershan Topel — Manhattan 1939 (#15831, age 87)",
+        "caption": "תעודת פטירה: גרשון טופל (#15831, מנהטן 22.7.1939, גיל 87, נפח) — בן Harry Topel ורחל (רוסיה), בעל Anna Topel, קבורה Mt. Judah",
+        "translation": "Death Certificate: Gershan Topel (#15831, Manhattan Jul 22, 1939, age 87, 218 Madison St., blacksmith) — son of Harry Topel & Rachel (Russia), husband of Anna Topel, Mt. Judah Cem.",
         "people": [
+          "harrytopel130",
           "metopel",
-          "fraidellust",
           "beryltoppel126"
         ],
         "kind": "document"
@@ -27363,8 +27929,8 @@
         "status": "documented",
         "sha256": "104c8e88d8099a753033f1d78d310d72209af1ba9539fc339493d37bd35a67b6",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: חנה ריין — ברוקלין 1946 (#11877)",
-        "translation": "Death Certificate: Hannah Rein — Brooklyn 1946 (#11877)",
+        "caption": "שלילת GPS: חנה ריין (#11877, ברוקלין 5.6.1946, ילידת 2.5.1875 אוסטריה) — בת Morris Alexander ו־Betty Tannenbaum, אשת Herman, קבורה Mt. Hebron",
+        "translation": "GPS Exclusion: Hannah Rein (#11877, Brooklyn Jun 5, 1946, b. May 2, 1875 Austria) — wife of Herman, d/o Morris Alexander & Betty Tannenbaum (Austria), Mt. Hebron Cem.",
         "people": [
           "s"
         ],
@@ -27373,71 +27939,84 @@
       {
         "id": "cert-harry-senter-1936",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "74eaab0e04bdc50fdff91a7405e9d199792c217678f7ffba64928693399bbe37",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: הארי סנטר — ברוקלין 1936 (#8432)",
-        "translation": "Death Certificate: Harry Senter — Brooklyn 1936 (#8432)",
+        "caption": "תעודת פטירה: הארי סנטר (#8432, ברוקלין 9.4.1936, יליד 1865, גיל 71) — בן Morris Senter (רוסיה), בעל Eva, מוסר בנו Hyman Senter, קבורה Mt. Zion",
+        "translation": "Death Certificate: Harry Senter (#8432, Brooklyn Apr 9, 1936, 730 Sheppard Ave., b. 1865 Russia, age 71) — son of Morris Senter (Russia), husband of Eva, informant son Hyman Senter, Mt. Zion Cem.",
         "people": [
-          "hymsenter",
-          "jensculler"
+          "morrissenter130",
+          "hymsenter"
         ],
         "kind": "document"
       },
       {
         "id": "cert-herman-lustigman-1931",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "395a480673ae69d05261d02fd2a5a6f14674e01edad7b600c399ffc5663927dd",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: הרמן לוסטיגמן — ברונקס 1931 (#4833)",
-        "translation": "Death Certificate: Herman Lustigman — Bronx 1931 (#4833)",
+        "caption": "תעודת פטירה: הרמן לוסטיגמן (#4833, ברונקס 21.5.1931, גיל 54, חייט) — בן Frank Lustigman ו־Leah Golden (רוסיה), קבורה Mt. Zion",
+        "translation": "Death Certificate: Herman Lustigman (#4833, Bronx May 21, 1931, 1057 Boynton Ave., age 54, tailor) — son of Frank Lustigman & Leah Golden (Russia), Mt. Zion Cem.",
         "people": [
+          "franklustigman130",
           "fraidellust",
-          "yitzlust",
-          "moshelust"
+          "yitzlust"
         ],
         "kind": "document"
       },
       {
         "id": "cert-isaac-senter-1936",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "9feb32b698c91072d5a8846c06f7e0e9c88a428653fd0bf835ac6fb9dfb1dccc",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: יצחק סנטר — מנהטן 1936 (#926)",
-        "translation": "Death Certificate: Isaac Senter — Manhattan 1936 (#926)",
+        "caption": "תעודת פטירה: יצחק סנטר (#926, מנהטן 9.1.1936, גיל 65) — בן Pesach [Tesch] ו־Rebecca Levine (רוסיה), 42 שנה בניו יורק, קבורה Washington Cem.",
+        "translation": "Death Certificate: Isaac Senter (#926, Manhattan Jan 9, 1936, 20 Ft. Washington Ave., age 65) — son of Tesch [Pesach] & Rebecca Levine (Russia), husband of Pearl, Washington Cem.",
         "people": [
-          "hymsenter",
-          "jensculler"
+          "pesachsenter130",
+          "hymsenter"
         ],
         "kind": "document"
       },
       {
         "id": "cert-joseph-raffalovitz-1916",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "650c1c37f321bed48ba8fd1ba2feedac0a64c6cef5f70bbb4396ad27f29a12b0",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: יוסף רפאלוביץ׳ — ברוקלין 1916 (#3370, גיל 72)",
-        "translation": "Death Certificate: Joseph Raffalovitz — Brooklyn 1916 (#3370, age 72)",
+        "caption": "שלילת GPS: יוסף רפאלוביץ׳ (#3370, ברוקלין 7.2.1916, יליד 1844) — יליד רומניה, בן Bernard (לא ענף פומפן ליטא)",
+        "translation": "GPS Exclusion: Joseph Raffalovitz (#3370, Brooklyn Feb 7, 1916, b. Jun 1844 Roumania, age 72) — son of Bernard (Roumania), Washington Cem.; Romanian branch, excluded from Lithuanian Pumpėnai line.",
         "people": [
-          "mey",
-          "smr"
+          "s"
         ],
         "kind": "document"
       },
       {
         "id": "cert-joseph-suller-1948",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "f884a17060f616a57ad47e0839a0d3d92c741d12d8a4e077e163d40b0a85b22a",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: יוסף סולר — ברוקלין 1948 (#20606, גיל 79)",
-        "translation": "Death Certificate: Joseph Suller — Brooklyn 1948 (#20606, age 79)",
+        "caption": "שלילת GPS: יוסף ג׳ון סולר (#20606, ברוקלין 1948) — בן John Suller ו־Catherine Hines (גרמניה, לא ענף סולר ממינסק)",
+        "translation": "GPS Exclusion: Joseph John Suller (#20606, Brooklyn Oct 16, 1948, age 79) — son of John Suller & Catherine Hines (Germany), Cypress Hills Cem.; unrelated German-American line.",
         "people": [
-          "jensculler",
-          "davidsuller125"
+          "s"
         ],
         "kind": "document"
       },
@@ -27461,109 +28040,125 @@
         "status": "documented",
         "sha256": "66f64c215ddab9156c5ca919c94cba69d1acf7b99434f385cfe7a366bfd899b6",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: לואיס ראף — מנהטן 1918 (#34943)",
-        "translation": "Death Certificate: Louis Raff — Manhattan 1918 (#34943)",
+        "caption": "תעודת נישואין: לואיס ראף (29, רוסיה, חשמלאי) × ג׳יין בלומנטל (20, בוסטון) — מנהטן 12.8.1918 (#34943), בן Herman & Anna Raff",
+        "translation": "Marriage Certificate: Louis Raff (29, Russia, electrician, 336 E. 5 St.) × Jane Blumenthal (20, Boston, d/o Joseph & Sarah Silverman) — Manhattan Aug 12, 1918 (#34943), s/o Herman & Anna Raff.",
         "people": [
-          "mey",
-          "smr"
+          "hermanraff130",
+          "mey"
         ],
         "kind": "document"
       },
       {
         "id": "cert-minnie-raff-1918",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "1ae293c2084f22109c3bfc1ef8b52a7c9199d907d02193a2daafec944785a8f5",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: מיני ראף — קווינס 1918 (#6154, קבורה צמוד לקייטי בראואר במונטיפיורי)",
-        "translation": "Death Certificate: Minnie Raff — Queens 1918 (#6154, buried beside Katie Brower at Montefiore)",
+        "caption": "שלילת GPS: מיני ראף (#6154, קווינס 13.11.1918, גיל 33) — בת Frank Raff מרומניה (שכנת חלקת Nassau Hebrew במונטיפיורי, לא אחות מאיר ראף)",
+        "translation": "GPS Exclusion: Minnie Raff (#6154, Queens Nov 13, 1918, age 33, Hempstead L.I., Montefiore Cem.) — born Roumania, daughter of Frank Raff & Marie (Roumania); Nassau County neighbor in Montefiore plot, NOT Lithuanian Meyer Raff's sister.",
         "people": [
-          "mey",
-          "smr"
+          "s"
         ],
         "kind": "document"
       },
       {
         "id": "cert-mor-blumenkrantz-1948",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "64c226b763fccd2cb5bd6338ee9be34860dad54216f5b80d7c835f20fe8384b8",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: מוריס בלומנקרנץ — ברוקלין 1948 (#10674)",
-        "translation": "Death Certificate: Morris Blumenkrantz — Brooklyn 1948 (#10674)",
+        "caption": "תעודת פטירה: מוריס בלומנקרנץ (#10674, ברוקלין 16.5.1948, גיל 71, פולין) — בן Isaac ו־Sophie (פולין), אלמן Sarah, בן Herman, קבורה Mt. Lebanon",
+        "translation": "Death Certificate: Morris Blumenkrantz (#10674, Brooklyn May 16, 1948, 358 Osborn St., age 71, Poland) — son of Isaac & Sophie (Poland), widower of Sarah, informant son Herman, Mt. Lebanon Cem.",
         "people": [
-          "sarablum",
-          "mosheblum"
+          "isaacblumenkrantz130",
+          "sarablum"
         ],
         "kind": "document"
       },
       {
         "id": "cert-rachel-raff-1944",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "7ffb2638d38657a85c70fa7394b0fe4cb33e28826202ef057315bc13ace22106",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: רחל ראף — קווינס 1944 (#3179)",
-        "translation": "Death Certificate: Rachel Raff — Queens 1944 (#3179)",
+        "caption": "שלילת GPS: רחל ו׳ ראף (#3179, קווינס 16.4.1944, ילידת NYC 1871) — בת DeWitt Clinton Hickok ו־Jane Malone (אינה יהודייה)",
+        "translation": "GPS Exclusion: Rachel V. Raff (#3179, Queens Apr 16, 1944, b. NYC 1871) — wife of Charles F., d/o DeWitt Clinton Hickok & Jane Malone; unrelated NYC line.",
         "people": [
-          "mey",
-          "smr"
+          "s"
         ],
         "kind": "document"
       },
       {
         "id": "cert-rine-rafalowitz-1904",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "2f89d171f2539c233a4db63c78265db5e44958d87937576ab22974b1a8f5c737",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: ריינה רפאלוביץ׳ — ברונקס 1904 (#4929)",
-        "translation": "Death Certificate: Rine L. Rafalowitz — Bronx 1904 (#4929)",
+        "caption": "שלילת GPS: ריינה לאה רפאלוביץ׳ (#4929, ברונקס 11.9.1904, גיל 42) — ילידת רומניה, בת Sander Abramowitz ו־Pessie Rosenzweig",
+        "translation": "GPS Exclusion: Rine Leha Rafalowitz (#4929, Bronx Sep 11, 1904, age 42, Roumania) — d/o Sander Abramowitz & Pessie Rosenzweig; Romanian branch.",
         "people": [
-          "mey",
-          "smr"
+          "s"
         ],
         "kind": "document"
       },
       {
         "id": "cert-samuel-raff-1934-bklyn",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "9fadc1eff08e3955665ea23c1696b61a6989cb1cf6d4529aa133f2fe31e070ad",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: סמואל ראף — ברוקלין 1934 (#5998)",
-        "translation": "Death Certificate: Samuel Raff — Brooklyn 1934 (#5998)",
+        "caption": "תעודת פטירה: סמואל ראף (#5998, ברוקלין 13.3.1934, גיל 57) — בן Herman Raff ו־Ida Burack (#6565, רוסיה), בעל Jennie, קבורה Washington Cem.",
+        "translation": "Death Certificate: Samuel Raff (#5998, Brooklyn Mar 13, 1934, 513 Henry St., age 57, 46 yrs in US) — son of Herman Raff & Ida Burack (#6565, Russia), husband of Jennie, Washington Cem.",
         "people": [
-          "mey",
-          "smr"
+          "hermanraff130",
+          "mey"
         ],
         "kind": "document"
       },
       {
         "id": "cert-samuel-raff-1934-manh",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "193bbddeb3bac379584f8b283a5fc9e2b3ccce164ba5edd6f33f2d349bff9e03",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: סמואל ראף — מנהטן 1934 (#6598)",
-        "translation": "Death Certificate: Samuel Raff — Manhattan 1934 (#6598)",
+        "caption": "שלילת GPS: סמואל ראף (#6598, מנהטן 13.3.1934, גיל 70) — יליד רומניה, בן Alter Raff ו־Rose (לא ענף ליטא)",
+        "translation": "GPS Exclusion: Samuel Raff (#6598, Manhattan Mar 13, 1934, age 70, Romania) — husband of Bertha, s/o Alter Raff & Rose (Romania); Romanian branch.",
         "people": [
-          "mey",
-          "smr"
+          "s"
         ],
         "kind": "document"
       },
       {
         "id": "cert-sarah-blumenkranz-1940",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "f260dc0ba762ef63d5af3b99f4ef82830850477e6a5d91e8d8efb383aae28de3",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: שרה בלומנקרנץ — ברונקס 1940 (#7133)",
-        "translation": "Death Certificate: Sarah Blumenkranz — Bronx 1940 (#7133)",
+        "caption": "שלילת GPS: שרה בלומנקרנץ (#7133, ברונקס 19.7.1940, גיל 64) — ילידת אוסטריה, בת Benjamin Arzt ו־Nettie Schechtel (לא ענף פולין)",
+        "translation": "GPS Exclusion: Sarah Blumenkranz (#7133, Bronx Jul 19, 1940, age 64, Austria) — widow of Samuel, d/o Benjamin Arzt & Nettie Schechtel (Austria); Austrian/Galician branch.",
         "people": [
-          "sarablum",
-          "mosheblum"
+          "s"
         ],
         "kind": "document"
       },
@@ -27585,14 +28180,17 @@
       {
         "id": "cert-wolff-strongin-1917",
         "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
         "status": "documented",
         "sha256": "b831d1c80b85b1876b160000d0c02a32bbbff7e9781615a4a138220cf3e86b31",
         "filename": "original.jpg",
-        "caption": "תעודת פטירה: וולף סטרונגין — ברוקלין 1917 (#9626)",
-        "translation": "Death Certificate: Wolff Strongin — Brooklyn 1917 (#9626)",
+        "caption": "תעודת פטירה: וולף סטרונגין (#9626, ברוקלין 2.5.1917, יליד 1853, גיל 64) — בן Henry Strongin (רוסיה), חייט, קבורה Montefiore",
+        "translation": "Death Certificate: Wolff Strongin (#9626, Brooklyn May 2, 1917, 1516 Pitkin Ave., b. 1853 Russia, age 64, tailor) — son of Henry Strongin (Russia), Montefiore Cem.",
         "people": [
-          "hymsenter",
-          "jensculler"
+          "henrystrongin130",
+          "hymsenter"
         ],
         "kind": "document"
       },
@@ -36070,6 +36668,16 @@
         "url": "https://www.kkjsm.org/the-holocaust-in-ioannina"
       },
       {
+        "id": "src-kkj-newsletter-colchamiro-pappas",
+        "published": true,
+        "title": "Kehila Kedosha Janina Monthly Newsletter — Colchamiro Founding Family Feature & Pappas Lineage",
+        "repository": "Kehila Kedosha Janina Synagogue & Museum (280 Broome St., NY)",
+        "reference": "Honoring the Colchamiro Family (pp. 5, 12); Emmeline (Colchamiro) Pappas engagement; Jessie Bacolas memorial",
+        "accessed": "2026-12-29",
+        "kind": "community",
+        "url": "https://www.kkjsm.org/"
+      },
+      {
         "id": "src-leon-12463-mother-rachel-galano-8c08d7af",
         "published": true,
         "title": "Leon #12463 — mother Rachel Galano",
@@ -37472,6 +38080,15 @@
         "accessed": "2026-12-29",
         "kind": "vital",
         "url": "https://data.cityofnewyork.us/resource/797j-9xvg.json"
+      },
+      {
+        "id": "src-nyc-primary-certs-visual-audit-r130",
+        "published": true,
+        "title": "Visual Primary Transcription of 17 NYC Vital Certificates (Lustigman, Topel, Strongin, Senter, Raff, Blumenkrantz, Dalian)",
+        "repository": "NYC Department of Health — Bureau of Records (Primary Scans in Archive)",
+        "reference": "Certs #4833, #25731, #11991, #15831, #9626, #1201, #17742, #8432, #926, #5435, #10674, #5998, #17921, #23765 (+ GPS exclusions #16833, #6154, #20606, #3370, #7133, #6598, #3179, #4929)",
+        "accessed": "2026-12-29",
+        "kind": "vital"
       },
       {
         "id": "src-odesa-and-romanian-archives-a-se-06ae3020",
@@ -44607,6 +45224,53 @@
           "rae"
         ],
         "text": "פרק #276: הוספת אב קדום ישיר למניפה — ר׳ אליעזר מרדכי רוזנטל (אבי דוריס גרינברג), עובדיה סולומון (#12114) וקלמן ספלוביץ׳\n\n1. הרחבת מניפת האבות הישירים (דור −4): מצבתה המקורית של דבורה (דוריס) גרינברג (1.11.1999) חוקקת במפורש \"דבורה בת ר׳ אליעזר מרדכי\". יצרנו פרופיל מאומת וחיבור הורות ישיר לר׳ אליעזר מרדכי רוזנטל (אביה של דוריס ואבי־סבו של שניאור) והשלמנו את תאריך פטירתה המדויק של דוריס (1.11.1999).\n\n2. עובדיה סולומון מיואנינה: במפתח הפטירות של ניו יורק אותר רישום הפטירה של Ovadia Solomon (מנהטן 2.5.1925 #12114, גיל 65, יליד ~1860) — התאמה ישירה לאביו של Soloman Ovadia Soloman (#20477, קהילת יואנינה / Mt. Carmel).\n\n3. ענף טופל–ספלוביץ׳: אותר קלמן ספלוביץ׳ (מנהטן 1941 #6844, גיל 80, יליד ~1861) — בן דורה של גיטל ספלוביץ׳ (אשת גרשון טופל #15831).\n\n4. פרט מרגש על ישראל דלוון: בתו רחל (ריי) דלוון הקדישה לו את ספרה Modern Greek Poetry (1949) כמי \"שממנו שמעתי את שירי העם היווניים הראשונים שלי\".\n\n[[EN]]\nChapter #276: New Direct Verified Ancestor on the Fan Chart — R. Eliezer Mordechai Rosenthal, Ovadia Solomon (#12114) & Kalman Seplowitz\n\n1. Direct Ancestor Fan Expansion (Gen -4): Doris (Dvora) Greenberg's original headstone (Nov 1, 1999) explicitly inscribes 'Dvora bat R. Eliezer Mordechai'. Added verified profile and direct parent link for R. Eliezer Mordechai Rosenthal (father of Doris Rosenthal Greenberg) and updated Doris's exact death date.\n\n2. Ovadia Solomon of Ioannina: Located NYC death index entry for Ovadia Solomon (Manhattan May 2, 1925 #12114, age 65, b. ~1860), matching the father of Ioannina-born Soloman Ovadia Soloman (#20477).\n\n3. Topel–Seplowitz cohort: Added Gen -6 candidate Kalman Seplowitz (Manhattan 1941 #6844, age 80, b. ~1861), cohort of Gitel Seplowitz (wife of Gershan Topel #15831).\n\n4. Israel Dalven quote: Added Rae Dalven's 1949 Modern Greek Poetry dedication to her father Israel, 'from whom I heard my first Greek folk songs.'",
+        "by": "מחקר משפחתי (יומן המחקר) [[EN]] Family Research Log"
+      },
+      {
+        "id": "blog-277",
+        "published": true,
+        "sources": [
+          "src-kkj-newsletter-colchamiro-pappas",
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "documented",
+        "kind": "research",
+        "people": [
+          "c9",
+          "w9",
+          "oscarcolch130",
+          "pearlcolch130",
+          "emmelinepappas130",
+          "franklustigman130",
+          "harrytopel130",
+          "henrystrongin130",
+          "georgestrongin130",
+          "morrissenter130",
+          "pesachsenter130",
+          "isaacblumenkrantz130",
+          "hermanraff130",
+          "shragaraff130"
+        ],
+        "text": "פרק #277: פענוח ויזואלי מלא של 17 תעודות מקוריות מניו יורק + ענף קולחמירו–פאפאס (עלון KKJ) — 9 אבות קדומים מדור −6/−7 ו־8 שלילות GPS!\n\nבסבב עומק מקיף קראנו ישירות בכתב היד המקורי 17 תעודות פטירה ונישואין מניו יורק ואת עלון קהילה קדושה יואנינה:\n\n1. ענף קולחמירו–מצה (מאומת, עלון KKJ): נוספו צאצאים ישירים מאומתים של אליאס קולחמירו (`c9`) וספרנצה מצה (`w9`): בנם אוסקר ומיוריאל קולחמירו ← בתם פרל וולטר פאפאס ← אמלין (קולחמירו) פאפאס (דור 5 לישולה קולחמירו ורחל גלאנוס).\n\n2. 9 אבות קדומים מדור −6/−7 שפוענחו ישירות מכתב היד:\n• הארי טופל (~1825, רוסיה) ורחל — הורי גרשון טופל (#15831, גיל 87, נפח, Mt. Judah).\n• הנרי סטרונגין (~1825, רוסיה) — אבי וולף סטרונגין (#9626, יליד 1853, Montefiore).\n• ג׳ורג׳ סטרונגין (~1835, רוסיה) ורוז כהן — הורי אברהם סטרונגין (#1201, 40 שנה בארה״ב, Mt. Judah).\n• מוריס סנטר (~1840, רוסיה) — אבי הארי סנטר (#8432, יליד 1865, קבורה Mt. Zion, מוסר בנו Hyman Senter!).\n• פסח (Tesch) סנטר (~1845, רוסיה) ורבקה לוין — הורי יצחק סנטר (#926, 42 שנה בניו יורק).\n• פרנק לוסטיגמן (~1850, רוסיה) ולאה גולדן — הורי הרמן לוסטיגמן (#4833, Mt. Zion) ואשתו פאני (#25731, Mt. Zion).\n• יצחק בלומנקרנץ (~1850, פולין) וסופי — הורי מוריס בלומנקרנץ (#10674, פולין, Mt. Lebanon).\n• הרמן ראף (~1850, רוסיה) ואיידה בוראק (#6565) — חיבור מוצלב לשמואל ראף (#5998, 513 Henry St., Washington Cem.)!\n• שרגא ראף (~1875, רוסיה) ושפרה סוזן — הורי אתל ראף (תעודת נישואין #17921, 1924).\n\n3. 8 שלילות GPS נקיות (הוסרו משיוך שגוי לאבותינו): אסתר פרלמן (#16833, בת Max Lipsky), מיני ראף (#6154, רומניה — שכנת חלקת מונטיפיורי בלבד), יוסף ג׳ון סולר (#20606, גרמניה), יוסף רפאלוביץ׳ (#3370, רומניה), שרה בלומנקרנץ (#7133, אוסטריה), סמואל ראף (#6598, רומניה), רחל ו׳ ראף (#3179, Hickok) וריינה רפאלוביץ׳ (#4929, רומניה).\n\n[[EN]]\nChapter #277: Full Visual Transcription of 17 Primary NYC Certificates + KKJ Colchamiro–Pappas Lineage — 9 Gen -6/-7 Patriarchs & 8 Clean GPS Exclusions!\n\nIn a comprehensive primary-document deep-read, we visually transcribed 17 original NYC certificates plus the Kehila Kedosha Janina Monthly Newsletter:\n\n1. Verified Colchamiro–Matza Descendants (KKJ Newsletter): Added direct verified descendants of Elias Colchamiro & Speranza Matza: Oscar & Muriel Colchamiro → Pearl (Colchamiro) & Walter Pappas → Emmeline (Colchamiro) Pappas (5th generation from Yesula Colchamiro & Rachel Galanos).\n\n2. 9 Gen -6/-7 Patriarchs Decoded Directly from Original Ink:\n• Harry Topel (c. 1825, Russia) & Rachel — parents of Gershan Topel (#15831, age 87, blacksmith, Mt. Judah).\n• Henry Strongin (c. 1825, Russia) — father of Wolff Strongin (#9626, b. 1853, Montefiore).\n• George Strongin (c. 1835, Russia) & Rose Cohen — parents of Abraham Strongin (#1201, 40 yrs in US, Mt. Judah).\n• Morris Senter (c. 1840, Russia) — father of Harry Senter (#8432, b. 1865, Mt. Zion, informant son Hyman Senter!).\n• Pesach [Tesch] Senter (c. 1845, Russia) & Rebecca Levine — parents of Isaac Senter (#926, 42 yrs in NYC).\n• Frank Lustigman (c. 1850, Russia) & Leah Golden — parents of Herman Lustigman (#4833, Mt. Zion) & widow Fanny (#25731, Mt. Zion).\n• Isaac Blumenkrantz (c. 1850, Poland) & Sophie — parents of Morris Blumenkrantz (#10674, Poland, Mt. Lebanon).\n• Herman Raff (c. 1850, Russia) & Ida Burack (#6565) — cross-linked to son Samuel Raff (#5998, 513 Henry St., Washington Cem.)!\n• Shraga [Sharga] Raff (c. 1875, Russia) & Shifra Sosen — parents of Ethel Raff (1924 marriage #17921).\n\n3. 8 Clean GPS Exclusions (unlinked from direct ancestors): Esther Pearlman (#16833, d/o Max Lipsky), Minnie Raff (#6154, Romania — Nassau County Montefiore plot neighbor only), Joseph John Suller (#20606, Germany), Joseph Raffalovitz (#3370, Romania), Sarah Blumenkranz (#7133, Austria), Samuel Raff (#6598, Romania), Rachel V. Raff (#3179, Hickok), and Rine Rafalowitz (#4929, Romania).",
+        "by": "מחקר משפחתי (יומן המחקר) [[EN]] Family Research Log"
+      },
+      {
+        "id": "blog-278",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r130"
+        ],
+        "status": "documented",
+        "kind": "research",
+        "people": [
+          "hermanraff130",
+          "dorisg",
+          "eliezermordechairosenthal129",
+          "abramchait126",
+          "harrytopel130",
+          "morrissenter130"
+        ],
+        "text": "פרק #278: השלמת פענוח כל 21 תעודות המקור (לואיס ראף #34943 + 3 שלילות Rein) ו־6 אירועים היסטוריים חדשים בציר הזמן\n\nבסבב השלמת המרתון:\n1. פענוח תעודת הנישואין של לואיס ראף × ג׳יין בלומנטל (מנהטן 12.8.1918 #34943): חתן בן 29 (יליד רוסיה, חשמלאי, 336 E. 5 St.), בן Herman & Anna Raff — מחזק את ענף הרמן ראף.\n2. 3 שלילות GPS נקיות לענף Rein: אנה ריין (#2179, אוסטריה), בנימין ריין (#16100, אוסטריה) וחנה ריין (#11877, אוסטריה) סומנו במפורש כענף אוסטרי/גליציאני נפרד.\n3. ביקורת תאריכים מלאה על כל 519 הפרופילים והוספת 6 אירועים היסטוריים חדשים לציר הזמן ולגלובוס (1859–1999).\n\n[[EN]]\nChapter #278: Completing All 21 Primary Certificate Transcriptions (Louis Raff #34943 + 3 Rein Exclusions) & 6 New Timeline Events\n\nIn this marathon consolidation round:\n1. Decoded Louis Raff × Jane Blumenthal marriage certificate (Manhattan Aug 12, 1918 #34943): groom age 29 (Russia, electrician, 336 E. 5 St.), son of Herman & Anna Raff.\n2. 3 clean Austrian GPS exclusions for Rein (#2179 Anna, #16100 Benjamin, #11877 Hannah) tagged cleanly.\n3. Full date audit across all 519 profiles plus 6 new historical events (1859–1999) added to the Timeline and Globe.",
         "by": "מחקר משפחתי (יומן המחקר) [[EN]] Family Research Log"
       }
     ],
