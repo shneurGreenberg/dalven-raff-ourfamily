@@ -384,13 +384,13 @@
           "src-nara-rg-47-numident-breakthrough-09254e19"
         ],
         "status": "documented",
-        "name": "Annie Smith · Sznitt",
+        "name": "אנני (חנה) סמית ראף",
         "aliases": [
           "Annie Smith Raff"
         ],
         "names": [
           {
-            "value": "Annie Smith Raff",
+            "value": "Annie Smith (Sznitt) Raff",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -3628,7 +3628,7 @@
             "script": "Latn"
           }
         ],
-        "born": "c. 1909",
+        "born": "1910",
         "life": "deceased",
         "summary": "צ׳רלס · ניו יורק וניו ג׳רזי\n\nצ׳רלס גדל בלואר איסט סייד במנהטן בבית דובר יוונית. בבית הספר הציבורי למד באנגלית, ובלימודי היהדות אחר הצהריים לימדו ביידיש. בנו סיפר כמה קשה היה לילד שלא הבין את שפת המורים.\n\n§השם שהתברר בעת כתיבת הכתובה|במשפחה כינו אותו יוסולה. כשנשאל אם שמו יוסף השיב שזה שמו של אחיו. ישראל אף השתמש לזמן מה בשם ״ישראל בן ישי״. בן דוד מבוגר של צ׳רלס סיפר ששניהם נקראו על שם סבם יהושע. גם בכיתוב המשפחתי מתחת לתמונה הוא נקרא יהושע. לא נמצא אישור לשם נוסף אברהם.\n\nצ׳רלס ורוז גידלו את פול ולואיס. עץ המשתמשים מציין לידה בסביבות 1910 ופטירה ב־16 בדצמבר 1975 בפרמוס שבניו ג׳רזי. תאריכים אלו עדיין דורשים אימות עצמאי.\n\nרשומת SSA Death Master File מתעדת את לידתו ב־24 ביוני 1910 ופטירתו בדצמבר 1975. מדריך הטלפון של ברוקלין 1938–1939 מציב את Chas Dalven בכתובת 2172 60th St, ומפקד 1950 המקורי (ED 24-1696, 4.4.1950) מתעד אותו ב־140 Ocean Parkway, Apt 2F כסוכן ציוד משרדי (Stationery supply salesman / jobber) לצד רוז ובנם פול איי (בן 4).\n\nעדכון v35: לפי ארכיון JCC of Paramus / Congregation Beth Tikvah, טקס הנחת אבן הפינה התקיים ב־4.5.1958, ומר וגב׳ צ׳רלס דלוון מופיעים בין החברים המייסדים. אמו אסתר דלוון מונצחת בלוחות היארצייט של בית הכנסת.\n\n[[EN]]\nCharles · New York and New Jersey\n\nעדכון #287 (JCC of Paramus / Congregation Beth Tikvah): 'Mr. & Mrs. Charles Dalven' מתועדים בין חברי ותורמי הקהילה באירוע הנחת אבן הפינה בפארמוס, ניו ג׳רזי.\n[[EN]]\nUpdate #287 (JCC of Paramus / Congregation Beth Tikvah): 'Mr. & Mrs. Charles Dalven' are recorded among community members/contributors in Paramus, NJ."
       },
@@ -7969,9 +7969,17 @@
           "src-archival-web-research-r135"
         ],
         "status": "documented",
-        "name": "Meyer Raff",
+        "name": "מאיר ראף",
         "aliases": [
           "מאיר ראף Myer Kovno Kaunas Rafolovich Rafolowitz"
+        ],
+        "names": [
+          {
+            "value": "Meyer Raff",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
         ],
         "born": "15.5.1884",
         "died": "16.2.1949",
@@ -11407,7 +11415,7 @@
         ],
         "names": [
           {
-            "value": "Simcha Yosef Samuel Greenberg Biala",
+            "value": "Simcha Yosef (Samuel) Greenberg",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
