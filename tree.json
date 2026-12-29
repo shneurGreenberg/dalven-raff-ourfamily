@@ -4542,6 +4542,29 @@
         "summary": "נפטר בוולורה ב-1919 לפי הספר\n\nלפי ספר יאקואל, דוד מתתיה בן יוסף וריקטה נפטר בוולורה ב-1919 בזמן מגפת השפעת והותיר שלוש בנות. אין לזהותו עם דוד מתתיה אחר ברשומות ניו יורק או אלבניה בלי ראיה. לא נמצא רישום פטירה מקורי.\n\n[[EN]]\nReported died in Vlora in 1919\n\nJakoel reports that David Matathia, son of Josef and Riketa, died in Vlora in 1919 during the influenza pandemic and left three daughters. Do not equate him with any other David Matathia in New York or Albania without evidence. No original death record has been located."
       },
       {
+        "id": "davidpithait132",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r132"
+        ],
+        "status": "possible",
+        "name": "דוד פיתאיטצקי / חאייט (רוסיה, ~1820) ?",
+        "aliases": [
+          "David Pithaitetzsky"
+        ],
+        "names": [
+          {
+            "value": "David Pithaitetzsky (Russia, c. 1820) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1820",
+        "life": "deceased",
+        "summary": "דור −7 (מועמד) · אבי איידה חאייט (#5843, ברוקלין 25.2.1929, נולדה 9.1.1845 רוסיה, גיל 84)\n\nמפוענח ישירות מתעודת הפטירה #5843 (8509 Bay 16 St., ברוקלין, קבורה Acacia Cem. דרך Louis Diamond, 252 Broome St.).\n\n[[EN]]\nGen -7 Candidate · Father of Ida Chait (#5843, Brooklyn Feb 25, 1929, b. Jan 9, 1845 Russia, age 84)\n\nDecoded directly from death cert #5843 (8509 Bay 16 St., Brooklyn, Acacia Cem. via Louis Diamond, 252 Broome St.)."
+      },
+      {
         "id": "davidsuller",
         "published": true,
         "sources": [
@@ -5010,6 +5033,28 @@
         ],
         "life": "unknown",
         "summary": "דור −3 · ברונקס (201 Marcy Pl.) · בת גרשון וסרינה דלווין · מוסרת הפרטים בתעודה #8374\n\nבתם של גרשון וסרינה דלווין ובת דודתם הראשונה של צ׳ארלס וד״ר ריי דלווין. התגוררה עם אביה ב־201 Marcy Place בברונקס וחתמה כמוסרת הפרטים בתעודת הפטירה שלו (14.8.1943 #8374).\n\n[[EN]]\nEleanor Dalven · d/o Gershon Dalven · Bronx (#8374)\n\nDaughter of Gershon & Sarrina Dalven and 1st cousin of Charles & Dr. Rae Dalven; lived at 201 Marcy Pl., Bronx and signed as informant on her father's 1943 death cert (#8374)."
+      },
+      {
+        "id": "eleanordalven132",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r132"
+        ],
+        "status": "documented",
+        "name": "אלינור דלוון",
+        "aliases": [
+          "Eleanor Dalven"
+        ],
+        "names": [
+          {
+            "value": "Eleanor Dalven",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "unknown",
+        "summary": "בתו של גרשון דלוון (אחיו של ישראל דלוון `old`) · חתומה כמוסרת המידע בתעודת הפטירה של אביה (#8374, ברונקס 14.8.1943, כתובת 201 Marcy Pl., ברונקס).\n\n[[EN]]\nDaughter of Gershon Dalven (brother of Israel Dalven) · Signed as informant on her father's death certificate (#8374, Bronx Aug 14, 1943, 201 Marcy Pl., Bronx)."
       },
       {
         "id": "eliahugalanos",
@@ -5733,6 +5778,29 @@
         "died": "20.12.1935",
         "life": "deceased",
         "summary": "דור −6 (מועמד) · נפטר בברוקלין ב־20.12.1935 (#25159) בגיל 92\n\nבן דורו המדויק של משה נגרין (#11564, יליד ~1841) ושל רחל קולחמירו (#14442, ילידת 1839) מקהילת יואנינה.\n\n[[EN]]\nGen -6 Candidate · Died in Brooklyn Dec 20, 1935 (#25159) at age 92\n\nExact generational cohort of Moses Negrin (#11564, b. ~1841) and Rachel Kalchamiro (#14442, b. 1839) of the Ioannina Romaniote community."
+      },
+      {
+        "id": "ezrabacolasr132",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r132"
+        ],
+        "status": "possible",
+        "name": "עזרא בקולה הקדום (יואנינה/טורקיה, ~1840) ?",
+        "aliases": [
+          "Ezra Bacola"
+        ],
+        "names": [
+          {
+            "value": "Ezra Bacola Sr. (Ioannina/Turkey, c. 1840) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1840",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד) · אבי מרדכי בקולה (#23411, ברוקלין 29.11.1916, נולד 15.3.1865 טורקיה) · נשוי לחנה מנחה (טורקיה)\n\nמפוענח משתי תעודות מוצלבות בקהילת יואנינה (שניהם קבורים ב־Mt. Carmel דרך Louis Diamond): מרדכי בקולה (#23411) ואלמנתו אסתר בקולה לבית אליאס ולואיזה כהן (#2944, ברונקס 15.3.1936, גיל 69).\n\n[[EN]]\nGen -6 Candidate · Father of Mordichi Bacola (#23411, Brooklyn Nov 29, 1916, b. Mar 15, 1865 Turkey) · Married to Chana Menacha (Turkey)\n\nDecoded from two cross-linked Ioannina certs (both buried Mt. Carmel via Louis Diamond): Mordichi Bacola (#23411) and his widow Esther Bacola née Elias & Louisa Cohen (#2944, Bronx Mar 15, 1936, age 69)."
       },
       {
         "id": "ezraseliezer",
@@ -7756,6 +7824,29 @@
         "summary": "דור −5 · רוסיה · אבי שמואל (סם) פרידמן (מנהטן 1910 #11416)\n\nאביו של שמואל (סם) פרידמן (samfriedman, בעלה של אנה סנטר מתרגמת זיכרונות ישראל חיים סנטר). תעודת הנישואין המקורית במנהטן (27.5.1910, #11416) חושפת כי שם משפחתו המקורי ברוסיה היה Katchko (Jacob & Rebeca Katchko).\n\n[[EN]]\nJacob Katchko · Father of Sam Friedman (#11416)\n\nVerified father of Sam (Shmuel) Friedman (samfriedman), documented on his 1910 Manhattan marriage certificate (#11416) as Jacob Katchko."
       },
       {
+        "id": "jacobstrongin132",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r132"
+        ],
+        "status": "possible",
+        "name": "יעקב סטרונגין (רוסיה, ~1820) ?",
+        "aliases": [
+          "Jacob Strongin"
+        ],
+        "names": [
+          {
+            "value": "Jacob Strongin (Russia, c. 1820) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1820",
+        "life": "deceased",
+        "summary": "דור −7 (מועמד) · אבי לואיס סטרונגין (#2759, קווינס 6.4.1936, נולד 14.7.1850 רוסיה, גיל 85) · נשוי לרבקה כהן (רוסיה)\n\nמפוענח ישירות מתעודת הפטירה #2759 (Forest Hills, L.I. / Colchester, Conn., בארה״ב מ־1888, קבורה Mt. Lebanon).\n\n[[EN]]\nGen -7 Candidate · Father of Louis Strongin (#2759, Queens Apr 6, 1936, b. Jul 14, 1850 Russia, age 85) · Married to Rebecca Cohen (Russia)\n\nDecoded directly from death cert #2759 (Forest Hills, L.I. / Colchester, Conn., in US since 1888, Mt. Lebanon Cem.)."
+      },
+      {
         "id": "jankelmlin",
         "published": true,
         "sources": [
@@ -8574,6 +8665,29 @@
         ],
         "life": "unknown",
         "summary": "האב הקדמון הקדום ביותר בענף גרינברג · אבי גולדי ארליך טופל\n\nהאב הקדמון הקדום ביותר המתועד בצד סבא שמחה יוסף גרינברג — שבעה דורות מעל שניאור! בראש תרשים 3 ('Fraidel Leah's Mother's Side') מופיע לייבל אסטיין (Leibel Estain) כאביה של גולדי ארליך (שנישאה למשה אליהו הכהן טופל) וכאבי אחיה (אביו של הרשל/הארי טופל). קשר הדורות המלא: שניאור ← אפריים יהושע ← משה יצחק ← שמחה יוסף ← פריידל לאה לוסטיגמן ← מולי פייגה טופל ← גולדי ארליך ← לייבל אסטיין.\n\n[[EN]]\nEarliest recorded ancestor on Greenberg side · Father of Goldie Erlich Topel\n\nThe earliest recorded ancestor on Grandfather Simcha Yosef Greenberg's side — seven generations above Shneur! At the top of Chart 3 ('Fraidel Leah's Mother's Side'), Leibel Estain is documented as father of Goldie Erlich (wife of Moshe Eliyahu HaCohen Topel) and of her brother (father of Hershel/Harry Topel). Full 7-gen chain: Shneur → Ephraim Yehoshua → Moshe Yitzchak → Simcha Yosef → Fraidel Leah Lustigman → Mollie Faiga Topel → Goldie Erlich → Leibel Estain."
+      },
+      {
+        "id": "leibgurian132",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r132"
+        ],
+        "status": "possible",
+        "name": "לייב גוריאן (רוסיה, ~1800) ?",
+        "aliases": [
+          "Leib Gurian"
+        ],
+        "names": [
+          {
+            "value": "Leib Gurian (Russia, c. 1800) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1800",
+        "life": "deceased",
+        "summary": "דור −8 (מועמד) · אבי דוד גוריאן (#17668, ברוקלין 12.9.1911, גיל 86, יליד ~1825) · נשוי לנחומה גוריאן (רוסיה)\n\nמהאבות הקדומים ביותר שתועדו בתעודה אזרחית מקורית בארכיון שלנו (~1800!). מפוענח ישירות מתעודת הפטירה #17668 (80 Boerum St., ברוקלין).\n\n[[EN]]\nGen -8 Candidate · Father of David Gurian (#17668, Brooklyn Sep 12, 1911, age 86, b. ~1825) · Married to Nachuma Gurian (Russia)\n\nOne of the earliest patriarchs decoded from an original civil certificate in our archive (b. c. 1800!). Decoded directly from death cert #17668 (80 Boerum St., Brooklyn)."
       },
       {
         "id": "lenamatathias104",
@@ -9994,6 +10108,29 @@
         ],
         "life": "deceased",
         "summary": "בעלה של סופי (שמחה) דלוון · קהילת יוצאי יואנינה בניו יורק\n\nבעלה של סופי (שמחה) דלוון (אחותם של צ׳רלס, ריי, יוסף ואמיליה דלוון). מתועד בעץ המשפחה colchamiro.net ובמסורת הקהילה הרומניוטית. בסריקת בית העלמין Mount Hebron (פלאשינג, קווינס) אותרו כמה קברי Morris Hazan ו־Sophie Hazan בחלקת האגודה הרומניוטית/ספרדית FRIENDSHIP & TRUTH (1952, 1956, 1958, 1973) — שמורים כמועמדים בלבד עד לבדיקת תעודת פטירה או מצבה.\n\n[[EN]]\nHusband of Sophie (Simcha) Dalven · Janina community in New York\n\nHusband of Sophie (Simcha) Dalven (sister of Charles, Rae, Joseph, and Amelia Dalven). Documented in the colchamiro.net family tree and Romaniote community records. A Mount Hebron Cemetery sweep found candidate Sophie Hazan (1952) and Morris Hazan (1956/1958/1973) burials in the FRIENDSHIP & TRUTH society — retained strictly as unmerged leads pending death certificates."
+      },
+      {
+        "id": "morrislustigman132",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r132"
+        ],
+        "status": "possible",
+        "name": "מוריס (משה) לוסטיגמן (פולין, ~1855) ?",
+        "aliases": [
+          "Morris Lustigman"
+        ],
+        "names": [
+          {
+            "value": "Morris [Moshe] Lustigman (Poland, c. 1855) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1855",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד) · אבי אייב לוסטיגמן (#2166, ברונקס 22.2.1944, יליד 1880 פולין, גיל 64) · נשוי למרים קישלינסקי (פולין)\n\nייתכן וקשור למשה לוסטיגמן (ברונקס) המוזכר בתרשים 2 כאחיו של יצחק לוסטיגמן הכהן! מפוענח מתעודת #2166 (873 Stebbins Ave., ברונקס, בעל מיני, קבורה Cedar Park).\n\n[[EN]]\nGen -6 Candidate · Father of Abe Lustigman (#2166, Bronx Feb 22, 1944, b. 1880 Poland, age 64) · Married to Miriam Kyshelinsky (Poland)\n\nPossible link to Moshe Lustigman (Bronx) named in Chart 2 as brother of Yitzchak Lustigman! Decoded from cert #2166 (873 Stebbins Ave., Bronx, wife Minnie, Cedar Park Cem.)."
       },
       {
         "id": "morrismatathia110",
@@ -11593,6 +11730,29 @@
         ],
         "life": "unknown",
         "summary": "עדות משפחתית · אלבום ראף\n\nאח שרה; על פי האלבום סייע למאייר להתחיל בעסק.\n\nאח שרה; על פי האלבום סייע למאייר להתחיל בעסק. (עמ׳ 13)\n\n[[EN]]\nFamily testimony · Raff album\n\nBrother of Sarah; per album helped Meyer enter business.\n\nBrother of Sarah; per album helped Meyer enter business. (p. 13)"
+      },
+      {
+        "id": "nussiestrongin132",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r132"
+        ],
+        "status": "possible",
+        "name": "נתן (Nussie) סטרונגין (רוסיה, ~1835) ?",
+        "aliases": [
+          "Nussie Strongin"
+        ],
+        "names": [
+          {
+            "value": "Nussie [Nathan] Strongin (Russia, c. 1835) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1835",
+        "life": "deceased",
+        "summary": "דור −7 (מועמד) · אבי מוריס סטרונגין (#336, ברוקלין 3.1.1945, גיל 80, בעל בסי סטרונגין #17742) · נשוי ללאה (רוסיה)\n\nמפוענח ישירות מתעודת הפטירה #336 (2627 Hubbard St., חייט, מוסר בנו B. Strongin, קבורה Mt. Hebron).\n\n[[EN]]\nGen -7 Candidate · Father of Morris Strongin (#336, Brooklyn Jan 3, 1945, age 80, husband of Bessie Strongin #17742) · Married to Leah (Russia)\n\nDecoded directly from death cert #336 (2627 Hubbard St., tailor, informant son B. Strongin, Mt. Hebron Cem.)."
       },
       {
         "id": "old",
@@ -14900,6 +15060,29 @@
         "summary": "נולד 1890 בלומאז׳ (מחוז ביאלה פודלסקה) · נספה בקובל · דף עד יד ושם #791364\n\nבנם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחיה של פריידל לאה גרינברג. דף עד ראשוני ביד ושם (Item #791364) שמסר אחיינו Samuel (שמחה יוסף) גרינברג מאמת כי זלמן נולד בשנת 1890 בעיירה לומאז׳ (Łomazy, מחוז ביאלה פודלסקה), היה אלמן והתגורר בקובל (Kowel, ווהלין), שם נרצח בשואה. הי״ד.\n\n[[EN]]\nBorn 1890 in Łomazy (Biała Podlaska district) · Perished in Kovel · Yad Vashem Page #791364\n\nSon of Yitzchok Lustigman HaKohen and Mollie Faiga Topel, brother of Fraidel Leah Greenberg. Chart 2 places him in Kovel, Poland (now Ukraine) with a son and daughter."
       },
       {
+        "id": "zalmoncentersr132",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r132"
+        ],
+        "status": "possible",
+        "name": "זלמן סנטר האב (רוסיה, ~1820) ?",
+        "aliases": [
+          "Zalmon Center"
+        ],
+        "names": [
+          {
+            "value": "Zalmon Center Sr. (Russia, c. 1820) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1820",
+        "life": "deceased",
+        "summary": "דור −7 (מועמד) · אבי זלמן סנטר (#126, ברוקלין 31.12.1931, יליד 1849 רוסיה, גיל 82) · נשוי לאסתר כהן (רוסיה)\n\nמפוענח ישירות מתעודת הפטירה #126 (126 E. 55th St., ברוקלין, קבורה Montefiore).\n\n[[EN]]\nGen -7 Candidate · Father of Zalmon Center (#126, Brooklyn Dec 31, 1931, b. 1849 Russia, age 82) · Married to Esther Cohen (Russia)\n\nDecoded directly from death cert #126 (126 E. 55th St., Brooklyn, Montefiore Cem.)."
+      },
+      {
         "id": "zalmonsenter",
         "published": true,
         "sources": [
@@ -18010,6 +18193,18 @@
         "status": "documented",
         "from": "gershondalven",
         "to": "eleanordalven",
+        "kind": "parent",
+        "lineage": "biological"
+      },
+      {
+        "id": "parent-gershondalven-eleanordalven132",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r132"
+        ],
+        "status": "documented",
+        "from": "gershondalven",
+        "to": "eleanordalven132",
         "kind": "parent",
         "lineage": "biological"
       },
@@ -38091,6 +38286,15 @@
         "kind": "vital"
       },
       {
+        "id": "src-nyc-primary-certs-visual-audit-r132",
+        "published": true,
+        "title": "Visual Primary Transcription of 12 Deep-Generation NYC Death Certificates (1911–1945)",
+        "repository": "NYC Department of Health — Bureau of Records (Primary Scans in Archive)",
+        "reference": "David Gurian 1911 #17668; Louis Strongin 1936 #2759; Morris Strongin 1945 #336; Zalmon Center 1931 #126; Ida Chait 1929 #5843; Abe Lustigman 1944 #2166; Gershon Dalven 1943 #8374; Mordichi Bacola 1916 #23411; Esther Bacola 1936 #2944; Max Senter 1933 #14280; Sam Senter 1931 #26944; Anna Rafalowitzky 1927 #2355",
+        "accessed": "2026-12-29",
+        "kind": "vital"
+      },
+      {
         "id": "src-odesa-and-romanian-archives-a-se-06ae3020",
         "published": true,
         "title": "Odesa and Romanian archives: a search path",
@@ -45271,6 +45475,29 @@
           "morrissenter130"
         ],
         "text": "פרק #278: השלמת פענוח כל 21 תעודות המקור (לואיס ראף #34943 + 3 שלילות Rein) ו־6 אירועים היסטוריים חדשים בציר הזמן\n\nבסבב השלמת המרתון:\n1. פענוח תעודת הנישואין של לואיס ראף × ג׳יין בלומנטל (מנהטן 12.8.1918 #34943): חתן בן 29 (יליד רוסיה, חשמלאי, 336 E. 5 St.), בן Herman & Anna Raff — מחזק את ענף הרמן ראף.\n2. 3 שלילות GPS נקיות לענף Rein: אנה ריין (#2179, אוסטריה), בנימין ריין (#16100, אוסטריה) וחנה ריין (#11877, אוסטריה) סומנו במפורש כענף אוסטרי/גליציאני נפרד.\n3. ביקורת תאריכים מלאה על כל 519 הפרופילים והוספת 6 אירועים היסטוריים חדשים לציר הזמן ולגלובוס (1859–1999).\n\n[[EN]]\nChapter #278: Completing All 21 Primary Certificate Transcriptions (Louis Raff #34943 + 3 Rein Exclusions) & 6 New Timeline Events\n\nIn this marathon consolidation round:\n1. Decoded Louis Raff × Jane Blumenthal marriage certificate (Manhattan Aug 12, 1918 #34943): groom age 29 (Russia, electrician, 336 E. 5 St.), son of Herman & Anna Raff.\n2. 3 clean Austrian GPS exclusions for Rein (#2179 Anna, #16100 Benjamin, #11877 Hannah) tagged cleanly.\n3. Full date audit across all 519 profiles plus 6 new historical events (1859–1999) added to the Timeline and Globe.",
+        "by": "מחקר משפחתי (יומן המחקר) [[EN]] Family Research Log"
+      },
+      {
+        "id": "blog-279",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r132"
+        ],
+        "status": "documented",
+        "kind": "research",
+        "people": [
+          "leibgurian132",
+          "jacobstrongin132",
+          "nussiestrongin132",
+          "zalmoncentersr132",
+          "davidpithait132",
+          "morrislustigman132",
+          "ezrabacolasr132",
+          "eleanordalven132",
+          "old",
+          "hymsenter"
+        ],
+        "text": "פרק #279: פענוח 12 תעודות עומק נוספות (1911–1945) — לייב גוריאן (~1800, דור −8!), יעקב ונתן סטרונגין (~1820), זלמן סנטר האב (~1820), עזרא בקולה האב ובתו של גרשון דלוון\n\nבגל הפענוח השני של תעודות המקור נחשפו עוד 7 אבות קדומים מדורות −6 עד −8 ובת מאומתת בענף דלוון:\n\n1. דור −8 (האב הקדום ביותר מתעודה אזרחית בארכיון!): לייב גוריאן (~1800, רוסיה) ונחומה גוריאן — הורי דוד גוריאן (#17668, ברוקלין 1911, גיל 86, יליד ~1825).\n\n2. דור −7 בענף סטרונגין–סנטר–חאייט:\n• יעקב סטרונגין (~1820, רוסיה) ורבקה כהן — הורי לואיס סטרונגין (#2759, נולד 14.7.1850, בארה״ב מ־1888, Mt. Lebanon).\n• נתן (Nussie) סטרונגין (~1835, רוסיה) ולאה — הורי מוריס סטרונגין (#336, בעל בסי #17742, Mt. Hebron).\n• זלמן סנטר האב (~1820, רוסיה) ואסתר כהן — הורי זלמן סנטר (#126, יליד 1849, Montefiore).\n• דוד פיתאיטצקי (~1820, רוסיה) — אבי איידה חאייט (#5843, נולדה 9.1.1845).\n• תעודות Mt. Zion נוספות: מקס סנטר (#14280, 1933, 238 Clinton St., בן Hyman Senter ו־Anna Giesen — 3 רחובות מ־26 Jefferson St.!) וסם סנטר (#26944, 1931, בן Samuel Senter ו־Rose Terensky).\n\n3. ענף לוסטיגמן (פולין): מוריס (משה) לוסטיגמן (~1855, פולין) ומרים קישלינסקי — הורי אייב לוסטיגמן (#2166, ברונקס 1944, יליד 1880 פולין) — קצה חוט ישיר למשה לוסטיגמן מהברונקס שבתרשים 2!\n\n4. ענף דלוון ובקולה (יוון): בתעודת הפטירה של גרשון דלוון (#8374, 1943, בן יוסף וג׳ני דלוון, אלמן סרינה, Mt. Carmel) חתומה בתו אלינור דלוון (201 Marcy Pl., ברונקס). ובתעודות בקולה מוצלבות (#23411 ו־#2944, שניהם ב־Mt. Carmel דרך Louis Diamond) נחשפו עזרא בקולה האב (~1840) וחנה מנחה — הורי מרדכי בקולה (יליד 15.3.1865) ואשתו אסתר לבית אליאס ולואיזה כהן.\n\n[[EN]]\nChapter #279: Decoding 12 More Deep-Generation NYC Certificates (1911–1945) — Leib Gurian (c. 1800, Gen -8!), Jacob & Nussie Strongin, Zalmon Center Sr., Ezra Bacola Sr. & Eleanor Dalven\n\nIn our second wave of visual primary transcriptions, we uncovered 7 more Gen -6 to -8 patriarchs plus a verified daughter in the Dalven branch:\n\n1. Gen -8 (Earliest Civil-Certificate Patriarch in Archive!): Leib Gurian (c. 1800, Russia) & Nachuma Gurian — parents of David Gurian (#17668, Brooklyn 1911, age 86, b. ~1825).\n\n2. Gen -7 Strongin–Senter–Chait Patriarchs:\n• Jacob Strongin (c. 1820, Russia) & Rebecca Cohen — parents of Louis Strongin (#2759, b. Jul 14, 1850, in US since 1888, Mt. Lebanon).\n• Nussie [Nathan] Strongin (c. 1835, Russia) & Leah — parents of Morris Strongin (#336, husband of Bessie #17742, Mt. Hebron).\n• Zalmon Center Sr. (c. 1820, Russia) & Esther Cohen — parents of Zalmon Center (#126, b. 1849, Montefiore).\n• David Pithaitetzsky (c. 1820, Russia) — father of Ida Chait (#5843, b. Jan 9, 1845).\n• Additional Mt. Zion Senters: Max Senter (#14280, 1933, 238 Clinton St., s/o Hyman Senter & Anna Giesen) and Sam Senter (#26944, 1931, s/o Samuel Senter & Rose Terensky).\n\n3. Polish Lustigman Branch: Morris [Moshe] Lustigman (c. 1855, Poland) & Miriam Kyshelinsky — parents of Abe Lustigman (#2166, Bronx 1944, b. 1880 Poland), a direct lead to Moshe Lustigman of the Bronx in Chart 2!\n\n4. Greek Dalven & Bacola Branches: Gershon Dalven's 1943 death cert (#8374, s/o Joseph & Jennie Dalven, widower of Sarrina, Mt. Carmel) is signed by his daughter Eleanor Dalven (201 Marcy Pl., Bronx). Cross-linked Bacola certs (#23411 & #2944, both Mt. Carmel via Louis Diamond) reveal Ezra Bacola Sr. (c. 1840) & Chana Menacha, parents of Mordichi Bacola (b. Mar 15, 1865) & his wife Esther née Elias & Louisa Cohen.",
         "by": "מחקר משפחתי (יומן המחקר) [[EN]] Family Research Log"
       }
     ],
