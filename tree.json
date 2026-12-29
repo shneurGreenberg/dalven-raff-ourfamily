@@ -799,6 +799,29 @@
         "summary": "בתם המאומתת של חיים סנטר (`hymsenter`) והלן/ג׳נט סולר (`jensculler`) · נישאה לסם פרידמן ב־27.5.1910 (#11416, 26 Jefferson St., מנהטן) בעריכת וחתימת אביה חיים סנטר!\n\n[[EN]]\nVerified daughter of Hyman Senter and Helen [Jennett] Suller · Married Sam Friedman on May 27, 1910 (#11416, 26 Jefferson St., Manhattan), officiated and hand-signed by her father Hyman Senter!"
       },
       {
+        "id": "aronleibovitch134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "אהרן לייבוביץ׳ (~1825–?) ?",
+        "aliases": [
+          "Aron Leibovitch"
+        ],
+        "names": [
+          {
+            "value": "Aron Leibovitch (c. 1825–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1825",
+        "life": "deceased",
+        "summary": "דור −7! אביה של פרידה לייקין (1852–1934, #8053 מנהטן, Mt. Zion).\n\n[[EN]]\nGen -7 Patriarch! Father of Frieda Leikin (c. 1852–1934, #8053 Manhattan, Mt. Zion)."
+      },
+      {
         "id": "aronstrongin_candidate",
         "published": true,
         "sources": [
@@ -1279,17 +1302,18 @@
         "id": "beckymatza127",
         "published": true,
         "sources": [
-          "src-nyc-opendata-797j-9xvg-r127"
+          "src-nyc-opendata-797j-9xvg-r127",
+          "src-nyc-primary-certs-visual-audit-r134"
         ],
         "status": "possible",
-        "name": "בקי (בכורה?) מצה (1852–1938) ?",
+        "name": "בקי מצה (1852–1938) ?",
         "aliases": [
           "Becky Matza",
           "Bechole Matza"
         ],
         "names": [
           {
-            "value": "Becky [Bechole?] Matza (c. 1852–1938) ?",
+            "value": "Becky Matza (c. 1852–1938) ?",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -1298,7 +1322,7 @@
         "born": "c. 1852",
         "died": "11.7.1938",
         "life": "deceased",
-        "summary": "מועמדת מובילה לבכורה (בקולה) מצה (`bakulamatza`, אמה של ספרנצה אשת אליאס קולחמירו `c9`) · מנהטן 11.7.1938 (#14655), גיל 86\n\nנפטרה במנהטן בגיל 86 (ילידת ~1852). תעודת הפטירה #14655 היא בעדיפות עליונה לבדיקה — תוכל לאמת את שם נעוריה (`Bakola`) ואת שמות הוריה מיואנינה!\n\n[[EN]]\nPrime candidate for Bechole (Bakola) Matza (mother of Speranza Matza, wife of Elias Colchamiro) · Manhattan Jul 11, 1938 (#14655), age 86\n\nDied in Manhattan at age 86 (b. ~1852). Death certificate #14655 is a top-priority check to verify her maiden name (Bakola) and parents in Ioannina."
+        "summary": "דור −6 (מועמדת רומניוטית) · נולדה ~1852 ביוון, נפטרה במנהטן (Metropolitan Hospital) ב־11.7.1938 (#14655) בגיל 86.\n\nאלמנה, תושבת 1018 East 156 St., ברונקס, 17 שנה בארה״ב (~1921). הוריה בתעודת הפטירה המקורית: מוריס (יוון) ורחל (יוון). נקברה בבית העלמין Mt. Carmel (דרך Zion Memorial Chapel, 41 Canal St.). לא מוזגה אוטומטית עם בקולה מצה עד אימות שם הבעל.\n\n[[EN]]\nGen -6 Romaniote Candidate · Born c. 1852 in Greece, died in Manhattan (Metropolitan Hospital) Jul 11, 1938 (#14655) at age 86.\n\nWidowed, residence 1018 East 156 St., Bronx, 17 years in US (~1921). Parents on primary certificate: Morris (Greece) & Rachel (Greece). Buried at Mt. Carmel Cemetery (Zion Memorial Chapel, 41 Canal St.). Kept separate from Bakula Matza pending spouse proof."
       },
       {
         "id": "beilaskuller124",
@@ -1329,6 +1353,29 @@
         "died": "1860",
         "life": "deceased",
         "summary": "דור −6 מועמדת (רוסיה, ילידת ~1855–1860) · אם קייטי סקולר (2.4.1884–1944 #8020) · רעיית אברהם שטיין\n\nאם קדומה מועמדת מדור −6 באשכול סקולר/סולר מרוסיה. נזכרת בתעודת הפטירה המקורית של בתה Katie Skuller (ברוקלין 8.4.1944 #8020, ילידת 2.4.1884 רוסיה, רעיית Benjamin Skuller, קבורה בבית ישראל) לצד אביה Abraham Stein. מסומנת `?` להצלבה מול ענף ג׳ני סקולר/סולר (`jensculler`).\n\n[[EN]]\nGen −6 candidate (Russia, b. ~1855–1860) · mother of Katie Skuller (2 Apr 1884–1944 #8020) · m. Abraham Stein\n\nGen −6 candidate matriarch in the Russian-Jewish Skuller/Sculler cluster. Named on the original death certificate of her daughter Katie Skuller (Brooklyn 8 Apr 1944 #8020, b. 2 Apr 1884 Russia, wife of Benjamin Skuller, buried Beth Israel Cem.) alongside father Abraham Stein. Marked `?` pending cross-check with Jennie Sculler/Suller (`jensculler`)."
+      },
+      {
+        "id": "benjaminseplowitz134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "בנימין ספלוביץ (~1830–?) ?",
+        "aliases": [
+          "Benjamin Seplowitz"
+        ],
+        "names": [
+          {
+            "value": "Benjamin Seplowitz (c. 1830–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1830",
+        "life": "deceased",
+        "summary": "דור −7 בענף ספלוביץ! אביו של קלמן ספלוביץ (1861–1941, #6844 מנהטן, שמש בית כנסת).\n\n[[EN]]\nGen -7 Seplowitz Patriarch! Father of Kalman Seplowitz (c. 1861–1941, #6844 Manhattan, synagogue sexton)."
       },
       {
         "id": "bennysenter",
@@ -1428,25 +1475,27 @@
         "id": "beryltoppel126",
         "published": true,
         "sources": [
-          "src-nyc-opendata-797j-9xvg-r126"
+          "src-nyc-opendata-797j-9xvg-r126",
+          "src-nyc-primary-certs-visual-audit-r134"
         ],
         "status": "possible",
         "name": "בריל טופל (1852–1941) ?",
         "aliases": [
-          "Beryl Toppel"
+          "Beryl Toppel",
+          "Beryl Topel"
         ],
         "names": [
           {
-            "value": "Beryl Toppel (c. 1852–1941) ?",
+            "value": "Beryl Toppel (1852–1941) ?",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
-        "born": "c. 1852",
+        "born": "18.9.1852",
         "died": "14.11.1941",
         "life": "deceased",
-        "summary": "דור −6 (מועמד) · נפטר במנהטן ב־14.11.1941 (#22630) בגיל 89\n\nיליד ~1852 — בדיוק אותה שנת לידה כמו גרשון טופל (#15831, נפטר 1939 בגיל 87). מועמד לאח/בן דור של גרשון ומשה אליהו הכהן טופל.\n\n[[EN]]\nGen -6 Candidate · Died in Manhattan Nov 14, 1941 (#22630) at age 89\n\nBorn ~1852 — exact same birth cohort as Gershan Topel (#15831, d. 1939 age 87). Candidate brother or cohort relative of Gershan & Moshe Eliyahu HaCohen Topel."
+        "summary": "דור −6 (מועמד טופל) · נולד ב־18.9.1852 ברוסיה, נפטר במנהטן (87 E. 3rd St.) ב־14.11.1941 (#22630) בגיל 89.\n\nאלמן של אנה, עסק ברהיטים, 27 שנה בניו יורק (~1914). נקבר בבית העלמין Mt. Judah — אותו בית עלמין בדיוק כמו גרשון טופל (#15831)! הוריו בתעודה המקורית: יעקב טופל (יליד ~1825, רוסיה) וגולדי טופל (רוסיה).\n\n[[EN]]\nGen -6 Topel/Toppel Candidate · Born Sep 18, 1852 in Russia, died in Manhattan (87 E. 3rd St.) Nov 14, 1941 (#22630) at age 89.\n\nWidower of Anna, furniture business, 27 years in NYC (~1914). Buried at Mt. Judah Cemetery — the exact same cemetery as Gershan Topel (#15831)! Parents on primary certificate: Jacob Toppel (b. c. 1825, Russia) & Goldie Toppel (Russia)."
       },
       {
         "id": "bessiediamond",
@@ -1471,6 +1520,29 @@
         ],
         "life": "unknown",
         "summary": "דור −4 · אם לואיס מייסון (בעלה של אמיליה דלווין · מנהטן 1930 #28599)\n\nאמו של לואיס מייסון (lewismason, בעלה הראשון של אמיליה דלווין). אומתה ישירות בתעודת הנישואין המקורית במנהטן (29.11.1930, #28599): Mother's Maiden Name: Bessie Diamond.\n\n[[EN]]\nBessie Diamond · Mother of Lewis Mason (#28599)\n\nVerified mother of Lewis Mason (lewismason, husband of Amelia Dalven), documented on their 1930 Manhattan marriage certificate (#28599) as Bessie Diamond."
+      },
+      {
+        "id": "bessieraise134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "בסי ראיז (~1835–?) ?",
+        "aliases": [
+          "Bessie Raise"
+        ],
+        "names": [
+          {
+            "value": "Bessie Raise (c. 1835–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1835",
+        "life": "deceased",
+        "summary": "דור −7 בענף ספלוביץ! אמו של קלמן ספלוביץ (#6844, מנהטן 1941).\n\n[[EN]]\nGen -7 Seplowitz Matriarch! Mother of Kalman Seplowitz (#6844, Manhattan 1941)."
       },
       {
         "id": "bim",
@@ -4010,6 +4082,29 @@
         "summary": "דור −4 · בן משה בלומנקרנץ\n\nבנו של משה בלומנקרנץ ונכדה של שרה (גרינברג) בלומנקרנץ (אחיהם של יעקב ואשר בלומנקרנץ, תרשים 1).\n\n[[EN]]\nChaim Velvel Blumenkrantz · s/o Moshe Blumenkrantz\n\nSon of Moshe Blumenkrantz and grandson of Sara (Greenberg) Blumenkrantz (Chart 1)."
       },
       {
+        "id": "chairosen134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "חיה רוזן (~1800–?) ?",
+        "aliases": [
+          "Chai [Chaya] Rosen"
+        ],
+        "names": [
+          {
+            "value": "Chai [Chaya] Rosen (c. 1800–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1800",
+        "life": "deceased",
+        "summary": "דור −8! אמו של שומה חאייט (#1525, מנהטן 1931).\n\n[[EN]]\nGen -8 Matriarch! Mother of Shome Chayet (#1525, Manhattan 1931)."
+      },
+      {
         "id": "chan",
         "published": true,
         "sources": [
@@ -4711,6 +4806,29 @@
         ],
         "life": "unknown",
         "summary": "לבית דלוון · הבת הרביעית, ניו יורק ומוסקבה\n\nשלוש האחיות הגדולות בחרו עבורה את השם דבורה לאה, על שם בתו של האדמו״ר הזקן. האחרונה מארבע הבנות שנולדו באמריקה עלתה בגיל שנה וחצי. במשפחה שמרו את ספר התניא שקיבלה מהרבי לפני הנסיעה, במהדורה שגודלה יוצא דופן.\n\nלמדה בבית רבקה בכפר חב״ד ובהמשך בחרה בהנדסת מחשבים. בראיון סיפרה שהפכה דווקא למורה. ב־2017 חינכה כיתה ה׳ ולימדה עברית בבית הספר בנות מנחם במוסקבה. היא נהנית מצילום, הכנת אלבומים ויצירה בנייר.\n\n§השיר בחופה ושידוך נוסף|בליל כ״ו באדר תשס״ב נישאה ליוסף יצחק בבית הכנסת בית מנחם בכפר חב״ד. החתן הפתיע אותה ושר ״אשת חיל״. עוד לפני החתונה סייעו להכיר בין שני חברים שלהם, שנישאו שלושה חודשים אחריהם. בני הזוג יצאו לשליחות במוסקבה באלול תשס״ב. חמשת ילדיהם המוזכרים כאן הם אלה שתועדו בעבודה בתשע״ז.\n\n[[EN]]\nBorn Dalven · fourth daughter\n\nHer three older sisters named her after the Alter Rebbe’s daughter. She came to Israel at about eighteen months. The family kept a special edition of the Tanya she received. She studied at Beit Rivka in Kfar Chabad, chose computer engineering and eventually became a teacher."
+      },
+      {
+        "id": "dinahburack134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "דינה בוראק (~1825–?) ?",
+        "aliases": [
+          "Dinah Burack"
+        ],
+        "names": [
+          {
+            "value": "Dinah Burack (c. 1825–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1825",
+        "life": "deceased",
+        "summary": "דור −7 בענף ראף! אמו של הרמן לייב ראף (#5173, ברוקלין 1940).\n\n[[EN]]\nGen -7 Raff Matriarch! Mother of Herman Leib Raff (#5173, Brooklyn 1940)."
       },
       {
         "id": "dobashnit103",
@@ -5605,6 +5723,29 @@
         "summary": "דור −6 · לבית אברהם סטרונגן (פוחוביצ׳י) · אשת לייבה סנטר מאיהומן\n\nאמו של היימן סנטר (דור −6 בענף סנטר). הוכחה בוודאות ארכיונית מלאה דרך הצלבת כרטיס רישום החלל WWI של רב״ט איזידור סנטר (NARA NAID 109118823) עם תעודת הפטירה של היימן סנטר בברונקס (1926 #8866, 838 Hewitt Pl.) הנוקבת בשמות הוריו: לייבה ואסתר סנטר.\n\n[[EN]]\nVerified Gen −6 matriarch of the Senter line (mother of Hyman Senter). Proven with ironclad primary federal + municipal evidence via Cpl. Isadore Senter's WWI Graves Registration Card (NARA NAID 109118823) cross-joined with Hyman Senter's 1926 Bronx Death Certificate (#8866, 838 Hewitt Pl.) naming parents Leiba & Esther Senter."
       },
       {
+        "id": "esthersevitas134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "אסתר סוויטאס (~1835–?) ?",
+        "aliases": [
+          "Esther Sevitas"
+        ],
+        "names": [
+          {
+            "value": "Esther Sevitas (c. 1835–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1835",
+        "life": "deceased",
+        "summary": "דור −7 רומניוטי מיואנינה! אמו של עובדיה סולומון (#12114, מנהטן 1925; סוויטאס הוא שם משפחה רומניוטי מובהק).\n\n[[EN]]\nGen -7 Ioannina Romaniote Matriarch! Mother of Ovadia Solomon (#12114, Manhattan 1925; Sevitas is a classic Ioannina Romaniote surname)."
+      },
+      {
         "id": "esthersgalanos102",
         "published": true,
         "sources": [
@@ -5829,7 +5970,8 @@
         "id": "ezdranegrin126",
         "published": true,
         "sources": [
-          "src-nyc-opendata-797j-9xvg-r126"
+          "src-nyc-opendata-797j-9xvg-r126",
+          "src-nyc-primary-certs-visual-audit-r134"
         ],
         "status": "possible",
         "name": "עזרא נגרין (1843–1935) ?",
@@ -5848,7 +5990,7 @@
         "born": "c. 1843",
         "died": "20.12.1935",
         "life": "deceased",
-        "summary": "דור −6 (מועמד) · נפטר בברוקלין ב־20.12.1935 (#25159) בגיל 92\n\nבן דורו המדויק של משה נגרין (#11564, יליד ~1841) ושל רחל קולחמירו (#14442, ילידת 1839) מקהילת יואנינה.\n\n[[EN]]\nGen -6 Candidate · Died in Brooklyn Dec 20, 1935 (#25159) at age 92\n\nExact generational cohort of Moses Negrin (#11564, b. ~1841) and Rachel Kalchamiro (#14442, b. 1839) of the Ioannina Romaniote community."
+        "summary": "דור −6 (ענף נגרין הרומניוטי) · נולד ~1843 בטורקיה (יואנינה העות׳מאנית), נפטר בברוקלין (724 DeKalb Ave.) ב־20.12.1935 (#25159) בגיל 92!\n\nנשוי לסטלה נגרין, רוכל בגדים בגמלאות, 15 שנה בניו יורק (~1920). נקבר בבית העלמין Mt. Carmel דרך Louis Diamond (252 Broome St.) — בדיוק אותו בית עלמין ואותו קברן כמו ישראל דלוון (1929) ורחל קולחמירו (1917)! הוריו בתעודה המקורית: יוסף נגרין (יליד ~1815, טורקיה) ואידה (טורקיה).\n\n[[EN]]\nGen -6 Romaniote Negrin Elder · Born c. 1843 in Turkey (Ottoman Ioannina), died in Brooklyn (724 DeKalb Ave.) Dec 20, 1935 (#25159) at age 92!\n\nMarried to Stella Negrin, retired clothing peddler, 15 years in NYC (~1920). Buried at Mt. Carmel Cemetery via Louis Diamond (252 Broome St.) — exact same cemetery and undertaker as Israel Dalven (1929) & Rachel Kalchamiro (1917)! Parents on primary certificate: Joseph Negrin (b. c. 1815, Turkey) & Ida (Turkey)."
       },
       {
         "id": "ezrabacolasr132",
@@ -6228,12 +6370,14 @@
         "id": "friedaleikin127",
         "published": true,
         "sources": [
-          "src-nyc-opendata-797j-9xvg-r127"
+          "src-nyc-opendata-797j-9xvg-r127",
+          "src-nyc-primary-certs-visual-audit-r134"
         ],
         "status": "possible",
         "name": "פרידה לייקין (1852–1934) ?",
         "aliases": [
-          "Frieda Leikin"
+          "Frieda Leikin",
+          "Frieda Leibovitch"
         ],
         "names": [
           {
@@ -6246,7 +6390,7 @@
         "born": "c. 1852",
         "died": "29.3.1934",
         "life": "deceased",
-        "summary": "דור −6 (מועמדת) · נפטרה במנהטן ב־29.3.1934 (#8053) בגיל 82\n\nבת דורה של זלדה לייקין (אשת וולף סטרונגין #9626 ואם לנה ומקס סטרונגן מרחוב Cherry במנהטן).\n\n[[EN]]\nGen -6 Candidate · Died in Manhattan Mar 29, 1934 (#8053) at age 82\n\nExact generational cohort of Zelda Leikin (wife of Wolff Strongin #9626, mother of Cherry St. siblings Lena & Max Strongen in Manhattan)."
+        "summary": "דור −6 (מועמדת לייקין) · נולדה ~1852 ברוסיה, נפטרה במנהטן (18 West 70 St.) ב־29.3.1934 (#8053) בגיל 82.\n\nאלמנה, 43 שנה בארה״ב (~1891), נקברה בבית העלמין Mt. Zion. הוריה בתעודה המקורית: אהרן לייבוביץ׳ (יליד ~1825, רוסיה) ומרים קסלר (רוסיה).\n\n[[EN]]\nGen -6 Leikin Candidate · Born c. 1852 in Russia, died in Manhattan (18 West 70 St.) Mar 29, 1934 (#8053) at age 82.\n\nWidow, 43 years in US (~1891), buried at Mt. Zion Cemetery. Parents on primary certificate: Aron Leibovitch (b. c. 1825, Russia) & Miriam Kessler (Russia)."
       },
       {
         "id": "gablvy",
@@ -6545,6 +6689,29 @@
         "born": "1895",
         "life": "deceased",
         "summary": "נולדה ~1895 בלומאז׳ · חיה בהומל (Gomel, בלארוס) · אם סוניה (Juilliard) · יד ושם #549861\n\nבתם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחותה של פריידל לאה גרינברג. פריצת דרך בגרסה 42: דף עד שני ביד ושם (Item #549861) שמסר אחיינה שמחה יוסף (Samuel) גרינברג בסיון תשל״ח (יוני 1978, מכתובת 829 Forest Ave., Staten Island) מאמת את שמה המלא Golda Peled or Paley (לבית Lustigman), שנת לידתה (~1895), עיר לידתה (לומאז׳, פולין!), שמות הוריה (יצחק ומאליע פייגע), ואת עיר מגוריה — הומל, בלארוס (Gomel, Russia — פותר סופית את הכיתוב \"Goval, Russia\" בתרשים 2!). בתה סוניה למדה בג׳וליארד.\n\n[[EN]]\nb. c. 1895 Łomazy · Lived in Gomel, Belarus · Mother of Sonia (Juilliard) · Yad Vashem #549861\n\nDaughter of Yitzchok Lustigman HaKohen and Mollie Faiga Topel, sister of Fraidel Leah Greenberg. Chart 2 connects her to Kovel ('Goval, Russia') and notes her daughter Sonia attended the Juilliard School of Music in New York."
+      },
+      {
+        "id": "goldietoppel134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "גולדי טופל (~1828–?) ?",
+        "aliases": [
+          "Goldie Toppel"
+        ],
+        "names": [
+          {
+            "value": "Goldie Toppel (c. 1828–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1828",
+        "life": "deceased",
+        "summary": "דור −7 בענף טופל! אמו של בריל טופל (#22630, מנהטן 1941).\n\n[[EN]]\nGen -7 Toppel Matriarch! Mother of Beryl Toppel (#22630, Manhattan 1941)."
       },
       {
         "id": "gutesenter",
@@ -6855,6 +7022,29 @@
         "summary": "נולד 30.11.1914 ניו יורק · אחיה הבכור של אוולין · עצומת ברנרד 1927\n\nפלורה מפרטת בבקשת ההתאזרחות החתומה משנת 1930 את בנה הרולד, שנולד בברוקלין לפי המסמך ב־30 בנובמבר 1913. כתבת הפטירה של אוולין מזכירה אח בשם הרולד. זהו כרטיס היסטורי המבוסס על הרשומה; לא נוספו פרטים מודרניים.\n\nהטופס של ברנרד משנת 1927 מציין 30.11.1914, בעוד פלורה ציינה 1913. רשומות נוספות נדרשות לאימות.\n\nבקשת ה־SS-5 של Harold Benjamin Senter ב־NARA RG 47 NUMIDENT (ref 67303101660, AAD dt=3434 rid=1970690) מכריעה את פער תאריך הלידה: 30 בנובמבר 1914 בברוקלין (תואם לבקשת ברנרד מ־1927), הורים Bernard Senter ו־Flora Rein.\n\n[[EN]]\nBorn 30 Nov 1914 NY · Elder brother of Evelyn · Bernard 1927 Petition\n\nFlora’s original signed 1930 petition lists her son Harold, born Brooklyn on 30 November 1913 according to the document. Evelyn’s obituary names a brother Harold. This historical profile contains no added modern private details. Bernard’s 1927 petition records 30 Nov 1914, while Flora gave 1913; original birth record still needed. Harold Benjamin Senter’s NARA RG 47 NUMIDENT SS-5 (ref 67303101660, AAD dt=3434 rid=1970690) resolves his DOB discrepancy: 30 November 1914 in Brooklyn, NY (matching Bernard’s 1927 petition), parents Bernard Senter & Flora Rein."
       },
       {
+        "id": "harryraff134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "הארי ראף (~1805–?) ?",
+        "aliases": [
+          "Harry Raff"
+        ],
+        "names": [
+          {
+            "value": "Harry Raff (c. 1805–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1805",
+        "life": "deceased",
+        "summary": "דור −8 בענף ראף! אביו של שמעון ראף (1836–1931, #4988 ברוקלין, קבור ב־Montefiore).\n\n[[EN]]\nGen -8 Raff Patriarch! Father of Simon Raff (c. 1836–1931, #4988 Brooklyn, Montefiore Cemetery)."
+      },
+      {
         "id": "harrytopel",
         "published": true,
         "sources": [
@@ -7059,16 +7249,19 @@
         "id": "hermanraff130",
         "published": true,
         "sources": [
-          "src-nyc-primary-certs-visual-audit-r130"
+          "src-nyc-primary-certs-visual-audit-r130",
+          "src-nyc-primary-certs-visual-audit-r134"
         ],
         "status": "possible",
-        "name": "הרמן ראף (רוסיה, ~1850) ?",
+        "name": "הרמן לייב ראף (1850–1940) ?",
         "aliases": [
-          "Herman L Raff"
+          "Herman L Raff",
+          "Herman Leib Raff",
+          "Herman Raff"
         ],
         "names": [
           {
-            "value": "Herman Raff (Russia, c. 1850) ?",
+            "value": "Herman Leib Raff (c. 1850–1940) ?",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -7077,7 +7270,7 @@
         "born": "c. 1850",
         "died": "4.3.1940",
         "life": "deceased",
-        "summary": "דור −6 (מועמד) · אבי סמואל ראף (#5998, ברוקלין 1934) · נשוי לאיידה בוראק (#6565, 1915, Washington Cem.)\n\nחיבור מוצלב מ־3 תעודות פטירה: סמואל ראף (#5998, 13.3.1934, 513 Henry St., גיל 57, 46 שנה בארה״ב ~1888, בעל ג׳ני) רשום כבן Herman Raff ו־Ida Burack (רוסיה) — בדיוק איידה ראף לבית בורק (#6565, 1915) הקבורה ב־Washington Cemetery!\n\n[[EN]]\nGen -6 Candidate · Father of Samuel Raff (#5998, Brooklyn 1934) · Married to Ida Burack (#6565, 1915, Washington Cem.)\n\nCross-linked from 3 NYC death records: Samuel Raff (#5998, Mar 13, 1934, 513 Henry St., age 57, 46 yrs in US ~1888, husband of Jennie) is recorded as son of Herman Raff & Ida Burack (Russia) — matching Ida Raff née Burck (#6565, 1915) at Washington Cemetery!"
+        "summary": "דור −6 (מועמד ראף בברוקלין) · נולד ~1850 ברוסיה, נפטר בברוקלין (935 DeKalb Ave.) ב־4.3.1940 (#5173) בגיל 90!\n\nחייט בגמלאות (33 שנות ותק, פרש יוני 1925), אלמן, 48 שנה בארה״ב (~1892), המוסר חתנו Harry L. Tepfer (350 New Lots Ave., Brooklyn). נקבר בבית העלמין Washington Cemetery. הוריו בתעודה המקורית: יהודה ראף (Yehudi Raff, יליד ~1820, רוסיה) ודינה בוראק (Dinah Burack, רוסיה).\n\n[[EN]]\nGen -6 Brooklyn Raff Candidate · Born c. 1850 in Russia, died in Brooklyn (935 DeKalb Ave.) Mar 4, 1940 (#5173) at age 90!\n\nRetired tailor (33 years, retired June 1925), widowed, 48 years in US (~1892), informant son-in-law Harry L. Tepfer (350 New Lots Ave., Brooklyn). Buried at Washington Cemetery. Parents on primary certificate: Yehudi [Yehuda] Raff (b. c. 1820, Russia) & Dinah Burack (Russia)."
       },
       {
         "id": "hershellust",
@@ -7368,6 +7561,29 @@
         "summary": "דור −6 (מועמדת) · נפטרה בברוקלין ב־28.10.1924 (#19447) בגיל 74\n\nמועמדת ממשפחת גוריאן בברוקלין (לצד דוד גוריאן #17668 יליד ~1825, וקרוליין גוריאן אם הלן סנטר לבית סולר).\n\n[[EN]]\nGen -6 Candidate · Died in Brooklyn Oct 28, 1924 (#19447) at age 74\n\nBrooklyn Gurian elder alongside David Gurian (#17668, b. ~1825) and Caroline Gurian (mother of Helen Senter née Suller)."
       },
       {
+        "id": "idanegrin134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "אידה נגרין (~1818–?) ?",
+        "aliases": [
+          "Ida Negrin"
+        ],
+        "names": [
+          {
+            "value": "Ida Negrin (c. 1818–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1818",
+        "life": "deceased",
+        "summary": "דור −7 רומניוטי! אמו של עזרא נגרין (#25159, ברוקלין 1935).\n\n[[EN]]\nGen -7 Romaniote Matriarch! Mother of Ezdra Negrin (#25159, Brooklyn 1935)."
+      },
+      {
         "id": "ik",
         "published": true,
         "sources": [
@@ -7393,12 +7609,14 @@
         "id": "iketuretzky127",
         "published": true,
         "sources": [
-          "src-nyc-opendata-797j-9xvg-r127"
+          "src-nyc-opendata-797j-9xvg-r127",
+          "src-nyc-primary-certs-visual-audit-r134"
         ],
         "status": "possible",
         "name": "אייק טורצקי (1852–1943) ?",
         "aliases": [
-          "Ike Turetzky"
+          "Ike Turetzky",
+          "Isaac Turetzky"
         ],
         "names": [
           {
@@ -7411,7 +7629,7 @@
         "born": "c. 1852",
         "died": "29.9.1943",
         "life": "deceased",
-        "summary": "דור −6 (מועמד) · נפטר בברונקס ב־29.9.1943 (#9673) בגיל 91\n\nזקן משפחת טורצקי בברונקס — משפחתה של גאסי טורצקי (אשת שמואל סנטר משאצק, שקשורה ישירות לחיים סנטר דרך חתונת 1910 #6929).\n\n[[EN]]\nGen -6 Candidate · Died in the Bronx Sep 29, 1943 (#9673) at age 91\n\nBronx Turetzky elder from the same surname cluster as Gussie Turetzky (wife of Shatsk-born Samuel Senter, interlocked with Hyman Senter via 1910 marriage #6929)."
+        "summary": "דור −6 (אח מאומת של גוסי טורצקי סנטר #1924!) · נולד ~1852 ברוסיה, נפטר בברונקס (1069 Gerard Ave.) ב־29.9.1943 (#9673) בגיל 91.\n\nרוכל, אלמן של לאה טורצקי, 44 שנה בניו יורק (~1899), המוסר בנו ישראל טורצקי (40 Monroe St.). נקבר ב־Mt. Zion Cemetery דרך בית הלוויות Morris Aarons (134 Norfolk St.) — בדיוק אותו בית עלמין ואותו קברן כמו אחותו גוסי טורצקי סנטר (1944 #1924)! הוריו: שמואל טורצקי (רוסיה, ~1825) ומולי קולודנין (רוסיה).\n\n[[EN]]\nGen -6 (Direct Brother of Gussie Turetzky Senter #1924!) · Born c. 1852 in Russia, died in the Bronx (1069 Gerard Ave.) Sep 29, 1943 (#9673) at age 91.\n\nPeddler, widower of Leah Turetzky, 44 years in NYC (~1899), informant son Israel Turetzky (40 Monroe St.). Buried at Mt. Zion Cemetery via Morris Aarons (134 Norfolk St.) — exact same cemetery and funeral home as Gussie Turetzky Senter (1944 #1924)! Parents: Samuel Turetzky (b. c. 1825, Russia) & Molly Kolodnin (Russia)."
       },
       {
         "id": "ireneisraelraff",
@@ -7918,6 +8136,29 @@
         "summary": "דור −7 (מועמד) · אבי לואיס סטרונגין (#2759, קווינס 6.4.1936, נולד 14.7.1850 רוסיה, גיל 85) · נשוי לרבקה כהן (רוסיה)\n\nמפוענח ישירות מתעודת הפטירה #2759 (Forest Hills, L.I. / Colchester, Conn., בארה״ב מ־1888, קבורה Mt. Lebanon).\n\n[[EN]]\nGen -7 Candidate · Father of Louis Strongin (#2759, Queens Apr 6, 1936, b. Jul 14, 1850 Russia, age 85) · Married to Rebecca Cohen (Russia)\n\nDecoded directly from death cert #2759 (Forest Hills, L.I. / Colchester, Conn., in US since 1888, Mt. Lebanon Cem.)."
       },
       {
+        "id": "jacobtoppel134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "יעקב טופל (~1825–?) ?",
+        "aliases": [
+          "Jacob Toppel"
+        ],
+        "names": [
+          {
+            "value": "Jacob Toppel (c. 1825–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1825",
+        "life": "deceased",
+        "summary": "דור −7 בענף טופל! אביו של בריל טופל (1852–1941, #22630 מנהטן, Mt. Judah).\n\n[[EN]]\nGen -7 Toppel Patriarch! Father of Beryl Toppel (1852–1941, #22630 Manhattan, Mt. Judah)."
+      },
+      {
         "id": "jankelmlin",
         "published": true,
         "sources": [
@@ -8289,6 +8530,29 @@
         "summary": "מועמד קדום · דור −6 (~1815–1820) · טורקיה/יוון · אבי עזרא נגרין (יליד ~1843, #25159)\n\nנרשם כאביו של עזרא נגרין (Ezdra Negrin, בן 92 בפטירתו ב-20.12.1935 בברוקלין #25159, בעלה של Stella Negrin, קבור ב-Mt. Carmel ע״י Louis Diamond) לצד אמו Ida. בן דורו המדויק של אליה נגרין (אבי משה נגרין w1 יליד 1841) — ענף נגרין מקביל מדור −6 ביוון העות׳מאנית.\n\n[[EN]]\nEarly candidate · Gen −6 (~1815–1820) · Turkey/Greece · father of Ezdra Negrin (b. ~1843, #25159)\n\nNamed as father of Ezdra Negrin (age 92 at death on 20 Dec 1935, Brooklyn #25159, husband of Stella Negrin, buried Mt. Carmel by Louis Diamond) with mother Ida. Exact contemporary of Elia Negrin (father of Moses Negrin w1, b. 1841) — parallel Gen −6 Ottoman Greek Negrin branch."
       },
       {
+        "id": "josephnegrin134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "יוסף נגרין (~1815–?) ?",
+        "aliases": [
+          "Joseph Negrin"
+        ],
+        "names": [
+          {
+            "value": "Joseph Negrin (c. 1815–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1815",
+        "life": "deceased",
+        "summary": "דור −7 רומניוטי! אביו של עזרא נגרין (1843–1935, #25159 ברוקלין, Mt. Carmel דרך Louis Diamond).\n\n[[EN]]\nGen -7 Romaniote Patriarch! Father of Ezdra Negrin (c. 1843–1935, #25159 Brooklyn, Mt. Carmel via Louis Diamond)."
+      },
+      {
         "id": "joshuachenkin128",
         "published": true,
         "sources": [
@@ -8389,10 +8653,11 @@
         "id": "kalmanseplowitz129",
         "published": true,
         "sources": [
-          "src-nyc-opendata-797j-9xvg-r129"
+          "src-nyc-opendata-797j-9xvg-r129",
+          "src-nyc-primary-certs-visual-audit-r134"
         ],
         "status": "possible",
-        "name": "קלמן ספלוביץ׳ (1861–1941) ?",
+        "name": "קלמן ספלוביץ (1861–1941) ?",
         "aliases": [
           "Kalman Seplowitz"
         ],
@@ -8407,7 +8672,7 @@
         "born": "c. 1861",
         "died": "22.3.1941",
         "life": "deceased",
-        "summary": "דור −6 (מועמד) · נפטר במנהטן ב־22.3.1941 (#6844) בגיל 80\n\nבן דורה המדויק של גיטל ספלוביץ׳ (אשת גרשון טופל #15831 ואמו של סמואל טופל #10176). לצידו בניו יורק: Heyman D. Seplowitz (יליד ~1864, #14304) ו־Bessie Seplowitz (ילידת ~1864, #1417).\n\n[[EN]]\nGen -6 Candidate · Died in Manhattan Mar 22, 1941 (#6844) at age 80\n\nExact generational cohort of Gitel Seplowitz (wife of Gershan Topel #15831, mother of Samuel Topel #10176). Alongside Heyman D. Seplowitz (b. ~1864, #14304) and Bessie Seplowitz (b. ~1864, #1417)."
+        "summary": "דור −6 (מועמד ספלוביץ) · נולד ~1861 ברוסיה, נפטר במנהטן (Home for the Aged, 1260 5th Ave.; מגורים 1404 Park Ave.) ב־22.3.1941 (#6844) בגיל 80.\n\nשמש בית כנסת (Sexton, פרש 1937), אלמן של גיטל ברנה (Gitel Branne), 30 שנה בניו יורק (~1911), המוסר בנו דוד ספלוביץ (419 Claremont Pkwy). נקבר ב־Beth David Cemetery. הוריו בתעודה המקורית: בנימין ספלוביץ (יליד ~1830, רוסיה) ובסי ראיז (רוסיה).\n\n[[EN]]\nGen -6 Seplowitz Candidate · Born c. 1861 in Russia, died in Manhattan (Home for the Aged, 1260 5th Ave.; res. 1404 Park Ave.) Mar 22, 1941 (#6844) at age 80.\n\nSynagogue Sexton (retired 1937), widower of Gitel Branne, 30 years in NYC (~1911), informant son David Seplowitz (419 Claremont Pkwy). Buried at Beth David Cemetery. Parents on primary certificate: Benjamin Seplowitz (b. c. 1830, Russia) & Bessie Raise (Russia)."
       },
       {
         "id": "kalmansmithraff",
@@ -9884,6 +10149,29 @@
         "summary": "אחותו של שמחה יוסף גרינברג · 24.12.1932 – 13.12.2018 · סילבר ספרינג, מרילנד\n\nבתם של אפרים (דוד) ופריידל לאה (פרנסיס) גרינברג ואחותו של שמחה יוסף (סמואל) גרינברג. נקראה מולי פייגה על שם סבתה מולי פייגה טופל לוסטיגמן. מודעת הפטירה שלה (Legacy.com, דצמבר 2018) וספר היזכור של Beth Tfiloh מאמתים באופן עצמאי את כל פרטי תרשים המשפחה: ד״ר מילדרד ג׳ איידלמן, רופאה (M.D.) מסילבר ספרינג, מרילנד (24.12.1932 – 13.12.2018, בת 85), אלמנת ד״ר מרטין איידלמן, ואם לארבעה ילדים (Mark, Gary, Elissa, Faith) ועשרה נכדים — התאמה מדויקת של 100% לתרשים 1!\n\n[[EN]]\nSister of Simcha Yosef Greenberg · 24 Dec 1932 – 13 Dec 2018 · Silver Spring, MD\n\nDaughter of Ephraim (David) and Fraidel Leah (Frances) Greenberg and sister of Simcha Yosef (Samuel) Greenberg, named Mollie Faiga after her maternal grandmother. Independently corroborated by her December 2018 obituary (Legacy.com) and Beth Tfiloh Yizkor listings: Dr. Mildred G. Eidelman, M.D. (24 Dec 1932 – 13 Dec 2018, age 85) of Silver Spring, Maryland, widow of Dr. Martin Eidelman, mother of four children (Mark, Gary, Elissa, Faith) and ten grandchildren — a 100% exact match to Chart 1."
       },
       {
+        "id": "miriamkessler134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "מרים קסלר (~1828–?) ?",
+        "aliases": [
+          "Miriam Kessler"
+        ],
+        "names": [
+          {
+            "value": "Miriam Kessler (c. 1828–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1828",
+        "life": "deceased",
+        "summary": "דור −7! אמה של פרידה לייקין (#8053, מנהטן 1934).\n\n[[EN]]\nGen -7 Matriarch! Mother of Frieda Leikin (#8053, Manhattan 1934)."
+      },
+      {
         "id": "miriomweiner",
         "published": true,
         "sources": [
@@ -10065,6 +10353,29 @@
         ],
         "life": "unknown",
         "summary": "עדות משפחתית · אלבום ראף\n\nאם משפחת ג׳ייקובס לפי האלבום; קשרי הורות מדויקים לא אומתו.\n\nאם משפחת ג׳ייקובס לפי האלבום; קשרי הורות מדויקים לא אומתו. (עמ׳ 13)\n\n[[EN]]\nFamily testimony · Raff album\n\nJacobs family matriarch per album; exact parental links unverified."
+      },
+      {
+        "id": "mollykolodnin134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "מולי קולודנין (~1828–?) ?",
+        "aliases": [
+          "Molly Kolodnin"
+        ],
+        "names": [
+          {
+            "value": "Molly Kolodnin (c. 1828–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1828",
+        "life": "deceased",
+        "summary": "דור −7 בענף טורצקי–סנטר! אמו של אייק טורצקי (#9673, ברונקס 1943; אצל אחותו גוסי נרשם שם נעורים Bernstein).\n\n[[EN]]\nGen -7 Turetzky–Senter Matriarch! Mother of Ike Turetzky (#9673, Bronx 1943; sister Gussie's cert lists Molly Bernstein)."
       },
       {
         "id": "mordechailust126",
@@ -10250,6 +10561,29 @@
         "born": "c. 1896",
         "life": "deceased",
         "summary": "מועמד · דור −5 · יואנינה · אבי רוז מתתיה (#11701, 60 Allen St.)\n\nנרשם כאביה של רוז מתתיה (ילידת ~1896 ביואנינה, 60 Allen St.) בתעודת הנישואין במנהטן (30.5.1915, #11701) עם אברהם היימן (68 E. 118 St. — 5 דלתות ממשה נגרין w1 ב-63 E. 118 St.!). גם אשתו (Esther Negrin) וגם אם החתן (Rebecca Negrin) הן לבית נגרין מיואנינה.\n\n[[EN]]\nCandidate · Gen −5 · Ioannina · father of Rose Matathia (#11701, 60 Allen St.)\n\nNamed as father of Rose Matathia (b. ~1896 Janina, 60 Allen St.) on her Manhattan marriage cert (30 May 1915, #11701) to Abraham Hyman (68 E. 118 St. — 5 doors from Moses Negrin w1 at 63 E. 118 St.). Both mothers were Negrin (Esther Negrin & Rebecca Negrin) from Janina."
+      },
+      {
+        "id": "morrismatza134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "מוריס מצה (~1825–?) ?",
+        "aliases": [
+          "Morris Matza"
+        ],
+        "names": [
+          {
+            "value": "Morris Matza (c. 1825–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1825",
+        "life": "deceased",
+        "summary": "דור −7 רומניוטי! אביה של בקי מצה (1852–1938, #14655 מנהטן, Mt. Carmel).\n\n[[EN]]\nGen -7 Romaniote Patriarch! Father of Becky Matza (c. 1852–1938, #14655 Manhattan, Mt. Carmel)."
       },
       {
         "id": "morrismazza",
@@ -10504,6 +10838,29 @@
         "died": "1905",
         "life": "deceased",
         "summary": "אב מתועד בתעתיקים 1900–1905 · פומפנאי\n\nתעתיק רישום M13, 21.11.1900, לפומפנאי, מונה Manel Kusiel בן Movsha Khaim בן Ionel ו-Khase Freide בת Manel Kusiel Sandler. ב-F13 מ-13.9.1902 מופיעה Iente Feiga עם אותם שמות הורים, וב-F6/F7 מ-24.4.1905 מופיעות תאומות Geshe Rivka ו-Rokhe Zisla. LVIA1226/1/2051, סרט 2328284 פריט 2. אין לקבוע מיהו Ionel או קשר לאברהם לייב, להנה או לסמרל.\n\n[[EN]]\nFather named in 1900–1905 transcripts · Pumpėnai\n\nThe secondary transcript of Pumpėnai birth M13, 21 Nov 1900, gives Manel Kusiel, son of Movsha Khaim son of Ionel and Khase Freide daughter of Manel Kusiel Sandler. F13, 13 Sep 1902, records Iente Feiga with matching parental names; entries F6/F7, 24 Apr 1905, list twins Geshe Rivka and Rokhe Zisla. LVIA1226/1/2051, film 2328284 item 2. Ionel’s identity and kinship to Abram Leib, Hene or Smerel are unproven."
+      },
+      {
+        "id": "movshchayet134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "מובש (משה) חאייט (~1795–?) ?",
+        "aliases": [
+          "Movsh [Moshe] Chayet"
+        ],
+        "names": [
+          {
+            "value": "Movsh [Moshe] Chayet (c. 1795–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1795",
+        "life": "deceased",
+        "summary": "דור −8! אביו של שומה חאייט (1825–1931, נפטר בגיל 106 במנהטן #1525).\n\n[[EN]]\nGen -8 Patriarch! Father of Shome Chayet (c. 1825–1931, died age 106 in Manhattan #1525)."
       },
       {
         "id": "murielcolch130",
@@ -11963,26 +12320,29 @@
           "src-manhattan-death-19-mar-1938-6281-2e404766",
           "src-21-12-1933-25137-haim-solomon-18-acdb9a6b",
           "src-12-10-1932-22066-david-solomon-1-125e2b37",
-          "src-nyc-opendata-797j-9xvg-r129"
+          "src-nyc-opendata-797j-9xvg-r129",
+          "src-nyc-primary-certs-visual-audit-r134"
         ],
         "status": "possible",
-        "name": "עובדיה סולומון (יואנינה) (?)",
+        "name": "עובדיה סולומון (1860–1925) ?",
         "aliases": [
           "Ovadia Soloman (Ioannina) (?)",
-          "תעודת פטירה ברוקלין 30.9.1931 #20477 (Soloman Ovadia Soloman, בן Ovadia Soloman ו-Fanny Cohen, Mt. Carmel)"
+          "תעודת פטירה ברוקלין 30.9.1931 #20477 (Soloman Ovadia Soloman, בן Ovadia Soloman ו-Fanny Cohen, Mt. Carmel)",
+          "Ovadia Solomon",
+          "Ovadia Soloman"
         ],
         "names": [
           {
-            "value": "Ovadia Soloman (Ioannina) (?)",
+            "value": "Ovadia Solomon (1860–1925) ?",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
-        "born": "c. 1860",
+        "born": "1860",
         "died": "2.5.1925",
         "life": "deceased",
-        "summary": "דור −6 מועמד (יואנינה/טורקיה, יליד ~1850) · אבי סולומון עובדיה סולומון (1880–1931 #20477) · רעייתו פאני כהן\n\nאב קדום מועמד מדור −6 בענף סולומון הרומניוטי של קהילת יואנינה (בני דורה של חנה סולומון). נזכר בתעודת הפטירה המקורית של בנו Soloman Ovadia Soloman (ברוקלין 30.9.1931 #20477, יליד 20.3.1880 טורקיה, קבור בחלקת KKJ בהר כרמל 2-7-16-12-146 ע״י Louis Diamond) לצד אמו Fanny Cohen.\n\nעדכון מפתח הפטירות של ניו יורק (797j-9xvg): אותרה תעודת הפטירה של Ovadia Solomon במנהטן ב־2.5.1925 (#12114, גיל 65, יליד ~1860) — תואם ישירות לאביו של Soloman Ovadia Soloman (#20477, קהילת יואנינה).\n\n[[EN]]\nGen −6 candidate (Ioannina/Turkey, b. ~1850) · father of Soloman Ovadia Soloman (1880–1931 #20477) · m. Fanny Cohen\n\nGen −6 candidate in the Ioannina Romaniote Solomon cluster (contemporaries of Chana Solomon). Named on the original death certificate of his son Soloman Ovadia Soloman (Brooklyn 30 Sep 1931 #20477, b. 20 Mar 1880 Turkey, buried KKJ Mt. Carmel 2-7-16-12-146 by Louis Diamond) alongside mother Fanny Cohen.\n\nNYC Open Data update (797j-9xvg): Located death record for Ovadia Solomon in Manhattan on May 2, 1925 (#12114, age 65, b. ~1860) — direct match for the father of Ioannina-born Soloman Ovadia Soloman (#20477)."
+        "summary": "דור −6 (מועמד סולומון הרומניוטי מיואנינה!) · נולד ב־1860 ב־\"Janina, Turkey\" (יואנינה במפורש!), נפטר במנהטן (128 Allen St.) ב־2.5.1925 (#12114) בגיל 65.\n\nאלמן, עבד כ־Stock Clerk ב־\"Kimona Shop\" (ענף הקימונו/סינרים המסורתי של יוצאי יואנינה ב־Allen St.!), 15 שנה בארה״ב (~1910). נקבר ב־Mt. Carmel Cemetery (דרך A. Diamond, 241 Broome St.). הוריו בתעודה המקורית: שלמה סולומון (יליד ~1830, טורקיה) ואסתר סוויטאס (טורקיה — שם משפחה רומניוטי מובהק מיואנינה!).\n\n[[EN]]\nGen -6 Ioannina Romaniote Solomon Candidate · Born 1860 in \"Janina, Turkey\" (explicit!), died in Manhattan (128 Allen St.) May 2, 1925 (#12114) at age 65.\n\nWidowed, stock clerk in a \"Kimona Shop\" (classic Ioannina Romaniote trade on Allen St.!), 15 years in US (~1910). Buried at Mt. Carmel Cemetery (A. Diamond, 241 Broome St.). Parents on primary certificate: Solomon Solomon (b. c. 1830, Turkey) & Esther Sevitas (Turkey — classic Ioannina Romaniote surname!)."
       },
       {
         "id": "pe",
@@ -12160,6 +12520,29 @@
         ],
         "life": "unknown",
         "summary": "עדות משפחתית · אלבום ראף\n\nאחות שרה ג׳ייקובס; נישאה למקס ישראל.\n\nאחות שרה ג׳ייקובס; נישאה למקס ישראל. (עמ׳ 13)\n\n[[EN]]\nFamily testimony · Raff album\n\nSister of Sarah Jacobs; married Max Israel.\n\nSister of Sarah Jacobs; married Max Israel. (p. 13)"
+      },
+      {
+        "id": "rachelmatza134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "רחל מצה (~1828–?) ?",
+        "aliases": [
+          "Rachel Matza"
+        ],
+        "names": [
+          {
+            "value": "Rachel Matza (c. 1828–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1828",
+        "life": "deceased",
+        "summary": "דור −7 רומניוטי! אמה של בקי מצה (#14655, מנהטן 1938).\n\n[[EN]]\nGen -7 Romaniote Matriarch! Mother of Becky Matza (#14655, Manhattan 1938)."
       },
       {
         "id": "rae",
@@ -12999,6 +13382,29 @@
         "summary": "1890 לפי מפתח · נספה בשואה, 1944 או 1945\n\nמוזיאון KKJ, רשימת מגורשי אתונה עמ׳ 53, מציין את שמואל מתתיה, יליד אלבניה 1890, בן יוסף ו-Erika, סוחר, נשוי לסרינה, שגורש מאתונה ונרצח. יאקואל מזהה אותו כתאומה של סטלה, בן יוסף וריקטה, ומספר שנרצח יחד עם אשתו ב-1945. מפתח אתונה המבוסס על יד ושם, שורה 349, מציין וולורה, הורים Iossif ו-Eriketa, אשה Sarina, ושנת מוות 1944 (רשומת עדות 5535167; התעודה עצמה לא נבדקה). שנת המוות ומקום המוות המדויק לא הוכרעו. זכרו לברכה.\n\n[[EN]]\n1890 according to index · Holocaust victim, 1944 or 1945\n\nThe KKJ Athens deportation list, p. 53, identifies Samuel Matathia, born in Albania in 1890, son of Iosef and Erika, a businessman married to Sarina, deported from Athens and murdered. Jakoel calls him Stela’s twin and the son of Josef and Riketa, reporting that he and his wife were murdered in 1945. The Yad Vashem-derived Athens index, row 349, gives Vlore, Iossif and Eriketa, spouse Sarina and death year 1944 (testimony record 5535167, original not inspected). Exact year and place of death remain unresolved. May his memory be a blessing."
       },
       {
+        "id": "samuelturetzky134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "שמואל טורצקי (~1825–?) ?",
+        "aliases": [
+          "Samuel Turetzky"
+        ],
+        "names": [
+          {
+            "value": "Samuel Turetzky (c. 1825–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1825",
+        "life": "deceased",
+        "summary": "דור −7 בענף טורצקי–סנטר! אביהם של אייק טורצקי (#9673, 1943) וגוּסי טורצקי סנטר (#1924, 1944, Mt. Zion דרך Morris Aarons).\n\n[[EN]]\nGen -7 Turetzky–Senter Patriarch! Father of Ike Turetzky (#9673, 1943) & Gussie Turetzky Senter (#1924, 1944, Mt. Zion via Morris Aarons)."
+      },
+      {
         "id": "sandymalz",
         "published": true,
         "sources": [
@@ -13091,6 +13497,29 @@
         ],
         "life": "unknown",
         "summary": "לבית גרינברג · אחות משה יצחק גרינברג · אם משה וחיה עטל בלומנקרנץ\n\nבתו של אפרים גרינברג הקדום ואחותו של משה יצחק גרינברג מפולין (מסומנת 'sibling' בתרשים 1). נישאה למשפחת בלומנקרנץ (Blumenkrantz) והיא אמם של חיה עטל בלומנקרנץ ומשה בלומנקרנץ — אבי הענף הרחב של משפחת בלומנקרנץ במאה שערים, בבני ברק, בברוקלין, בבולטימור ובלייקווד.\n\n[[EN]]\nnée Greenberg · Sister of Moshe Yitzchak Greenberg · Mother of Moshe & Chaya Ettel Blumenkrantz\n\nDaughter of Ephraim Greenberg Sr. and sister of Moshe Yitzchak Greenberg in Poland (marked 'sibling' on Chart 1). Married into the Blumenkrantz family; mother of Chaya Ettel Blumenkrantz and Moshe Blumenkrantz (ancestor of the Blumenkrantz branches in Meah Shearim, Bnei Brak, Brooklyn, Baltimore, and Lakewood)."
+      },
+      {
+        "id": "sarahcohenraff134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "שרה כהן ראף (~1810–?) ?",
+        "aliases": [
+          "Sarah Cohen Raff"
+        ],
+        "names": [
+          {
+            "value": "Sarah Cohen Raff (c. 1810–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1810",
+        "life": "deceased",
+        "summary": "דור −8 בענף ראף! אמו של שמעון ראף (#4988, ברוקלין 1931).\n\n[[EN]]\nGen -8 Raff Matriarch! Mother of Simon Raff (#4988, Brooklyn 1931)."
       },
       {
         "id": "saraheliezer106",
@@ -13389,7 +13818,8 @@
         "id": "shomechayet126",
         "published": true,
         "sources": [
-          "src-nyc-opendata-797j-9xvg-r126"
+          "src-nyc-opendata-797j-9xvg-r126",
+          "src-nyc-primary-certs-visual-audit-r134"
         ],
         "status": "possible",
         "name": "שומה חאייט (1825–1931) ?",
@@ -13407,7 +13837,7 @@
         "born": "c. 1825",
         "died": "13.1.1931",
         "life": "deceased",
-        "summary": "דור −7 (מועמד) · נפטר/ה במנהטן ב־13.1.1931 (#1525) בגיל 106!\n\nאותרה במפתח הפטירות של ניו יורק (797j-9xvg). גיל 106 (יליד/ת ~1825) הופך את תעודת הפטירה #1525 לאחד ממסמכי הדור העמוק ביותר עבור ענף חאייט/קאייט — טעונה הורדה ובדיקה.\n\n[[EN]]\nGen -7 Candidate · Died in Manhattan Jan 13, 1931 (#1525) at age 106!\n\nLocated in NYC Open Data Death Index (797j-9xvg). Born ~1825, making certificate #1525 one of the deepest-generation Chayet/Kayet records in NYC — queued for primary certificate review."
+        "summary": "דור −7 (מועמד חאייט/קאייט) · גבר, נשוי, נפטר במנהטן (150 Norfolk St.) ב־13.1.1931 (#1525) בגיל המופלג 106 (יליד ~1825, רוסיה)!\n\n18 שנה בארה״ב (~1913), נקבר בבית העלמין Beth David (דרך Louis Diamond, 252 Broome St.). הוריו בתעודה המקורית פותחים דור −8 נדיר: מובש (משה) חאייט (יליד ~1795, רוסיה) וחיה רוזן (רוסיה)!\n\n[[EN]]\nGen -7 Chayet/Kayet Candidate · Male, married, died in Manhattan (150 Norfolk St.) Jan 13, 1931 (#1525) at age 106 (born c. 1825, Russia)!\n\n18 years in US (~1913), buried at Beth David Cemetery (Louis Diamond, 252 Broome St.). Primary certificate unlocks rare Gen -8 parents: Movsh [Moshe] Chayet (b. c. 1795, Russia) & Chai [Chaya] Rosen (Russia)!"
       },
       {
         "id": "shononchait114",
@@ -13607,6 +14037,30 @@
         ],
         "life": "unknown",
         "summary": "דור −5 · וילנה · אבי סיליה כהן ריין (ברוקלין 1923 #2410)\n\nאביה של סיליה כהן ריין (celiarein, רעיית מקס אדוארד ריין). אומת ישירות בתעודת הנישואין המקורית של בתו בברוקלין (22.2.1923, #2410): Father Simon, Mother Anna Kadushin, בתם ילידת וילנה.\n\n[[EN]]\nSimon Cohen · Father of Celia Rein (#2410)\n\nVerified father of Celia (Cohen) Rein (celiarein), documented on her 1923 Brooklyn marriage certificate (#2410) alongside mother Anna Kadushin."
+      },
+      {
+        "id": "simonraff134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "שמעון (סיימון) ראף (1836–1931) ?",
+        "aliases": [
+          "Simon Raff"
+        ],
+        "names": [
+          {
+            "value": "Simon Raff (c. 1836–1931) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1836",
+        "died": "19.2.1931",
+        "life": "deceased",
+        "summary": "דור −7 (זקן משפחת ראף בברוקלין!) · נולד ~1836 ברוסיה, נפטר בברוקלין (United Israel Zion Hospital, כתובת מגורים 1618 61st St.) ב־19.2.1931 (#4988) בגיל 95!\n\nסוחר, נשוי, 60 שנה בארה״ב ובניו יורק (היגר ~1871!). נקבר בבית העלמין Montefiore — אותו בית עלמין של ענף ראף בברוקלין! הוריו פותחים דור −8 בענף ראף: הארי ראף (יליד ~1805–1810, רוסיה) ושרה כהן (רוסיה).\n\n[[EN]]\nGen -7 Brooklyn Raff Patriarch · Born c. 1836 in Russia, died in Brooklyn (United Israel Zion Hospital, res. 1618 61st St.) Feb 19, 1931 (#4988) at age 95!\n\nMerchant, married, 60 years in US/NYC (immigrated c. 1871!). Buried at Montefiore Cemetery — the same cemetery as our Brooklyn Raff cluster! Primary certificate unlocks Gen -8 Raff parents: Harry Raff (b. c. 1805–1810, Russia) & Sarah Cohen (Russia)."
       },
       {
         "id": "sion",
@@ -13942,6 +14396,29 @@
         "born": "c. 1894",
         "life": "deceased",
         "summary": "יליד ~1894 (מינסק, רוסיה) · בן ישראל חיים סנטר וג׳נט סולר · אחי ברנרד סנטר · נישא 27.3.1923 (#3606) לפלורנס שטקר\n\nאחיו המאומת של ברנרד סנטר ובנם של ישראל חיים סנטר (hymsenter) וג׳ני/ג׳נט סולר (jensculler). תעודת נישואיו המקורית בברוקלין (27.3.1923, #3606) לפלורנס שטקר מתעדת את כתובתו המדויקת 838 Hewitt Pl. בברונקס, מקום לידתו Minsk, Russia, אביו Herman ואמו \"Jennett Suller\" — אימות ראשוני ישיר לכתיב Suller!\n\n[[EN]]\nBorn ~1894 (Minsk, Russia) · s/o Israel Hyman Senter & Jennett Suller · brother of Bernard Senter · m. Florence Stecker (1923 #3606)\n\nVerified brother of Bernard Senter and son of Israel Hyman Senter (hymsenter) & Jennie/Jennett Suller (jensculler). Original Brooklyn marriage certificate (27 Mar 1923, #3606) to Florence Stecker records his exact residence 838 Hewitt Pl. Bronx, birthplace Minsk, Russia, father Herman, and mother \"Jennett Suller\" — direct primary confirmation of the Suller spelling!"
+      },
+      {
+        "id": "solomonsolomon134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "שלמה סולומון (~1830–?) ?",
+        "aliases": [
+          "Solomon Solomon"
+        ],
+        "names": [
+          {
+            "value": "Solomon Solomon (c. 1830–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1830",
+        "life": "deceased",
+        "summary": "דור −7 רומניוטי מיואנינה! אביו של עובדיה סולומון (1860–1925, #12114 מנהטן, יליד Janina, Turkey).\n\n[[EN]]\nGen -7 Ioannina Romaniote Patriarch! Father of Ovadia Solomon (1860–1925, #12114 Manhattan, born Janina, Turkey)."
       },
       {
         "id": "solrauch",
@@ -14880,6 +15357,29 @@
         "summary": "הילד החמישי · ישראל וברזיל\n\nמרים סיפרה שכאשר עלתה המשפחה היא הייתה בהיריון עם יהושע. הוא הבן הראשון והראשון שנולד בישראל אחרי ארבע אחיות. בפרסום ברזילאי משנת 2016 מופיעים שמו המלא ושמות הוריו. שניאור אישר שזהו דודו.\n\nהשם יהושע מופיע גם אצל אביו של ישראל. טרם נמסר על שם מי נקרא הילד.\n\n[[EN]]\nFifth child · Israel and Brazil\n\nMeryl recalled being pregnant during the move. He was the first son and first child born in Israel. A 2016 Brazilian notice names his parents. Israel’s father also bore the name יהושע. The namesake is unconfirmed."
       },
       {
+        "id": "yehudiraff134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "possible",
+        "name": "יהודה ראף (~1820–?) ?",
+        "aliases": [
+          "Yehudi [Yehuda] Raff"
+        ],
+        "names": [
+          {
+            "value": "Yehudi [Yehuda] Raff (c. 1820–?) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1820",
+        "life": "deceased",
+        "summary": "דור −7 בענף ראף! אביו של הרמן לייב ראף (1850–1940, #5173 ברוקלין).\n\n[[EN]]\nGen -7 Raff Patriarch! Father of Herman Leib Raff (c. 1850–1940, #5173 Brooklyn)."
+      },
+      {
         "id": "yes_asser",
         "published": true,
         "sources": [
@@ -15624,6 +16124,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-aronleibovitch134-friedaleikin127",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "aronleibovitch134",
+        "to": "friedaleikin127",
+        "kind": "parent"
+      },
+      {
         "id": "parent-av-gil",
         "published": true,
         "sources": [
@@ -16176,6 +16687,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-benjaminseplowitz134-kalmanseplowitz129",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "benjaminseplowitz134",
+        "to": "kalmanseplowitz129",
+        "kind": "parent"
+      },
+      {
         "id": "parent-benrein-frein",
         "published": true,
         "sources": [
@@ -16234,6 +16756,17 @@
         "to": "lewismason",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-bessieraise134-kalmanseplowitz129",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "bessieraise134",
+        "to": "kalmanseplowitz129",
+        "kind": "parent"
       },
       {
         "id": "parent-bim-ginocohen",
@@ -17472,6 +18005,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-chairosen134-shomechayet126",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "chairosen134",
+        "to": "shomechayet126",
+        "kind": "parent"
+      },
+      {
         "id": "parent-chanasolomon-rg",
         "published": true,
         "sources": [
@@ -17614,6 +18158,17 @@
         "to": "shn",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-dinahburack134-hermanraff130",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "dinahburack134",
+        "to": "hermanraff130",
+        "kind": "parent"
       },
       {
         "id": "parent-dorisg-chayazim",
@@ -18073,6 +18628,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-esthersevitas134-ovadiasoloman115",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "esthersevitas134",
+        "to": "ovadiasoloman115",
+        "kind": "parent"
+      },
+      {
         "id": "parent-estsmith-catherinepearlman",
         "published": true,
         "sources": [
@@ -18421,6 +18987,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-goldietoppel134-beryltoppel126",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "goldietoppel134",
+        "to": "beryltoppel126",
+        "kind": "parent"
+      },
+      {
         "id": "parent-ha-elk",
         "published": true,
         "sources": [
@@ -18587,6 +19164,17 @@
         "to": "w1",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-harryraff134-simonraff134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "harryraff134",
+        "to": "simonraff134",
+        "kind": "parent"
       },
       {
         "id": "parent-haya-n5x0",
@@ -18901,6 +19489,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-idanegrin134-ezdranegrin126",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "idanegrin134",
+        "to": "ezdranegrin126",
+        "kind": "parent"
+      },
+      {
         "id": "parent-is-a",
         "published": true,
         "sources": [
@@ -19055,6 +19654,17 @@
         "to": "samfriedman",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-jacobtoppel134-beryltoppel126",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "jacobtoppel134",
+        "to": "beryltoppel126",
+        "kind": "parent"
       },
       {
         "id": "parent-jankelmlin-annamiller",
@@ -19271,6 +19881,17 @@
         "to": "old",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-josephnegrin134-ezdranegrin126",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "josephnegrin134",
+        "to": "ezdranegrin126",
+        "kind": "parent"
       },
       {
         "id": "parent-ju-chan",
@@ -19885,6 +20506,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-miriamkessler134-friedaleikin127",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "miriamkessler134",
+        "to": "friedaleikin127",
+        "kind": "parent"
+      },
+      {
         "id": "parent-mo-chan",
         "published": true,
         "sources": [
@@ -20029,6 +20661,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-mollykolodnin134-iketuretzky127",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "mollykolodnin134",
+        "to": "iketuretzky127",
+        "kind": "parent"
+      },
+      {
         "id": "parent-morrisdalian-beckiedalven",
         "published": true,
         "sources": [
@@ -20051,6 +20694,17 @@
         "to": "josephdalian",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-morrismatza134-beckymatza127",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "morrismatza134",
+        "to": "beckymatza127",
+        "kind": "parent"
       },
       {
         "id": "parent-morrismazza-w3",
@@ -20111,6 +20765,17 @@
         "to": "yakovblum",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-movshchayet134-shomechayet126",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "movshchayet134",
+        "to": "shomechayet126",
+        "kind": "parent"
       },
       {
         "id": "parent-murielcolch130-pearlcolch130",
@@ -20435,6 +21100,17 @@
         "to": "philipisraelraff",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-rachelmatza134-beckymatza127",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "rachelmatza134",
+        "to": "beckymatza127",
+        "kind": "parent"
       },
       {
         "id": "parent-rebecakatchko-samfriedman",
@@ -20773,6 +21449,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-samuelturetzky134-iketuretzky127",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "samuelturetzky134",
+        "to": "iketuretzky127",
+        "kind": "parent"
+      },
+      {
         "id": "parent-sarablum-chayaetblum",
         "published": true,
         "sources": [
@@ -20795,6 +21482,17 @@
         "to": "mosheblum",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-sarahcohenraff134-simonraff134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "sarahcohenraff134",
+        "to": "simonraff134",
+        "kind": "parent"
       },
       {
         "id": "parent-sarrinadalven-eleanordalven",
@@ -20903,6 +21601,17 @@
         "to": "mey",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-solomonsolomon134-ovadiasoloman115",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "solomonsolomon134",
+        "to": "ovadiasoloman115",
+        "kind": "parent"
       },
       {
         "id": "parent-sophiesouva-beckiedalven",
@@ -22033,6 +22742,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-yehudiraff134-hermanraff130",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "yehudiraff134",
+        "to": "hermanraff130",
+        "kind": "parent"
+      },
+      {
         "id": "parent-yitzlust-chayahenya",
         "published": true,
         "sources": [
@@ -22335,6 +23055,17 @@
         "kind": "partner"
       },
       {
+        "id": "partner-aronleibovitch134-miriamkessler134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "aronleibovitch134",
+        "to": "miriamkessler134",
+        "kind": "partner"
+      },
+      {
         "id": "partner-av-et",
         "published": true,
         "sources": [
@@ -22475,6 +23206,17 @@
         "status": "documented",
         "from": "beckiedalven",
         "to": "danielsamuel",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-benjaminseplowitz134-bessieraise134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "benjaminseplowitz134",
+        "to": "bessieraise134",
         "kind": "partner"
       },
       {
@@ -22929,6 +23671,17 @@
         "kind": "partner"
       },
       {
+        "id": "partner-harryraff134-sarahcohenraff134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "harryraff134",
+        "to": "sarahcohenraff134",
+        "kind": "partner"
+      },
+      {
         "id": "partner-heinkesenter-hymsenter",
         "published": true,
         "sources": [
@@ -23006,6 +23759,17 @@
         "kind": "partner"
       },
       {
+        "id": "partner-jacobtoppel134-goldietoppel134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "jacobtoppel134",
+        "to": "goldietoppel134",
+        "kind": "partner"
+      },
+      {
         "id": "partner-joe-ruthnewton",
         "published": true,
         "sources": [
@@ -23014,6 +23778,17 @@
         "status": "documented",
         "from": "joe",
         "to": "ruthnewton",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-josephnegrin134-idanegrin134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "josephnegrin134",
+        "to": "idanegrin134",
         "kind": "partner"
       },
       {
@@ -23149,6 +23924,17 @@
         "kind": "partner"
       },
       {
+        "id": "partner-morrismatza134-rachelmatza134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "morrismatza134",
+        "to": "rachelmatza134",
+        "kind": "partner"
+      },
+      {
         "id": "partner-morrismazza-stellayomtov",
         "published": true,
         "sources": [
@@ -23168,6 +23954,17 @@
         "status": "documented",
         "from": "morrismazza133",
         "to": "stellayomtov133",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-movshchayet134-chairosen134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "movshchayet134",
+        "to": "chairosen134",
         "kind": "partner"
       },
       {
@@ -23223,6 +24020,39 @@
         "status": "documented",
         "from": "rw",
         "to": "wei",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-samuelturetzky134-mollykolodnin134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "samuelturetzky134",
+        "to": "mollykolodnin134",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-solomonsolomon134-esthersevitas134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "solomonsolomon134",
+        "to": "esthersevitas134",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-yehudiraff134-dinahburack134",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "status": "documented",
+        "from": "yehudiraff134",
+        "to": "dinahburack134",
         "kind": "partner"
       },
       {
@@ -28270,6 +29100,21 @@
         "kind": "document"
       },
       {
+        "id": "cert-becky-matza-1938",
+        "published": true,
+        "status": "documented",
+        "sha256": "198ef261589ec05b49e6d1b0a063a23c0d6c46bd00dcca901b7e910d50d87790",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: בקי מצה (בת 86, יוון) — מנהטן 1938 (#14655)",
+        "translation": "Death Certificate: Becky Matza (age 86, Greece) — Manhattan 1938 (#14655)",
+        "people": [
+          "beckymatza127",
+          "morrismatza134",
+          "rachelmatza134"
+        ],
+        "kind": "document"
+      },
+      {
         "id": "cert-benjamin-rein-1932",
         "published": true,
         "status": "documented",
@@ -28279,6 +29124,21 @@
         "translation": "GPS Exclusion: Benjamin Rein (#16100, Brooklyn Aug 4, 1932, b. Jul 30, 1857 Austria, butcher) — s/o Morris Rein & Anna Singer (Austria), husband of Pauline, Beth David Cem.",
         "people": [
           "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-beryl-toppel-1941",
+        "published": true,
+        "status": "documented",
+        "sha256": "16d0feb5235db2a1664d89f2bd856db044a2e7361d71f9e986edf0aed9906cd1",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: בריל טופל (בן 89, בן יעקב וגולדי טופל) — מנהטן 1941 (#22630)",
+        "translation": "Death Certificate: Beryl Toppel (age 89, s/o Jacob & Goldie Toppel) — Manhattan 1941 (#22630)",
+        "people": [
+          "beryltoppel126",
+          "jacobtoppel134",
+          "goldietoppel134"
         ],
         "kind": "document"
       },
@@ -28330,6 +29190,21 @@
         "kind": "document"
       },
       {
+        "id": "cert-ezdra-negrin-1935",
+        "published": true,
+        "status": "documented",
+        "sha256": "f5491dc3c554f98a113f6245b6258bb819c3fbf5267486f62e7031937c0b4618",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: עזרא נגרין (בן 92, בן יוסף נגרין ואידה, Mt. Carmel) — ברוקלין 1935 (#25159)",
+        "translation": "Death Certificate: Ezdra Negrin (age 92, s/o Joseph Negrin & Ida, Mt. Carmel) — Brooklyn 1935 (#25159)",
+        "people": [
+          "ezdranegrin126",
+          "josephnegrin134",
+          "idanegrin134"
+        ],
+        "kind": "document"
+      },
+      {
         "id": "cert-fanny-lustigman-1939",
         "published": true,
         "sources": [
@@ -28343,6 +29218,21 @@
         "people": [
           "franklustigman130",
           "fraidellust"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-frieda-leikin-1934",
+        "published": true,
+        "status": "documented",
+        "sha256": "0c18ef5af569de454085f17dc869ef79e9194c282c0bd795933e4cf11f200070",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: פרידה לייקין (בת 82, בת אהרן לייבוביץ׳ ומרים קסלר) — מנהטן 1934 (#8053)",
+        "translation": "Death Certificate: Frieda Leikin (age 82, d/o Aron Leibovitch & Miriam Kessler) — Manhattan 1934 (#8053)",
+        "people": [
+          "friedaleikin127",
+          "aronleibovitch134",
+          "miriamkessler134"
         ],
         "kind": "document"
       },
@@ -28413,6 +29303,36 @@
         "kind": "document"
       },
       {
+        "id": "cert-herman-raff-1940",
+        "published": true,
+        "status": "documented",
+        "sha256": "5579876165d314bda847d91577fd8e203a73fcd20be51beaff787636d98381d1",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: הרמן לייב ראף (בן 90, בן יהודה ראף ודינה בוראק) — ברוקלין 1940 (#5173)",
+        "translation": "Death Certificate: Herman Leib Raff (age 90, s/o Yehudi Raff & Dinah Burack) — Brooklyn 1940 (#5173)",
+        "people": [
+          "hermanraff130",
+          "yehudiraff134",
+          "dinahburack134"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-ike-turetzky-1943",
+        "published": true,
+        "status": "documented",
+        "sha256": "dc234832d6860a14f536bbc42c9f1f46769ea6551e50443e4d70317998eb2ed1",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: אייק טורצקי (בן 91, בן שמואל טורצקי ומולי קולודנין) — ברונקס 1943 (#9673)",
+        "translation": "Death Certificate: Ike Turetzky (age 91, s/o Samuel Turetzky & Molly Kolodnin) — Bronx 1943 (#9673)",
+        "people": [
+          "iketuretzky127",
+          "samuelturetzky134",
+          "mollykolodnin134"
+        ],
+        "kind": "document"
+      },
+      {
         "id": "cert-isaac-senter-1936",
         "published": true,
         "sources": [
@@ -28458,6 +29378,21 @@
         "translation": "GPS Exclusion: Joseph John Suller (#20606, Brooklyn Oct 16, 1948, age 79) — son of John Suller & Catherine Hines (Germany), Cypress Hills Cem.; unrelated German-American line.",
         "people": [
           "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-kalman-seplowitz-1941",
+        "published": true,
+        "status": "documented",
+        "sha256": "624fb8ea8a176e50a97a889990b25d5d682d2509cde78d222da27e601e9771d1",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: קלמן ספלוביץ (בן 80, שמש, בן בנימין ובסי ראיז) — מנהטן 1941 (#6844)",
+        "translation": "Death Certificate: Kalman Seplowitz (age 80, sexton, s/o Benjamin & Bessie Raise) — Manhattan 1941 (#6844)",
+        "people": [
+          "kalmanseplowitz129",
+          "benjaminseplowitz134",
+          "bessieraise134"
         ],
         "kind": "document"
       },
@@ -28519,6 +29454,21 @@
         "people": [
           "isaacblumenkrantz130",
           "sarablum"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-ovadia-solomon-1925",
+        "published": true,
+        "status": "documented",
+        "sha256": "b845ee90647a1b4c3209f2a1c2ee4d16ea0299d9e8275cfb0eb4df054cf09771",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: עובדיה סולומון (יליד Janina, Turkey, בן שלמה ואסתר סוויטאס) — מנהטן 1925 (#12114)",
+        "translation": "Death Certificate: Ovadia Solomon (born Janina, Turkey, s/o Solomon & Esther Sevitas) — Manhattan 1925 (#12114)",
+        "people": [
+          "ovadiasoloman115",
+          "solomonsolomon134",
+          "esthersevitas134"
         ],
         "kind": "document"
       },
@@ -28615,6 +29565,36 @@
           "old",
           "josdalven",
           "morrisdalian"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-shome-chayet-1931",
+        "published": true,
+        "status": "documented",
+        "sha256": "112230df5f9606152a5acad2a0d477a5e52bcd1fcd4844c87aa782d3fe9db41d",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: שומה חאייט (בן 106! בן מובש וחיה רוזן) — מנהטן 1931 (#1525)",
+        "translation": "Death Certificate: Shome Chayet (age 106! s/o Movsh Chayet & Chai Rosen) — Manhattan 1931 (#1525)",
+        "people": [
+          "shomechayet126",
+          "movshchayet134",
+          "chairosen134"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-simon-raff-1931",
+        "published": true,
+        "status": "documented",
+        "sha256": "bcdc10e82452ac382360bf3f22023727ebbe464fcf96e69be4297855b56a7e94",
+        "filename": "original.jpg",
+        "caption": "תעודת פטירה: שמעון ראף (בן 95! בן הארי ראף ושרה כהן, Montefiore) — ברוקלין 1931 (#4988)",
+        "translation": "Death Certificate: Simon Raff (age 95! s/o Harry Raff & Sarah Cohen, Montefiore) — Brooklyn 1931 (#4988)",
+        "people": [
+          "simonraff134",
+          "harryraff134",
+          "sarahcohenraff134"
         ],
         "kind": "document"
       },
@@ -38550,6 +39530,15 @@
         "kind": "vital"
       },
       {
+        "id": "src-nyc-primary-certs-visual-audit-r134",
+        "published": true,
+        "title": "Visual Primary Transcription of 10 Gen -6/-7 NYC Death Certificates (1925–1943)",
+        "repository": "NYC Department of Health — Bureau of Records (Primary Scans in Archive)",
+        "reference": "Becky Matza 1938 #14655; Shome Chayet 1931 #1525; Beryl Toppel 1941 #22630; Ike Turetzky 1943 #9673; Frieda Leikin 1934 #8053; Ezdra Negrin 1935 #25159; Simon Raff 1931 #4988; Ovadia Solomon 1925 #12114; Kalman Seplowitz 1941 #6844; Herman Leib Raff 1940 #5173",
+        "accessed": "2026-12-29",
+        "kind": "vital"
+      },
+      {
         "id": "src-odesa-and-romanian-archives-a-se-06ae3020",
         "published": true,
         "title": "Odesa and Romanian archives: a search path",
@@ -45778,6 +46767,34 @@
         ],
         "text": "פרק #280: פענוח 12 תעודות רומניוטיות וסנטר (1910–1945) — אנני סנטר בחתימת חיים סנטר (#11416), דוד גלאנוס (~1815), אליהו נגרין (~1815) והורי ג׳וליה מצה קולחמירו!\n\nגל פענוח מדהים של 12 תעודות מקוריות נוספות מניו יורק:\n\n1. ענף סנטר (מאומת, בחתימת האב!): תעודת הנישואין #11416 (מנהטן 27.5.1910) מאמתת בת נוספת של חיים סנטר (`hymsenter`) והלן/ג׳נט סולר (`jensculler`, באיות המדויק Suller!) — אנני סנטר (בת 22) שנישאה לסם פרידמן ב־26 Jefferson St., בעריכת וחתימת אביה חיים סנטר! בנוסף, תעודת הפטירה של מאיר סנטר (#1914, 1945) רושמת במפורש בכתב יד את מקום הלידה: Schatzk, Minsk, Russia.\n\n2. דור −7 בענף גלאנוס ונגרין (יואנינה):\n• דוד גלאנוס (~1815, יוון) ו־Colamiro Cohen — הוריה של שרה אליעזר (#14051, 1936, גיל 92, ילידת ~1844, Mt. Carmel דרך Louis Diamond) — בן דורו המדויק של אליהו גלאנוס!\n• אליהו (אליה) נגרין (~1815, יוון) וחנה לוי — הוריו המאומתים של משה נגרין (`w1`, #11564, נולד 28.3.1841, נפטר 1925 בגיל 84, Mt. Carmel).\n\n3. הוריה של ג׳וליה מצה קולחמירו (`w3`, אשת ר׳ ליאון קולחמירו `c3`): תעודת #4409 (ברונקס 23.4.1944, מוסר בנה צ׳ארלס קולחמירו) חושפת את הוריה — מוריס מצה (Morris Mazza) וסטלה יום טוב (Stella Yomtov) מיוון!\n\n4. ענף דלוון/דליאן (פרבזה): נישואי אמיליה דלוון (ילידת 10.1912, בת ישראל ואסתר קולחמירו) ללואיס מייסון (#28599, 1930); ואימות מלא של אחי ישראל — מוריס (מואיז) דליאן/דלוון ושמחה/סופי סובה מפרבזה דרך ילדיהם יוסף (#7076, #22679) ובקי (#28026).\n\n[[EN]]\nChapter #280: Decoding 12 Romaniote & Senter Certificates (1910–1945) — Annie Senter Signed by Hyman Senter (#11416), David Galanos (~1815), Elia Negrin (~1815) & Julia Colchamiro's Parents!\n\nAnother major wave of 12 original NYC certificates visually transcribed:\n\n1. Verified Senter Daughter (Hand-Signed by Hyman Senter!): Marriage cert #11416 (Manhattan May 27, 1910) proves another daughter of Hyman Senter & Helen [Jennett] Suller (exact 'Suller' spelling!) — Annie Senter (age 22) marrying Sam Friedman at 26 Jefferson St., officiated and hand-signed by her father Hyman Senter! Also, Meyer Senter's 1945 death cert (#1914) explicitly inscribes birthplace 'Schatzk, Minsk, Russia'.\n\n2. Gen -7 Ioannina Patriarchs:\n• David Galanos [Galamus] (c. 1815, Greece) & Colamiro Cohen — parents of Sarah Eliezer (#14051, 1936, age 92, b. ~1844, Mt. Carmel via Louis Diamond) — exact cohort of Eliahu Galanos!\n• Elia Negrin (c. 1815, Greece) & Hanna Levy — verified parents of Moses Negrin (#11564, b. Mar 28, 1841, d. 1925 age 84, Mt. Carmel).\n\n3. Parents of Julia Matza Colchamiro (wife of Rabbi Leon Colchamiro): Death cert #4409 (Bronx Apr 23, 1944, informant son Charles Colchamiro) reveals her parents: Morris Mazza & Stella Yomtov of Greece!\n\n4. Preveza Dalven/Dalian Branch: Amelia Dalven (b. Oct 1912, d/o Israel & Esther Colchamiro) married Lewis Mason (#28599, 1930); full proof of Israel's brother Morris (Moiz) Dalian/Dalven & Simcha/Sophie Souva via children Joseph (#7076, #22679) and Beckie (#28026).",
         "by": "מחקר משפחתי (יומן המחקר) [[EN]] Family Research Log"
+      },
+      {
+        "id": "blog-281",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-visual-audit-r134"
+        ],
+        "kind": "research",
+        "people": [
+          "shomechayet126",
+          "movshchayet134",
+          "simonraff134",
+          "harryraff134",
+          "hermanraff130",
+          "yehudiraff134",
+          "ezdranegrin126",
+          "josephnegrin134",
+          "ovadiasoloman115",
+          "solomonsolomon134",
+          "iketuretzky127",
+          "samuelturetzky134",
+          "beryltoppel126",
+          "jacobtoppel134",
+          "beckymatza127",
+          "kalmanseplowitz129",
+          "friedaleikin127"
+        ],
+        "text": "פרק #281: פענוח 10 תעודות פטירה קדומות מניו יורק (1925–1943) — 20 הורי דור −7 ו־−8 נחשפו, כולל מובש חאייט (~1795), הארי ראף (~1805), יוסף נגרין (~1815) ויהודה ראף (~1820)!\n\nכל 10 תעודות הפטירה החדשות הוטמעו כסריקות מקוריות באתר ופוענחו חזותית אחת־אחת:\n\n1. דור −8 בענף חאייט (יליד ~1795!): תעודת הפטירה של שומה חאייט (#1525, מנהטן 13.1.1931, גיל 106!) חושפת את הוריו מובש (משה) חאייט (~1795, רוסיה) וחיה רוזן — אחד האבות הקדומים ביותר שתועדו אי פעם במסמך ניו יורקי בארכיון שלנו.\n\n2. דור −8 ודור −7 בענף ראף בברוקלין: תעודת שמעון ראף (#4988, ברוקלין 19.2.1931, גיל 95, 60 שנה בארה״ב, קבור ב־Montefiore!) חושפת את הוריו הארי ראף (~1805–1810, רוסיה) ושרה כהן. במקביל, תעודת הרמן לייב ראף (#5173, ברוקלין 4.3.1940, גיל 90, חייט ב־935 DeKalb Ave.) חושפת את הוריו יהודה ראף (~1820, רוסיה) ודינה בוראק.\n\n3. הענף הרומניוטי מיואנינה (Mt. Carmel Cemetery): תעודת עובדיה סולומון (#12114, מנהטן 2.5.1925, 128 Allen St., עובד Kimona Shop) מציינת במפורש מקום לידה \"Janina, Turkey\" והורים שלמה סולומון (~1830) ואסתר סוויטאס! תעודת עזרא נגרין (#25159, ברוקלין 20.12.1935, גיל 92, בעלה של סטלה, נקבר ב־Mt. Carmel דרך Louis Diamond כמו ישראל דלוון ורחל קולחמירו!) חושפת את הוריו יוסף נגרין (~1815) ואידה. תעודת בקי מצה (#14655, מנהטן 11.7.1938, גיל 86, יוון, Mt. Carmel) חושפת את הוריה מוריס ורחל.\n\n4. הצלבת טורצקי–סנטר וטופל–Mt. Judah: תעודת אייק טורצקי (#9673, ברונקס 29.9.1943, גיל 91, נקבר ב־Mt. Zion דרך Morris Aarons בדיוק כמו גוסי טורצקי סנטר #1924!) מאשרת שהוא אחיה הישיר — בן שמואל טורצקי (~1825) ומולי קולודנין. תעודת בריל טופל (#22630, מנהטן 14.11.1941, יליד 18.9.1852, קבור ב־Mt. Judah כמו גרשון טופל #15831!) חושפת את הוריו יעקב וגולדי טופל.\n\n5. ספלוביץ ולייקין: תעודת קלמן ספלוביץ (#6844, מנהטן 22.3.1941, גיל 80, שמש בית כנסת, אלמן גיטל ברנה) חושפת את הוריו בנימין ספלוביץ (~1830) ובסי ראיז; ותעודת פרידה לייקין (#8053, מנהטן 29.3.1934, גיל 82, Mt. Zion) חושפת את הוריה אהרן לייבוביץ׳ (~1825) ומרים קסלר.\n\n[[EN]]\nChapter #281: Visual Transcription of 10 Deep Gen -6/-7 NYC Death Certificates (1925–1943) — 20 Gen -7 & Gen -8 Parents Unlocked, Including Movsh Chayet (c. 1795), Harry Raff (c. 1805), Joseph Negrin (c. 1815) & Yehudi Raff (c. 1820)!\n\nAll 10 newly downloaded primary NYC death certificates have been embedded into the archive and visually transcribed:\n\n1. Gen -8 Chayet Patriarch (b. c. 1795!): Shome Chayet (#1525, Manhattan Jan 13, 1931, age 106!) reveals parents Movsh [Moshe] Chayet (b. c. 1795, Russia) & Chai [Chaya] Rosen — among the earliest ancestors ever captured on a primary NYC vital record in our archive.\n\n2. Gen -8 & Gen -7 Brooklyn Raff Patriarchs: Simon Raff (#4988, Brooklyn Feb 19, 1931, age 95, 60 yrs in US, Montefiore Cemetery!) reveals parents Harry Raff (b. c. 1805–1810, Russia) & Sarah Cohen. Alongside him, Herman Leib Raff (#5173, Brooklyn Mar 4, 1940, age 90, retired tailor at 935 DeKalb Ave.) reveals parents Yehudi [Yehuda] Raff (b. c. 1820, Russia) & Dinah Burack.\n\n3. Ioannina Romaniote Cluster (Mt. Carmel Cemetery): Ovadia Solomon (#12114, Manhattan May 2, 1925, 128 Allen St., Kimona Shop stock clerk) explicitly records birthplace \"Janina, Turkey\" and parents Solomon Solomon (c. 1830) & Esther Sevitas! Ezdra Negrin (#25159, Brooklyn Dec 20, 1935, age 92, husband of Stella, buried at Mt. Carmel via Louis Diamond like Israel Dalven & Rachel Kalchamiro!) reveals parents Joseph Negrin (c. 1815) & Ida. Becky Matza (#14655, Manhattan Jul 11, 1938, age 86, Greece, Mt. Carmel) reveals parents Morris & Rachel.\n\n4. Turetzky–Senter & Toppel–Mt. Judah Cross-Matches: Ike Turetzky (#9673, Bronx Sep 29, 1943, age 91, Mt. Zion via Morris Aarons — exact match to Gussie Turetzky Senter #1924!) confirms he is her direct brother, son of Samuel Turetzky (c. 1825) & Molly Kolodnin. Beryl Toppel (#22630, Manhattan Nov 14, 1941, b. Sep 18, 1852, Mt. Judah Cemetery — same cemetery as Gershan Topel #15831!) reveals parents Jacob & Goldie Toppel.\n\n5. Seplowitz & Leikin: Kalman Seplowitz (#6844, Manhattan Mar 22, 1941, age 80, synagogue sexton, widower of Gitel Branne) reveals parents Benjamin Seplowitz (c. 1830) & Bessie Raise; Frieda Leikin (#8053, Manhattan Mar 29, 1934, age 82, Mt. Zion) reveals parents Aron Leibovitch (c. 1825) & Miriam Kessler."
       }
     ],
     "root": "s",
@@ -45898,28 +46915,38 @@
     "cert-abraham-strongin-1925",
     "cert-anna-chayet-1926",
     "cert-anna-rein-1923",
+    "cert-becky-matza-1938",
     "cert-benjamin-rein-1932",
+    "cert-beryl-toppel-1941",
     "cert-bessie-strongin-1948",
     "cert-esther-pearlman-1926",
     "cert-ethel-raff-1924",
+    "cert-ezdra-negrin-1935",
     "cert-fanny-lustigman-1939",
+    "cert-frieda-leikin-1934",
     "cert-gershan-topel-1939",
     "cert-hannah-rein-1946",
     "cert-harry-senter-1936",
     "cert-herman-lustigman-1931",
+    "cert-herman-raff-1940",
+    "cert-ike-turetzky-1943",
     "cert-isaac-senter-1936",
     "cert-joseph-raffalovitz-1916",
     "cert-joseph-suller-1948",
+    "cert-kalman-seplowitz-1941",
     "cert-lena-senter-1939",
     "cert-louis-raff-1918",
     "cert-minnie-raff-1918",
     "cert-mor-blumenkrantz-1948",
+    "cert-ovadia-solomon-1925",
     "cert-rachel-raff-1944",
     "cert-rine-rafalowitz-1904",
     "cert-samuel-raff-1934-bklyn",
     "cert-samuel-raff-1934-manh",
     "cert-sarah-blumenkranz-1940",
     "cert-sarah-dalian-1925",
+    "cert-shome-chayet-1931",
+    "cert-simon-raff-1931",
     "cert-wolff-strongin-1917",
     "cert-yetta-lustigman-1944",
     "doc-abe_lustigman_1944",
