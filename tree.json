@@ -241,6 +241,31 @@
         "summary": "אב מתועד בתעתיק 1896 ו-1901 · פומפנאי\n\nרישום לידה פומפנאי F13, 29.11.1896, מזהה את Rokhe Iokheved כבת אברם לייב בן Ionel וחנה בת Iosel Kremer. M2 מ-6.3.1901 מונה את Khaim Leizer, אב Abram Leib בן Ionel ואם Khava בת Iosel Kremer. ייתכן שחנה וחוה גרסאות שונות או נשים שונות; המקור לא נבדק. LVIA1226/1/2051, סרט 2328284 פריט 2. אין הוכחה שאביו Ionel הוא אותו אדם כמו Ionel הנזכר ברישומי משפחת משה חיים.\n\n[[EN]]\nFather named in 1896 and 1901 transcripts · Pumpėnai\n\nPumpėnai birth F13, 29 Nov 1896, names Rokhe Iokheved as daughter of Abram Leib son of Ionel and Khana daughter of Iosel Kremer. Entry M2, 6 Mar 1901, lists Khaim Leizer, father Abram Leib son of Ionel and mother Khava daughter of Iosel Kremer. Khana/Khava may be variant names or different women; originals uninspected. LVIA1226/1/2051, film 2328284 item 2. No proof that Ionel is the same man named in Movsha Khaim’s records."
       },
       {
+        "id": "abrammlynarski136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "אברהם מלינרסקי (סובאלקי/וייסייאי, ~1806–1864) ?",
+        "aliases": [
+          "Abram Mlynarski",
+          "Abram Młynarski"
+        ],
+        "names": [
+          {
+            "value": "Abram Mlynarski (Suwalki/Wiejsieje, c. 1806–1864) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1806",
+        "died": "1864",
+        "life": "deceased",
+        "summary": "דור −7 (מועמד אשכול מלינרסקי בסובאלקי) · מתועד ב־WikiTree / LitvakSIG / ארכיון סובאלקי בעיירה וייסייאי (Wiejsieje, נפת סייני, פלך סובאלקי) לצד רעייתו צינקה (~1805–אחרי 1861) וילדיהם (כולל חיים לייבה ~1840–1902). אותו פלך ואותו דור של אבי יענקל מלינרסקי (`jankelmlin`, ~1843) — נשמר כאשכול מועמד עד איתור רישום הלידה של יענקל.\n\n[[EN]]\nGen -7 Suwalki Mlynarski Cluster Candidate · Documented in WikiTree / LitvakSIG / Suwalki State Archives in Wiejsieje (Veisiejai, Sejny uezd, Suwalki Governorate) with wife Cynka (c. 1805–aft. 1861) and children (including Chaim Leiba c. 1840–1902). Exact same governorate and generation as the father of Jankel Mlynarski (`jankelmlin`, c. 1843) — kept as candidate cluster pending Jankel's birth record."
+      },
+      {
         "id": "ah",
         "published": true,
         "sources": [
@@ -1252,6 +1277,30 @@
         "summary": "עדות משפחתית · אלבום ראף\n\nבת ליליאן ואדוארד מאלץ לפי העדות.\n\nבת ליליאן ואדוארד מאלץ לפי העדות. (עמ׳ 13)\n\n[[EN]]\nFamily testimony · Raff album\n\nDaughter of Lillian and Edward Malz per testimony.\n\nDaughter of Lillian and Edward Malz per testimony. (p. 13)"
       },
       {
+        "id": "barnettraff136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "בארנט ראף (~1853–1927) ?",
+        "aliases": [
+          "Barnett Raff"
+        ],
+        "names": [
+          {
+            "value": "Barnett Raff (c. 1853–1927) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1853",
+        "died": "15.11.1927",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד/ת ענף ראף (ברוקלין)) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Kings #20866 (age 74). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Raff (Brooklyn) Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Kings #20866 (age 74). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
+      },
+      {
         "id": "barneyjacobsraff",
         "published": true,
         "sources": [
@@ -1354,6 +1403,30 @@
         "died": "1860",
         "life": "deceased",
         "summary": "דור −6 מועמדת (רוסיה, ילידת ~1855–1860) · אם קייטי סקולר (2.4.1884–1944 #8020) · רעיית אברהם שטיין\n\nאם קדומה מועמדת מדור −6 באשכול סקולר/סולר מרוסיה. נזכרת בתעודת הפטירה המקורית של בתה Katie Skuller (ברוקלין 8.4.1944 #8020, ילידת 2.4.1884 רוסיה, רעיית Benjamin Skuller, קבורה בבית ישראל) לצד אביה Abraham Stein. מסומנת `?` להצלבה מול ענף ג׳ני סקולר/סולר (`jensculler`).\n\n[[EN]]\nGen −6 candidate (Russia, b. ~1855–1860) · mother of Katie Skuller (2 Apr 1884–1944 #8020) · m. Abraham Stein\n\nGen −6 candidate matriarch in the Russian-Jewish Skuller/Sculler cluster. Named on the original death certificate of her daughter Katie Skuller (Brooklyn 8 Apr 1944 #8020, b. 2 Apr 1884 Russia, wife of Benjamin Skuller, buried Beth Israel Cem.) alongside father Abraham Stein. Marked `?` pending cross-check with Jennie Sculler/Suller (`jensculler`)."
+      },
+      {
+        "id": "benjaminraff136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "בנימין ראף (~1842–1911) ?",
+        "aliases": [
+          "Benjamin Raff"
+        ],
+        "names": [
+          {
+            "value": "Benjamin Raff (c. 1842–1911) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1842",
+        "died": "15.11.1911",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד/ת ענף ראף (ברוקלין)) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Kings #21484 (age 69). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Raff (Brooklyn) Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Kings #21484 (age 69). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
       },
       {
         "id": "benjaminseplowitz134",
@@ -4038,6 +4111,30 @@
         "summary": "צ׳רלס · ניו יורק וניו ג׳רזי\n\nצ׳רלס גדל בלואר איסט סייד במנהטן בבית דובר יוונית. בבית הספר הציבורי למד באנגלית, ובלימודי היהדות אחר הצהריים לימדו ביידיש. בנו סיפר כמה קשה היה לילד שלא הבין את שפת המורים.\n\n§השם שהתברר בעת כתיבת הכתובה|במשפחה כינו אותו יוסולה. כשנשאל אם שמו יוסף השיב שזה שמו של אחיו. ישראל אף השתמש לזמן מה בשם ״ישראל בן ישי״. בן דוד מבוגר של צ׳רלס סיפר ששניהם נקראו על שם סבם יהושע. גם בכיתוב המשפחתי מתחת לתמונה הוא נקרא יהושע. לא נמצא אישור לשם נוסף אברהם.\n\nצ׳רלס ורוז גידלו את פול ולואיס. עץ המשתמשים מציין לידה בסביבות 1910 ופטירה ב־16 בדצמבר 1975 בפרמוס שבניו ג׳רזי. תאריכים אלו עדיין דורשים אימות עצמאי.\n\nרשומת SSA Death Master File מתעדת את לידתו ב־24 ביוני 1910 ופטירתו בדצמבר 1975. מדריך הטלפון של ברוקלין 1938–1939 מציב את Chas Dalven בכתובת 2172 60th St, ומפקד 1950 המקורי (ED 24-1696, 4.4.1950) מתעד אותו ב־140 Ocean Parkway, Apt 2F כסוכן ציוד משרדי (Stationery supply salesman / jobber) לצד רוז ובנם פול איי (בן 4).\n\nעדכון v35: לפי ארכיון JCC of Paramus / Congregation Beth Tikvah, טקס הנחת אבן הפינה התקיים ב־4.5.1958, ומר וגב׳ צ׳רלס דלוון מופיעים בין החברים המייסדים. אמו אסתר דלוון מונצחת בלוחות היארצייט של בית הכנסת.\n\n[[EN]]\nCharles · New York and New Jersey"
       },
       {
+        "id": "chaimleibamlynarski136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "חיים לייבה מלינרסקי (סובאלקי/וייסייאי, ~1840–1902) ?",
+        "aliases": [
+          "Chaim Leiba Mlynarski"
+        ],
+        "names": [
+          {
+            "value": "Chaim Leiba Mlynarski (Suwalki/Wiejsieje, c. 1840–1902) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1840",
+        "died": "1902",
+        "life": "deceased",
+        "summary": "דור −6 (בן דורו של יענקל מלינרסקי ~1843) · מווייסייאי, נפת סייני, פלך סובאלקי (WikiTree / LitvakSIG).\n\n[[EN]]\nGen -6 (Contemporary of Jankel Mlynarski c. 1843) · From Wiejsieje, Sejny uezd, Suwalki Governorate (WikiTree / LitvakSIG)."
+      },
+      {
         "id": "chaimleibelbaum",
         "published": true,
         "sources": [
@@ -4523,6 +4620,29 @@
         "died": "1820",
         "life": "deceased",
         "summary": "מועמדת קדומה · דור −6 (~1815–1820) · יוון · אם שרה אליעזר (#14051)\n\nנרשמה במפורש כאמה של שרה אליעזר בתעודת הפטירה המקורית בברוקלין (28.6.1936, #14051): \"Maiden Name of Mother: Colamiro Cohen, Birthplace: Greece\" (כתיב אנגלי לשם הרומניוטי הנפוץ קלומירה כהן). מוכיח שאמה של שרה אליעזר לא הייתה חנה סולומון, ולכן אין למזג את שרה כאחותה המלאה של רחל גלאנוס קולצ׳מירו.\n\n[[EN]]\nEarly candidate · Gen −6 (~1815–1820) · Greece · mother of Sarah Eliezer (#14051)\n\nExplicitly named as mother of Sarah Eliezer on her original Brooklyn death certificate (28 Jun 1936, #14051): \"Maiden Name of Mother: Colamiro Cohen, Birthplace: Greece\" (anglicized spelling of the classic Romaniote name Kalomira Cohen). Proves Sarah’s mother was not Chana Solomon, ruling out an automatic full-sister merge with Rachel Galanos Colchamiro."
+      },
+      {
+        "id": "cynkamlynarski136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "צינקה מלינרסקי (סובאלקי/וייסייאי, ~1805–1861+) ?",
+        "aliases": [
+          "Cynka Mlynarski"
+        ],
+        "names": [
+          {
+            "value": "Cynka Mlynarski (Suwalki/Wiejsieje, c. 1805–1861+) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1805",
+        "life": "deceased",
+        "summary": "דור −7 (מועמדת אשכול מלינרסקי בסובאלקי) · רעיית אברהם מלינרסקי (~1806–1864) מווייסייאי, פלך סובאלקי (WikiTree / LitvakSIG).\n\n[[EN]]\nGen -7 Suwalki Mlynarski Cluster Candidate · Wife of Abram Mlynarski (c. 1806–1864) of Wiejsieje, Suwalki Governorate (WikiTree / LitvakSIG)."
       },
       {
         "id": "danielsamuel",
@@ -6073,6 +6193,30 @@
         "summary": "לוד, עמנואל ובית שמש\n\nבנם של משה יצחק ויהודית. בהודעת הפטירה של אביו ב־2003 הוא נזכר בשם אפרים מעמנואל. לפי שניאור, אחרי נישואיו לפריידל עבד בעמנואל ובהמשך עבר לבית שמש.\n\nב־21 בנובמבר 2003 תיאר אתר COL את מוסדות החינוך שבהנהלתו בעמנואל, ובהם שלושה גנים ובתי ספר לבנים ולבנות. כתבה נוספת מכנה אותו מנכ״ל המוסדות ומתעדת את השתתפותו בחיים הציבוריים ביישוב.\n\nבבית שמש נעשתה החצר המשפחתית למקום מפגש בל״ג בעומר. באחד התיאורים השתתפו קרוב לחמש מאות איש וההתוועדות הסתיימה אחרי ארבע בבוקר. בדיווח נוסף מתואר איך כתיבת האותיות בבית המשפחה הפכה לתהלוכת הכנסת ספר תורה ולהתוועדות שנמשכה עד השחר.\n\nאפריים ופריידל הם הוריהם של עשרה ילדים, ושניאור הבכור.\n\n[[EN]]\nLod, Emmanuel and Beit Shemesh"
       },
       {
+        "id": "fannyblumenkranz136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "פאני בלומנקרנץ (~1845–1935) ?",
+        "aliases": [
+          "Fanny Blumenkranz"
+        ],
+        "names": [
+          {
+            "value": "Fanny Blumenkranz (c. 1845–1935) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1845",
+        "died": "16.6.1935",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד/ת ענף בלומנקרנץ) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Kings #13200 (age 90). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Blumenkranz Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Kings #13200 (age 90). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
+      },
+      {
         "id": "fe",
         "published": true,
         "sources": [
@@ -7031,6 +7175,30 @@
         "summary": "נולד 30.11.1914 ניו יורק · אחיה הבכור של אוולין · עצומת ברנרד 1927\n\nפלורה מפרטת בבקשת ההתאזרחות החתומה משנת 1930 את בנה הרולד, שנולד בברוקלין לפי המסמך ב־30 בנובמבר 1913. כתבת הפטירה של אוולין מזכירה אח בשם הרולד. זהו כרטיס היסטורי המבוסס על הרשומה; לא נוספו פרטים מודרניים.\n\nהטופס של ברנרד משנת 1927 מציין 30.11.1914, בעוד פלורה ציינה 1913. רשומות נוספות נדרשות לאימות.\n\nבקשת ה־SS-5 של Harold Benjamin Senter ב־NARA RG 47 NUMIDENT (ref 67303101660, AAD dt=3434 rid=1970690) מכריעה את פער תאריך הלידה: 30 בנובמבר 1914 בברוקלין (תואם לבקשת ברנרד מ־1927), הורים Bernard Senter ו־Flora Rein.\n\n[[EN]]\nBorn 30 Nov 1914 NY · Elder brother of Evelyn · Bernard 1927 Petition\n\nFlora’s original signed 1930 petition lists her son Harold, born Brooklyn on 30 November 1913 according to the document. Evelyn’s obituary names a brother Harold. This historical profile contains no added modern private details. Bernard’s 1927 petition records 30 Nov 1914, while Flora gave 1913; original birth record still needed. Harold Benjamin Senter’s NARA RG 47 NUMIDENT SS-5 (ref 67303101660, AAD dt=3434 rid=1970690) resolves his DOB discrepancy: 30 November 1914 in Brooklyn, NY (matching Bernard’s 1927 petition), parents Bernard Senter & Flora Rein."
       },
       {
+        "id": "harrischait136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "האריס חייט (~1844–1909) ?",
+        "aliases": [
+          "Harris Chait"
+        ],
+        "names": [
+          {
+            "value": "Harris Chait (c. 1844–1909) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1844",
+        "died": "3.4.1909",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד/ת ענף חאייט/קאייט) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Kings #6459 (age 65). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Chayet/Kayet Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Kings #6459 (age 65). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
+      },
+      {
         "id": "harryraff134",
         "published": true,
         "sources": [
@@ -7547,6 +7715,30 @@
         "summary": "מועמדת · יואנינה · רעיית ישראל מתתיה (#15519) ואם מילדרד (#11543) ומולי (#8108)\n\nשתי תעודות נישואין ראשוניות בניו יורק — מילדרד מתתיה (1924 #11543, אם Ida Bacolas) ומולי מתתיה (1932 #8108, אב Israel ואם Ida Bacola, יואנינה) — מחברות יחד את משפחת ישראל מתתיה (#15519, שבתו Sophia חתמה בצד האחורי) ואידה בקולה כיחידה משפחתית אחת מיואנינה.\n\n[[EN]]\nCandidate · Ioannina · wife of Israel Matathia (#15519) & mother of Mildred (#11543) & Mollie (#8108)\n\nTwo primary NYC marriage certificates — Mildred Matathia (1924 #11543, mother Ida Bacolas) and Mollie Matathia (1932 #8108, father Israel & mother Ida Bacola, Janina) — unite Israel Matathia (#15519, whose daughter Sophia signed the back) and Ida Bacola as one documented Ioannina family."
       },
       {
+        "id": "idachait136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "אידה חייט (~1845–1929) ?",
+        "aliases": [
+          "Ida Chait"
+        ],
+        "names": [
+          {
+            "value": "Ida Chait (c. 1845–1929) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1845",
+        "died": "25.2.1929",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד/ת ענף חאייט/קאייט) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Kings #5843 (age 84). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Chayet/Kayet Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Kings #5843 (age 84). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
+      },
+      {
         "id": "idagurian128",
         "published": true,
         "sources": [
@@ -7569,6 +7761,30 @@
         "died": "28.10.1924",
         "life": "deceased",
         "summary": "דור −6 (מועמדת) · נפטרה בברוקלין ב־28.10.1924 (#19447) בגיל 74\n\nמועמדת ממשפחת גוריאן בברוקלין (לצד דוד גוריאן #17668 יליד ~1825, וקרוליין גוריאן אם הלן סנטר לבית סולר).\n\n[[EN]]\nGen -6 Candidate · Died in Brooklyn Oct 28, 1924 (#19447) at age 74\n\nBrooklyn Gurian elder alongside David Gurian (#17668, b. ~1825) and Caroline Gurian (mother of Helen Senter née Suller)."
+      },
+      {
+        "id": "idagurian136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "אידה גוריאן (~1850–1924) ?",
+        "aliases": [
+          "Ida Gurian"
+        ],
+        "names": [
+          {
+            "value": "Ida Gurian (c. 1850–1924) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1850",
+        "died": "28.10.1924",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד/ת ענף גוריאן (ברוקלין)) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Kings #19447 (age 74). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Gurian (Brooklyn) Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Kings #19447 (age 74). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
       },
       {
         "id": "idanegrin134",
@@ -9306,6 +9522,30 @@
         ],
         "life": "unknown",
         "summary": "עדות משפחתית · אלבום ראף\n\nאח למחצה של מאייר לפי עדותה של אתל; לא ידוע איזה הורה משותף.\n\n[[EN]]\nFamily testimony · Raff album\n\nHalf-brother of Meyer per Ethel’s testimony; shared parent unknown."
+      },
+      {
+        "id": "loulanegrin136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "לולה נגרין (~1847–1920) ?",
+        "aliases": [
+          "Loula Negrin"
+        ],
+        "names": [
+          {
+            "value": "Loula Negrin (c. 1847–1920) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1847",
+        "died": "14.9.1920",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד/ת ענף נגרין (רומניוטי)) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Manhattan #25397 (age 73). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Negrin (Romaniote) Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Manhattan #25397 (age 73). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
       },
       {
         "id": "lousmith",
@@ -12505,6 +12745,30 @@
         "summary": "דור −6 (מועמד) · אבי יצחק סנטר (#926, מנהטן 1936, גיל 65) · נשוי לרבקה לוין (רוסיה)\n\nמפוענח ישירות מתעודת הפטירה #926 (9.1.1936, 20 Ft. Washington Ave., חייט, 42 שנה בניו יורק ~1894, בעל פרל סנטר, קבורה Washington Cem.).\n\n[[EN]]\nGen -6 Candidate · Father of Isaac Senter (#926, Manhattan 1936, age 65) · Married to Rebecca Levine (Russia)\n\nDecoded directly from primary death certificate #926 (Jan 9, 1936, 20 Ft. Washington Ave., tailor, 42 yrs in NYC ~1894, husband of Pearl Senter, Washington Cem.)."
       },
       {
+        "id": "philipgurian136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "פיליפ גוריאן (~1858–1912) ?",
+        "aliases": [
+          "Philip Gurian"
+        ],
+        "names": [
+          {
+            "value": "Philip Gurian (c. 1858–1912) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1858",
+        "died": "10.11.1912",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד/ת ענף גוריאן (ברוקלין)) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Kings #20786 (age 54). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Gurian (Brooklyn) Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Kings #20786 (age 54). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
+      },
+      {
         "id": "philipisraelraff",
         "published": true,
         "sources": [
@@ -12526,6 +12790,30 @@
         ],
         "life": "unknown",
         "summary": "עדות משפחתית · אלבום ראף\n\nבן מקס ורחל; לפי האלבום שינה שם והיה נשיא ניו יורק ג׳טס.\n\nבן מקס ורחל; לפי האלבום שינה שם והיה נשיא ניו יורק ג׳טס. (עמ׳ 13)\n\n[[EN]]\nFamily testimony · Raff album\n\nSon of Max and Rachel; per album changed surname and was NY Jets president."
+      },
+      {
+        "id": "pincusraff136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "פנחס ראף (~1850–1920) ?",
+        "aliases": [
+          "Pincus Raff"
+        ],
+        "names": [
+          {
+            "value": "Pincus Raff (c. 1850–1920) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1850",
+        "died": "6.12.1920",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד/ת ענף ראף) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Bronx #7665 (age 70). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Raff Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Bronx #7665 (age 70). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
       },
       {
         "id": "pr",
@@ -12554,6 +12842,30 @@
         ],
         "life": "unknown",
         "summary": "מאנגליה לירושלים\n\nידיעתה באנגלית הובילה אותה לעבודה בלשכת הנציב העליון בימי המנדט. במשפחה זכרו את עמידתה על שמירת השבת ואת הכנסת האורחים שלה.\n\nהראיון והסיפור ״שרשרת זהב״ מתארים באופן שונה כיצד ניצלה בעת הפיצוץ במלון המלך דוד. בראיון מתואר מעבר לבניין אחר, ובסיפור מתוארת יציאה לדואר. שתי הגרסאות זמינות במקור.\n\n[[EN]]\nEngland to Jerusalem\n\nHer English helped her secure work in the High Commissioner’s office during the British Mandate. Compare the interview with the chapter Golden Chain for two tellings of the family story."
+      },
+      {
+        "id": "rachelblumenkranz136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "רחל בלומנקרנץ (~1846–1934) ?",
+        "aliases": [
+          "Rachel Blumenkranz"
+        ],
+        "names": [
+          {
+            "value": "Rachel Blumenkranz (c. 1846–1934) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1846",
+        "died": "20.10.1934",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד/ת ענף בלומנקרנץ) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Manhattan #22975 (age 88). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Blumenkranz Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Manhattan #22975 (age 88). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
       },
       {
         "id": "racheljacobsraff",
@@ -13019,6 +13331,31 @@
         "died": "1994",
         "life": "deceased",
         "summary": "רוז לבית וייסמן · 1910–1994 · בקטריולוגית · ניו יורק וניו ג׳רזי\n\nרוז נולדה בארצות הברית והייתה מהצעירות בין האחיות במשפחת וייסמן. ישראל סיפר שאחיותיה הגדולות התחתנו באולמות במנהטן, ואילו כשנישאה היא לצ׳רלס, אחרי ירידת המשפחה מנכסיה, נערכה החתונה בבית.\n\nאסתר זכרה אותה בתור ״סבתא נונה״. בדרך אל החצר הגדולה שלה בניו ג׳רזי היו הבנות מתווכחות מי מפחיד יותר, הגשר מעל ההדסון או המנהרה מתחתיו.\n\nבתצלום בעמוד 44 מופיעים יחד השמות רוז ושושנה רייזל. נינתה שושנה רייזל קעניג סיפרה שהיא קרויה על שמה. העץ האמריקאי מציין את השנים 1910–1994, ללא תעודות מלאות בתיק הנוכחי.\n\nמפקד האוכלוסין הפדרלי המקורי מ־4 באפריל 1950 (ברוקלין, ED 24-1696, גיליון 10 שורות 29–30 וגיליון 11 שורה 1) מתעד את רוז (בת 39, ילידת ניו יורק) לצד צ׳רלס (39) ובנם פול איי (ישראל, בן 4) בכתובת 140 Ocean Parkway, Apt 2F — וחושף את מקצועה: בקטריולוגית במשרד הבריאות (Bacteriologist, Dept of Health, עובדת ממשלה).\n\nרישומי NARA RG 47 NUMIDENT מאמתים תביעת חיים מ־7.3.1972 (ref 65159747061, AAD dt=3441 rid=48456, משרד Hackensack NJ) ורישום פטירה בפברואר 1994 (AAD dt=3401 rid=4060196, מיקוד 07652, לידה 14.3.1910). חיפוש שלילי נרחב במאגר נישואי ניו יורק (j62e-7maa עד 1937) לא העלה התאמה לנישואי לייב/לואיס וייסמן ורחל גרינברג (1898–1914) או לנישואי צ׳רלס ורוז דלוון (עד 1937).\n\nעדכון v33: ביקורת NARA NUMIDENT מלאה (s=5057) אישרה שאין טופס SS-5 דיגיטלי תחת רוז דלוון או רוז וייסמן (14.3.1910), והצלבת כל 583×2,248 נישואי Weissman×Greenberg ב־NYC Open Data (1890–1915) החזירה 0 התאמות ללייב ורחל — מה שממקד את המשך המחקר בבקשת FOIA ל־SS-5 ובמפקדי 1910–1930.\n\n[[EN]]\nRose née Weissman · 1910–1994 · Bacteriologist · NY and NJ"
+      },
+      {
+        "id": "rochelblima136",
+        "published": true,
+        "sources": [
+          "src-cumulative-family-research-archi-2bfdc928",
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "רחל בלימה / רודה בלימה (פולין · דור 7) ?",
+        "aliases": [
+          "Rochel Blima",
+          "Roda Blima"
+        ],
+        "names": [
+          {
+            "value": "Rochel Blima / Roda Blima (Poland · Gen -7) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1835",
+        "life": "deceased",
+        "summary": "דור −7 בענף גרינברג (השערת תרשים 1) · רעייתו של יעקב גרינברג (?) ואמו האפשרית של אפרים גרינברג הקדום (`efg0`) לפי ההערה בראש תרשים 1: 'Yakov & Rochel Blima or Roda Blima'.\n\n[[EN]]\nGen -7 Greenberg Ancestor (Family Chart 1 Hypothesis) · Wife of Yakov Greenberg (?) and possible mother of Efraim Greenberg (`efg0`) per the top annotation on Family Chart 1: 'Yakov & Rochel Blima or Roda Blima'."
       },
       {
         "id": "roseharriscolch108",
@@ -13623,6 +13960,30 @@
         ],
         "life": "unknown",
         "summary": "עדות משפחתית · אלבום ראף\n\nאשת לואיס סמית; נישאו ב־1900 לפי האלבום. מפקד 1910 מזהה שרה כאשתו. בתם הלן אומצה.\n\n[[EN]]\nFamily testimony · Raff album\n\nWife of Louis Smith; married 1900 per album. The 1910 census identifies Sarah as his wife. Their daughter Helen was adopted."
+      },
+      {
+        "id": "sarahraff136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "שרה ראף (~1843–1923) ?",
+        "aliases": [
+          "Sarah Raff"
+        ],
+        "names": [
+          {
+            "value": "Sarah Raff (c. 1843–1923) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1843",
+        "died": "24.11.1923",
+        "life": "deceased",
+        "summary": "דור −6 (מועמד/ת ענף ראף) · אותר/ה במפתח הפטירות הרשמי של עיריית ניו יורק (NYC Open Data 797j-9xvg): Manhattan #28483 (age 80). תעודת הפטירה צפויה לחשוף הורי דור −7 (~1815–1825).\n\n[[EN]]\nGen -6 (Raff Candidate) · Located in NYC Open Data Historical Death Index (797j-9xvg): Manhattan #28483 (age 80). Primary death certificate expected to reveal Gen -7 parents (b. c. 1815–1825)."
       },
       {
         "id": "saraliblich",
@@ -15367,6 +15728,30 @@
         "summary": "דור −4 · בן משה בלומנקרנץ · נישא לאסתר לסינר\n\nבנו של משה בלומנקרנץ ונכדה של שרה (גרינברג) בלומנקרנץ. לפי תרשים 1 נישא לאסתר לסינר (מ־Slawbutch) והקים משפחה ענפה (4 ילדים וצאצאים בלייקווד ובישראל).\n\n[[EN]]\nYakov Blumenkrantz · s/o Moshe Blumenkrantz\n\nSon of Moshe Blumenkrantz and grandson of Sara (Greenberg) Blumenkrantz; married Esther Lasiner (Chart 1)."
       },
       {
+        "id": "yakovgreenberg136",
+        "published": true,
+        "sources": [
+          "src-cumulative-family-research-archi-2bfdc928",
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "name": "יעקב גרינברג (פולין · דור 7) ?",
+        "aliases": [
+          "Yakov Greenberg"
+        ],
+        "names": [
+          {
+            "value": "Yakov Greenberg (Poland · Gen -7) ?",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1830",
+        "life": "deceased",
+        "summary": "דור −7 בענף גרינברג (השערת תרשים 1) · מופיע במשבצת שבראש תרשים 1 מעל אפרים גרינברג הקדום (`efg0`) בהערה: 'Yakov & Rochel Blima or Roda Blima'. חובר למניפה בסימון מסופק (`possible` / `?`) כדי לשמר את המסורת המשפחתית ולמנוע מיזוג לא מאומת עד לאיתור רישום אזרחי בפולין.\n\n[[EN]]\nGen -7 Greenberg Ancestor (Family Chart 1 Hypothesis) · Recorded in the top box of Family Chart 1 above Efraim Greenberg (`efg0`) with the note: 'Yakov & Rochel Blima or Roda Blima'. Linked to the Fan Chart as `possible` (`?`) to preserve the family chart tradition pending Polish civil registry verification."
+      },
+      {
         "id": "yannaifriedman",
         "published": true,
         "sources": [
@@ -16045,6 +16430,17 @@
         "to": "lousmith",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-abrammlynarski136-chaimleibamlynarski136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "from": "abrammlynarski136",
+        "to": "chaimleibamlynarski136",
+        "kind": "parent"
       },
       {
         "id": "parent-ah-pe",
@@ -21368,6 +21764,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-rochelblima136-efg0",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "from": "rochelblima136",
+        "to": "efg0",
+        "kind": "parent"
+      },
+      {
         "id": "parent-rosesenter-michiesenter",
         "published": true,
         "sources": [
@@ -22817,6 +23224,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-yakovgreenberg136-efg0",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "from": "yakovgreenberg136",
+        "to": "efg0",
+        "kind": "parent"
+      },
+      {
         "id": "parent-yehudiraff134-hermanraff130",
         "published": true,
         "sources": [
@@ -23028,6 +23446,17 @@
         "status": "documented",
         "from": "a",
         "to": "f",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-abrammlynarski136-cynkamlynarski136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "documented",
+        "from": "abrammlynarski136",
+        "to": "cynkamlynarski136",
         "kind": "partner"
       },
       {
@@ -24139,6 +24568,17 @@
         "status": "documented",
         "from": "solomonsolomon134",
         "to": "esthersevitas134",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-yakovgreenberg136-rochelblima136",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "status": "possible",
+        "from": "yakovgreenberg136",
+        "to": "rochelblima136",
         "kind": "partner"
       },
       {
@@ -41047,6 +41487,15 @@
         "url": "https://www.familysearch.org/en/search/collection/2240477"
       },
       {
+        "id": "src-wikitree-litvaksig-nycod-r136",
+        "published": true,
+        "title": "Round 136 Deep Ancestor Expansion — Chart 1 Gen -7 Greenberg, WikiTree/LitvakSIG Suwalki-Wiejsieje Mlynarski Cluster, FTDNA/Geni Colchamiro-Galanos & NYC Open Data 797j-9xvg Gen -6 Elders",
+        "repository": "Family Chart 1 / WikiTree / LitvakSIG / Polish State Archives in Suwalki / FamilyTreeDNA / NYC Open Data 797j-9xvg",
+        "reference": "Chart 1 (Yakov & Rochel/Roda Blima above Efraim Greenberg); WikiTree Wiejsieje Mlynarski (Abram c.1806–1864, Cynka c.1805–1861+, Chaim Leiba c.1840–1902); NYC Open Data 797j-9xvg (Blumenkranz, Gurian, Raff, Chait, Negrin 1842–1858)",
+        "accessed": "2026-12-29",
+        "kind": "archival"
+      },
+      {
         "id": "src-wikitree-pumpenai-rafalovich",
         "published": true,
         "title": "WikiTree — Pumpėnai Rafalovich Lineage (Shmerel Chaim & Gena Grunt Rafalovich / Rive Leah)",
@@ -46927,6 +47376,29 @@
           "leibgurian132"
         ],
         "text": "פרק #282: סבא־רבא אברהם ראף כתובע צבאי במשפטי פשעי המלחמה במנילה (1945–1946!), שדרוג מלא של התמונות והתאריכים במניפה של כל הנכדים, וחשיפות חדשות בביאלה פודלסקה ויואנינה!\n\n1. גילוי מרגש על סבא־רבא אברהם הכהן ראף (`av`, 1908–1983): ממסמכי הארכיון הלאומי/Internet Archive ו־St. John's University Law עולה כי אברהם ראף (בוגר NYU ו־St. John's Law, שהופיע בעליון של ניו יורק בפרשת Burke v. Kern 1941) שירת במלחמת העולם השנייה כסגן ראשון בחיל הרגלים ומונה לצוות התביעה הצבאית האמריקאית במשפטי פשעי המלחמה במנילה (1945–1946) נגד הגנרל היפני מסהארו הומה (האחראי לצעדת המוות של באטאן), ופרש מהמילואים בדרגת סגן־אלוף! אחיו קלווין ראף (`cal`, 1917–1993) סיים St. John's Law ב־1941, נישא באוקטובר 1952 לעו״ד אתל לפל (`ethelleppel135`, Brooklyn Law School), והוסמך לבית המשפט העליון של ארה״ב. אביהם מאיר ראף (`mey`) מתועד כבעלים של Raff's Apparel Shop Inc. ב־107 Main St., פורט וושינגטון.\n\n2. שדרוג המניפה והעץ לכל הנכדים: שויכו מחדש 17 תמונות משפחתיות היסטוריות מהחוברת המקורית לאבותיהם הנכונים (`rg`, `ro`, `ch`, `et`, `old`, `sl`, `pe`, `rk`, `ha`, `tz`, `it`, `alt`), הורחבה הצגת התמונות במניפה גם לדור 4, תוקנו 14 תאריכי לידה ופטירה שגויים/חסרים בשושלת הישירה (`mey`, `ef`, `fraidellust`, `bsenter`, `heinkesenter`, `sim`, `ch`, `old`, `rw`, `wei`), אוחד האב הכפול של דבורה גרינברג (`ר׳ אליעזר מרדכי רוזנטל`), וחוברו למניפה גם אליהו יעקב גלאנוס? (`eliahugalanos` ← `rg`) ולייב גוריאן? (`leibgurian132` ← `carolinegurian`, דור −7!).\n\n3. הצלבות יואנינה וביאלה פודלסקה: עובדיה סולומון (`ovadiasoloman115`) אומת בתערוכת מוזיאון KKJ כסבה של סרינה חמץ (בת הרב ישראל ופרנולה חמץ, 1920, כתובת 546–8 Broadway); ובביאלה פודלסקה תועדו מפעל הנקניקים הכשר Lustigman & Goldsztejn ב־Plac Wolności 19 והנספים איסר ומוניה לוסטיגמן (מאי 1943).\n\n[[EN]]\nChapter #282: Great-Grandfather Abram Raff as WWII War Crimes Prosecutor in Manila (1945–1946!), Full Fan Chart Photo & Pedigree Upgrade for All Grandchildren, and New Biala Podlaska & Ioannina Discoveries!\n\n1. Remarkable Discovery on Great-Grandfather Abram Raff (`av`, 1908–1983): Archival records (Internet Archive, St. John's University Law) reveal that Abram Raff (NYU & St. John's Law LL.B., counsel in landmark Burke v. Kern 1941) served as First Lieutenant (U.S. Army Infantry) on the U.S. Military Commission prosecution staff in Manila (1945–1946) trying Japanese General Masaharu Homma (Bataan Death March), retiring from the Reserves as Lieutenant Colonel! His brother Calvin Raff (`cal`, 1917–1993, St. John's Law '41) married attorney Ethel Leppel (`ethelleppel135`, Brooklyn Law School) in Oct 1952, practiced together in Flushing, and was admitted to the U.S. Supreme Court Bar. Father Meyer Raff (`mey`) is documented operating Raff's Apparel Shop Inc. at 107 Main St., Port Washington.\n\n2. Fan Chart & Tree Upgrade for All Grandchildren: Re-tagged 17 historic family photos to their rightful ancestors (`rg`, `ro`, `ch`, `et`, `old`, `sl`, `pe`, `rk`, `ha`, `tz`, `it`, `alt`), enabled depth-4 portraits in the Fan Chart, fixed 14 pedigree lifespans (`mey`, `ef`, `fraidellust`, `bsenter`, `heinkesenter`, `sim`, `ch`, `old`, `rw`, `wei`), merged the duplicate father of Doris Greenberg (`R. Eliezer Mordechai Rosenthal`), and linked Eliahu Yaakov Galanos? (`eliahugalanos` → `rg`) and Leib Gurian? (`leibgurian132` → `carolinegurian`, Gen -7!) into every grandchild's Fan Chart.\n\n3. Ioannina & Biala Podlaska Cross-Matches: Ovadia Solomon (`ovadiasoloman115`) matched in the KKJ Joseph & Hametz Family Exhibit as grandfather of Sarina Hametz (1920, 546–8 Broadway); Biala Podlaska interwar directory & Yizkor Book document Lustigman & Goldsztejn at Plac Wolnosci 19 and Holocaust victims Iser & Monia Lustigman (May 1943)."
+      },
+      {
+        "id": "blog-283",
+        "published": true,
+        "sources": [
+          "src-wikitree-litvaksig-nycod-r136"
+        ],
+        "kind": "research",
+        "people": [
+          "yakovgreenberg136",
+          "rochelblima136",
+          "efg0",
+          "abrammlynarski136",
+          "cynkamlynarski136",
+          "chaimleibamlynarski136",
+          "jankelmlin",
+          "fannyblumenkranz136",
+          "benjaminraff136",
+          "idagurian136",
+          "harrischait136",
+          "loulanegrin136"
+        ],
+        "text": "פרק #283: הרחבת המניפה לדור −7 בצד גרינברג (יעקב ורחל/רודה בלימה?), אשכול מלינרסקי בסובאלקי (אברהם וצינקה ~1806), ו־11 מועמדי דור −6 חדשים מ־NYC Open Data!\n\n1. דור −7 בצד גרינברג (פולין) — עכשיו חי במניפה של כל הנכדים: נוספו וחוברו למניפה (בסימון מסופק `?` / מקווקו בהתאם ל־GPS) יעקב גרינברג? (~1830) ורחל/רודה בלימה? (~1835) מעל אפרים גרינברג הקדום (`efg0`), כפי שנרשמו בהערת הפתיחה של תרשים 1! כעת המניפה של שניאור מגיעה ל־7 דורות מלאים ב־4 ענפים מקבילים (גרינברג, טופל/ארליך, סנטר/סטרונגין, סולר/גוריאן) — והמניפה של הדור הצעיר (אלי) מגיעה ל־8 דורות מלאים!\n\n2. אשכול מלינרסקי בסובאלקי (WikiTree / LitvakSIG / ארכיון סובאלקי): אותר אשכול דור −7 מתועד בעיירה וייסייאי (Wiejsieje, נפת סייני, פלך סובאלקי) — אברהם מלינרסקי (~1806–1864), רעייתו צינקה (~1805–1861+) ובן דורו של יענקל מלינרסקי: חיים לייבה מלינרסקי (~1840–1902). נשמרים כאשכול מועמד להצלבה מול רישום הלידה של יענקל (`~1843`).\n\n3. 11 זקני דור −6 חדשים מ־NYC Open Data (`797j-9xvg`) לחשיפת דור −7 (~1815–1825): פאני ורחל בלומנקרנץ (ילידות ~1845–1846, גילאי 88–90), אידה ופיליפ גוריאן (ברוקלין ~1850–1858), בנימין, שרה, פנחס ובארנט ראף (~1842–1853), האריס ואידה חייט (~1844–1845), ולולה נגרין (~1847, מנהטן).\n\n[[EN]]\nChapter #283: Extending the Fan Chart to Gen -7 on the Greenberg Line (Yakov & Rochel/Roda Blima?), Suwalki-Wiejsieje Mlynarski Gen -7 Cluster (Abram & Cynka c. 1806), and 11 New Gen -6 NYC Open Data Elders!\n\n1. Gen -7 on the Paternal Greenberg Line — Now Live in Every Grandchild's Fan Chart: Added and linked (as GPS-compliant `possible` / `?`) Yakov Greenberg? (c. 1830) and Rochel/Roda Blima? (c. 1835) above Efraim Greenberg (`efg0`), preserving Family Chart 1's top annotation! Shneur's Fan Chart now reaches 7 full generations across 4 parallel ancestral lines (Greenberg, Topel/Erlich, Senter/Strongin, Suller/Gurian) — and the youngest generation's Fan Chart reaches 8 full generations!\n\n2. Suwalki-Wiejsieje Mlynarski Gen -7 Cluster (WikiTree / LitvakSIG): Located a documented Gen -7 cluster in Wiejsieje (Sejny uezd, Suwalki Governorate) — Abram Mlynarski (c. 1806–1864), wife Cynka (c. 1805–1861+), and Jankel's contemporary Chaim Leiba Mlynarski (c. 1840–1902).\n\n3. 11 New Gen -6 NYC Open Data (`797j-9xvg`) Elders Queued for Gen -7 Parent Discovery: Fanny & Rachel Blumenkranz (b. c. 1845–1846, ages 88–90), Ida & Philip Gurian (Brooklyn, c. 1850–1858), Benjamin, Sarah, Pincus & Barnett Raff (c. 1842–1853), Harris & Ida Chait (c. 1844–1845), and Loula Negrin (c. 1847, Manhattan)."
       }
     ],
     "root": "s",
