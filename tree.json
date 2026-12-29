@@ -283,7 +283,8 @@
           "src-slotky-of-kalisz-ner-moshe-and-t-f1fa5d80",
           "src-additional-greenwald-and-koenig-62339442",
           "src-additional-greenwald-and-koenig-c2c7d22d",
-          "src-additional-greenwald-and-koenig-1f6cd12d"
+          "src-additional-greenwald-and-koenig-1f6cd12d",
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
         ],
         "status": "documented",
         "name": "אהרן אברהם סלוטקי",
@@ -298,8 +299,10 @@
             "script": "Latn"
           }
         ],
+        "born": "1883",
+        "died": "1977",
         "life": "unknown",
-        "summary": "ירושלים · אביה של חיה פערקה\n\nהמשפחה זכרה אותו כלומד תורה וקבלה. נכדו תיאר את הביקור שערך בבית הרפואה כשמרים נפצעה ואת תפילתו לצידה.\n\n[[EN]]\nJerusalem · father of חיה פערקה\n\nFamily memories describe a student of Torah and Kabbalah. His grandson recalled a hospital visit after an injury."
+        "summary": "ירושלים · אביה של חיה פערקה\n\nהמשפחה זכרה אותו כלומד תורה וקבלה. נכדו תיאר את הביקור שערך בבית הרפואה כשמרים נפצעה ואת תפילתו לצידה.\n\n[[EN]]\nJerusalem · father of חיה פערקה\n\nFamily memories describe a student of Torah and Kabbalah. His grandson recalled a hospital visit after an injury.\n\nתגלית היסטורית מרגשת (פרק #285, חב״דפדיה / MyTzadik / ויקיפדיה): רבי אהרן אברהם רפאל חיים סלאטקי (תרמ״ג – תשל״ז, 1883–1977, טמון בהר הזיתים) — מגדולי המקובלים בירושלים במאה ה־20 ('זקן המקובלים בירושלים'), מראשי ישיבת המקובלים 'שער השמים' ותלמידם המובהק של רבי חיים שאול דוויך הכהן (השד״ה) ורבי חיים אלפנדרי! בנו של רבי משה סלאטקי (מחבר ספר 'נר משה') ושרה בת רבי מרדכי יצחק אייזיק הורביץ; נכדם של רבי יעקב וריקיל סלאטקי. בנו רבי אליהו דוד סלוטקי כיהן כראש ישיבת 'שער השמים'.\n[[EN]]\nRemarkable Discovery (Chapter #285, Chabadpedia / MyTzadik / Wikipedia): Rabbi Aharon Avraham Refael Chaim Slotki (1883–1977, Mount of Olives) — Elder Kabbalist of Jerusalem, a head of Yeshivat HaMekubalim Shaar HaShamayim and prominent disciple of R. Chaim Shaul Dweck HaKohen. Son of R. Moshe Slotki (author of Ner Moshe) & Sarah daughter of R. Mordechai Yitzchak Isaac Horowitz; grandson of R. Yaakov & Rikel Slotki."
       },
       {
         "id": "aimiliakampeli",
@@ -353,6 +356,25 @@
         ],
         "life": "unknown",
         "summary": "דור −6 (ענף צדדי) · מוזיר · אבי חנה גישה\n\nעמ׳ מודפס 19–20 (PDF 27–28) מתאר את משפחת ויינר, בעלי אכסניה ליד מוזיר. בעמ׳ 39 (PDF 47) מכנה הרב משאצק את אבי הכלה ר׳ אָלֶה ממוזיר, המסדר את נדוניית בתו. האיות העברי המלא ותאריכיו טרם התבררו.\n\n[[EN]]\nGen −6, collateral · Mozyr · Hannah Gishe’s father\n\nPrinted pp. 19–20 (PDF pp. 27–28) describe the Weiner family at a roadhouse near Mozyr. P. 39 (PDF p. 47) names the bride’s father as Reb Ale of Mozyr, arranging his daughter’s dowry. Exact Hebrew spelling and dates remain unknown."
+      },
+      {
+        "id": "alizamoshkowitz138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "name": "עליזה מושקוביץ (לבית גרינוולד, לוד)",
+        "names": [
+          {
+            "value": "Aliza Moshkowitz (née Grinwald, Lod)",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "deceased",
+        "summary": "בן/בת הרב חיים יוסף שלמה גרינוולד (1908–1984) וחיה פערקה לבית סלוטקי; אח/אחות של חנה קעניג (חב״דפדיה).\n\n[[EN]]\nChild of R. Chaim Yosef Shlomo Grinwald (1908–1984) & Chaya Perka née Slotki; sibling of Chana Kenig (Chabadpedia)."
       },
       {
         "id": "alt",
@@ -5529,6 +5551,25 @@
         "born": "c. 1885",
         "life": "deceased",
         "summary": "אביה הישיר המאומת של סבתא דבורה (דוריס) רוזנטל גרינברג (dorisg). שמו העברי המלא חקוק על מצבת בתו בניו יורק (כ״ב בחשוון תש״ס, 1.11.1999): \"פ״נ דבורה בת ר׳ אליעזר מרדכי\". שם המשפחה רוזנטל מתועד בתרשימי המשפחה המקוריים.\n\n[[EN]]\nVerified direct father of Doris (Devorah) Rosenthal Greenberg (dorisg). His full Hebrew name is engraved on her New York headstone (Nov 1, 1999): \"Devorah daughter of R. Eliezer Mordechai\". The Rosenthal surname is preserved in the original family charts."
+      },
+      {
+        "id": "eliyahudavidslotki138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "name": "הרב אליהו דוד סלוטקי (ראש ישיבת שער השמים)",
+        "names": [
+          {
+            "value": "Rabbi Eliyahu David Slotki (Rosh Yeshiva Shaar HaShamayim)",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "deceased",
+        "summary": "בנו של רבי אהרן אברהם סלאטקי (`ah`) ואחיה של חיה פערקה גרינוולד (`pe`). כיהן כראש ישיבת המקובלים 'שער השמים' בירושלים.\n\n[[EN]]\nSon of R. Aharon Avraham Slotki (`ah`) and brother of Chaya Perka Grinwald (`pe`). Served as Rosh Yeshiva of Yeshivat HaMekubalim Shaar HaShamayim in Jerusalem."
       },
       {
         "id": "elk",
@@ -10933,6 +10974,29 @@
         "summary": "דור −7! אביה של שרה ראף (~1843–1923, #28483 מנהטן, Washington Cem.).\n\n[[EN]]\nGen -7 Patriarch! Father of Sarah Raff (c. 1843–1923, #28483 Manhattan, Washington Cem.)."
       },
       {
+        "id": "mordechaiyitzchakhorowitz138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "name": "רבי מרדכי יצחק אייזיק הורביץ",
+        "aliases": [
+          "Mordechai Yitzchak Horowitz"
+        ],
+        "names": [
+          {
+            "value": "Rabbi Mordechai Yitzchak Isaac Horowitz",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1825",
+        "life": "deceased",
+        "summary": "דור −7 (שושלת הורביץ–סלוטקי) · אביה של שרה סלאטקי וסבו מצד אמו של רבי אהרן אברהם סלאטקי (1883–1977).\n\n[[EN]]\nGen -7 (Horowitz–Slotki Lineage) · Father of Sarah Slotki and maternal grandfather of R. Aharon Avraham Slotki (1883–1977)."
+      },
+      {
         "id": "morr",
         "published": true,
         "sources": [
@@ -11255,6 +11319,25 @@
         "summary": "בן שרה (גרינברג) בלומנקרנץ · אבי יעקב, אשר (מאה שערים) וחיים ולוול\n\nבנה של שרה (גרינברג) בלומנקרנץ ובן דודו הראשון של אפרים (דוד) גרינברג. לפי תרשים 1, בניו היו: (1) יעקב בלומנקרנץ (נשא את אסתר, ממוצא Slavitch? — בנותיו נחמה, חיה, יהודית כהן ושרה נדב, וצאצאים בברוקלין, בולטימור ולייקווד); (2) אשר בלומנקרנץ ורבקה במאה שערים (צאצאים: טובה מילר, חוה, יעקב קורן/בלומנקרנץ); (3) חיים ולוול בלומנקרנץ (בני ברק).\n\n[[EN]]\nSon of Sara (Greenberg) Blumenkrantz · Father of Yakov, Usher (Meah Shearim) & Chaim Velvel\n\nSon of Sara (Greenberg) Blumenkrantz and first cousin of Ephraim (David) Greenberg. Per Chart 1, his sons were: (1) Yakov Blumenkrantz m. Esther (descendants in Brooklyn, Baltimore & Lakewood); (2) Usher Blumenkrantz & Rivka in Meah Shearim (Tova Miller, Chava, Yakov Koren/Blumenkrantz); (3) Chaim Velvel Blumenkrantz (Bnei Brak)."
       },
       {
+        "id": "moshegrinwald138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "name": "הרב משה גרינוולד (ירושלים)",
+        "names": [
+          {
+            "value": "Rabbi Moshe Grinwald (Jerusalem)",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "deceased",
+        "summary": "בן/בת הרב חיים יוסף שלמה גרינוולד (1908–1984) וחיה פערקה לבית סלוטקי; אח/אחות של חנה קעניג (חב״דפדיה).\n\n[[EN]]\nChild of R. Chaim Yosef Shlomo Grinwald (1908–1984) & Chaya Perka née Slotki; sibling of Chana Kenig (Chabadpedia)."
+      },
+      {
         "id": "moshelust",
         "published": true,
         "sources": [
@@ -11293,6 +11376,30 @@
         ],
         "life": "unknown",
         "summary": "אחיו של יצחק לוסטיגמן הכהן · היגר לברונקס, ניו יורק\n\nאחיו של יצחק לוסטיגמן הכהן (דודה של פריידל לאה גרינברג). לפי תרשים 2 התגורר בברונקס, ניו יורק — כיוון מפתח לאיתור שם אבי משפחת לוסטיגמן דרך תעודת פטירה או התאזרחות בברונקס!\n\n[[EN]]\nBrother of Yitzchok Lustigman HaKohen · Settled in the Bronx, NY\n\nBrother of Yitzchok Lustigman HaKohen (uncle of Fraidel Leah Greenberg). Chart 2 places him in the Bronx, New York — a prime archival lead to recover the Lustigman patriarch's given name via Bronx vital/naturalization records."
+      },
+      {
+        "id": "mosheslotki138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "name": "רבי משה סלאטקי (בעל ״נר משה״)",
+        "aliases": [
+          "Moshe Slotki",
+          "משה סלוטקי"
+        ],
+        "names": [
+          {
+            "value": "Rabbi Moshe Slotki (Author of Ner Moshe)",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1855",
+        "life": "deceased",
+        "summary": "דור −6 (שושלת סלוטקי בירושלים) · מחבר הספר 'נר משה'. בנו של רבי יעקב וריקיל סלאטקי, בעלה של שרה (בת רבי מרדכי יצחק אייזיק הורביץ), ואביו של זקן המקובלים בירושלים רבי אהרן אברהם סלאטקי (1883–1977).\n\n[[EN]]\nGen -6 (Jerusalem Slotki Rabbinic Lineage) · Author of 'Ner Moshe'. Son of R. Yaakov & Rikel Slotki, husband of Sarah (d/o R. Mordechai Yitzchak Isaac Horowitz), and father of Jerusalem's Elder Kabbalist R. Aharon Avraham Slotki (1883–1977)."
       },
       {
         "id": "moshezalmonsenter",
@@ -13429,6 +13536,29 @@
         "summary": "בן ד״ר יוסף ורות דלוון · פיזיקאי ב־UC Berkeley · בן דוד ישראל דלוון\n\nבנם של ד״ר יוסף ורות (ניוטון) דלוון, אחיינם של צ׳רלס וריי דלוון ובן דודו הראשון של ישראל (פול) דלוון. נזכר כבן המתגורר בברקלי, קליפורניה בכתבת הפטירה של אביו ב־New York Times (1.3.1990). פיזיקאי בעל שם עולמי בפיזיקה של מצב מוצק ומוליכים למחצה באוניברסיטת קליפורניה בברקלי וב־Lawrence Berkeley National Laboratory. חיבר את ספר הלימוד המוכר Introduction to Applied Solid State Physics (Plenum Press, 1980; Springer) המבוסס על הרצאותיו בברקלי, וכן את Math for Physics (McGraw-Hill, 1989) ועשרות מאמרים ב־Physical Review.\n\n[[EN]]\nSon of Dr. Joseph & Ruth Dalven · UC Berkeley physicist · cousin of Israel Dalven\n\nSon of Dr. Joseph and Ruth (Newton) Dalven, nephew of Charles and Rae Dalven, and first cousin of Israel (Paul) Dalven. Named as surviving son in Berkeley, CA in his father's New York Times obituary (1 Mar 1990). Renowned solid-state physicist at UC Berkeley and Lawrence Berkeley National Laboratory; author of Introduction to Applied Solid State Physics (Plenum Press, 1980; Springer), based on his Berkeley graduate lectures, Math for Physics (McGraw-Hill, 1989), and numerous Physical Review papers."
       },
       {
+        "id": "rikelslotki138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "name": "ריקיל סלאטקי",
+        "aliases": [
+          "Rikel Slotki"
+        ],
+        "names": [
+          {
+            "value": "Rikel Slotki",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1828",
+        "life": "deceased",
+        "summary": "דור −7 (שושלת סלוטקי) · רעיית רבי יעקב סלאטקי, אמו של רבי משה סלאטקי וסבתו של רבי אהרן אברהם סלאטקי.\n\n[[EN]]\nGen -7 (Slotki Lineage) · Wife of R. Yaakov Slotki, mother of R. Moshe Slotki, and grandmother of R. Aharon Avraham Slotki."
+      },
+      {
         "id": "riketaromano104",
         "published": true,
         "sources": [
@@ -14225,6 +14355,29 @@
         "summary": "ילידת ~1844 (יוון) – 28.6.1936 (ברוקלין #14051, גיל 92) · אלמנת יצחק · Mt. Carmel\n\nאלמנת יצחק אליעזר, תושבת 147 South 9th St. בברוקלין, 16 שנה בארה״ב (~1920), נקברה ב-Mt. Carmel Cemetery ע״י Louis Diamond (252 Broome St.) — אותו בית עלמין ואותו קברן כמו רחל קולצ׳מירו וישראל דלווין. בצד האחורי של התעודה חתום בנה Isaac Eliezer (2895 Grand Concourse). בניגוד ל-Geni שטען שהייתה אחותה המלאה של רחל גלאנוס, התעודה המקורית מציינת את הוריה כ-David Galamus ו-Colamiro Cohen.\n\n[[EN]]\nBorn ~1844 (Greece) – 28 Jun 1936 (Brooklyn #14051, age 92) · widow of Isaac · Mt. Carmel\n\nWidow of Isaac Eliezer, 147 South 9th St., Brooklyn, 16 yrs in US (~1920), buried Mt. Carmel Cemetery by Louis Diamond (252 Broome St.) — same cemetery and undertaker as Rachel Colchamiro and Israel Dalven. Back page signed by son Isaac Eliezer (2895 Grand Concourse). Contrary to Geni’s full-sister claim, the original death certificate names her parents as David Galamus and Colamiro Cohen."
       },
       {
+        "id": "sarahhorowitzslotki138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "name": "שרה סלאטקי (לבית הורביץ)",
+        "aliases": [
+          "Sarah Horowitz"
+        ],
+        "names": [
+          {
+            "value": "Sarah Slotki (née Horowitz)",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1858",
+        "life": "deceased",
+        "summary": "דור −6 (שושלת סלוטקי–הורביץ בירושלים) · בתו של רבי מרדכי יצחק אייזיק הורביץ, רעיית רבי משה סלאטקי (מחבר 'נר משה'), ואמו של רבי אהרן אברהם סלאטקי (1883–1977).\n\n[[EN]]\nGen -6 (Jerusalem Slotki–Horowitz Lineage) · Daughter of R. Mordechai Yitzchak Isaac Horowitz, wife of R. Moshe Slotki (author of Ner Moshe), and mother of R. Aharon Avraham Slotki (1883–1977)."
+      },
+      {
         "id": "sarahjacobssmith",
         "published": true,
         "sources": [
@@ -14816,7 +14969,8 @@
           "src-slotky-of-kalisz-ner-moshe-and-t-f1fa5d80",
           "src-additional-greenwald-and-koenig-62339442",
           "src-additional-greenwald-and-koenig-c2c7d22d",
-          "src-additional-greenwald-and-koenig-1f6cd12d"
+          "src-additional-greenwald-and-koenig-1f6cd12d",
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
         ],
         "status": "documented",
         "name": "שלמה חיים יוסף גרינוולד",
@@ -14831,8 +14985,10 @@
             "script": "Latn"
           }
         ],
+        "born": "1908",
+        "died": "1984",
         "life": "unknown",
-        "summary": "אביה של חנה\n\nלפי נכדו לימד במשך כחמישים שנה. הוא זכר במיוחד איך שלמה דאג לתלמידים שלא מצאו את מקומם ואף נתן להם לישון בביתו. שלושת שמותיו מופיעים בסדר משתנה בראיון.\n\n[[EN]]\nFather of חנה\n\nHis grandson recalled a teaching career of about fifty years and his special care for struggling pupils."
+        "summary": "אביה של חנה\n\nלפי נכדו לימד במשך כחמישים שנה. הוא זכר במיוחד איך שלמה דאג לתלמידים שלא מצאו את מקומם ואף נתן להם לישון בביתו. שלושת שמותיו מופיעים בסדר משתנה בראיון.\n\n[[EN]]\nFather of חנה\n\nHis grandson recalled a teaching career of about fifty years and his special care for struggling pupils.\n\nתגלית היסטורית (פרק #285, חב״דפדיה): הרב חיים יוסף שלמה גרינוולד (תרס״ח – כ״ה בניסן תשד״מ, 1908–1984), ר״מ בישיבת תומכי תמימים בלוד ואבי משפחת גרינוולד החב״דית בירושלים. ילדיו עם חיה פערקה (לבית סלוטקי): הרב מרדכי צבי (כפר חב״ד), הרב יונה (בני ברק), הרב משה (ירושלים), הרב זאב (ירושלים), מרת חנה קעניג (אשת הרב אלכסנדר דוד זושא קעניג) ומרת עליזה מושקוביץ (לוד).\n[[EN]]\nHistorical Discovery (Chapter #285, Chabadpedia): Rabbi Chaim Yosef Shlomo Grinwald (1908–1984), Rosh Yeshiva / Maggid Shiur at Tomchei Temimim in Lod and patriarch of the Jerusalem Chabad Grinwald family."
       },
       {
         "id": "slhor",
@@ -15517,6 +15673,25 @@
         "summary": "משפחת משה יצחק ויהודית\n\nב־2003 הוזכר כבן המשפחה המתגורר בצפת. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nA 2003 notice places him in Safed. The list establishes neither birth order nor current surnames."
       },
       {
+        "id": "tzvigrinwald138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "name": "הרב מרדכי צבי גרינוולד (כפר חב״ד)",
+        "names": [
+          {
+            "value": "Rabbi Mordechai Tzvi Grinwald (Kfar Chabad)",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "deceased",
+        "summary": "בן/בת הרב חיים יוסף שלמה גרינוולד (1908–1984) וחיה פערקה לבית סלוטקי; אח/אחות של חנה קעניג (חב״דפדיה).\n\n[[EN]]\nChild of R. Chaim Yosef Shlomo Grinwald (1908–1984) & Chaya Perka née Slotki; sibling of Chana Kenig (Chabadpedia)."
+      },
+      {
         "id": "usherblum",
         "published": true,
         "sources": [
@@ -16014,6 +16189,29 @@
         "summary": "דור −7! אביה של אידה גוריאן (~1850–1924, #19447 ברוקלין).\n\n[[EN]]\nGen -7 Patriarch! Father of Ida Gurian (c. 1850–1924, #19447 Brooklyn)."
       },
       {
+        "id": "yaakovslotki138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "name": "רבי יעקב סלאטקי",
+        "aliases": [
+          "Yaakov Slotki"
+        ],
+        "names": [
+          {
+            "value": "Rabbi Yaakov Slotki",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "born": "c. 1825",
+        "life": "deceased",
+        "summary": "דור −7 (שושלת סלוטקי) · אביו של רבי משה סלאטקי (מחבר 'נר משה') וסבו של זקן המקובלים בירושלים רבי אהרן אברהם סלאטקי.\n\n[[EN]]\nGen -7 (Slotki Rabbinic Lineage) · Father of R. Moshe Slotki (Ner Moshe) and grandfather of Jerusalem Elder Kabbalist R. Aharon Avraham Slotki."
+      },
+      {
         "id": "yakovblum",
         "published": true,
         "sources": [
@@ -16339,6 +16537,25 @@
         "summary": "בעלה של דבורה לאה · נצרת עילית ומוסקבה\n\nנולד לתוך שליחות. בבית הספר היה אחד משני ילדים חב״דיים בכיתה וסיפר שהמפגש עם חברים מרקעים שונים לימד אותו להקשיב. הוא זכר את ההצטרפות לפעילות אביו בכינוסי ילדים.\n\nחברותא מהישיבה בכפר חב״ד המליץ עליו לשליחות ברוסיה. כחצי שנה אחרי החתונה עבר עם דבורה לאה למוסקבה. כשהגיעו היו בחדר רק 18 תלמידים. כשבנו מענדי ראיין אותו, הוא התבדח שדרך מענדי ידע בדיוק מה צריך לשפר בכיתה.\n\n[[EN]]\nHusband of דבורה לאה · Nazareth Illit and Moscow"
       },
       {
+        "id": "yonagrinwald138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "name": "הרב יונה גרינוולד (בני ברק)",
+        "names": [
+          {
+            "value": "Rabbi Yona Grinwald (Bnei Brak)",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "deceased",
+        "summary": "בן/בת הרב חיים יוסף שלמה גרינוולד (1908–1984) וחיה פערקה לבית סלוטקי; אח/אחות של חנה קעניג (חב״דפדיה).\n\n[[EN]]\nChild of R. Chaim Yosef Shlomo Grinwald (1908–1984) & Chaya Perka née Slotki; sibling of Chana Kenig (Chabadpedia)."
+      },
+      {
         "id": "yos",
         "published": true,
         "sources": [
@@ -16519,6 +16736,25 @@
         ],
         "life": "unknown",
         "summary": "דור −4 · אחיו של ברנרד סנטר · נולד בערב פסח בשאצק · בן ישראל חיים והינקה\n\nבנם הרביעי של ישראל חיים והינקה סנטר ואחיו המלא של ברנרד ואיזידור סנטר. נולד בערב פסח בשעה שאביו עבד במבשלת שאצק (עמ׳ 72), וגר עם אמו ואחיו איזידור בשאצק לפני העלייה לאמריקה (עמ׳ 85). בפסח ~1916/17 התארח עם אשתו מלכה (Malke) אצל אחיו לייבה בניו יורק (עמ׳ 92).\n\n[[EN]]\nZalmon Senter · Full Brother of Bernard Senter · Shatsk -> NY\n\nFourth child of Israel Chiam & Hienke Senter and full brother of Bernard & Isidore Senter; born on Passover Eve while his father worked at the Shatsk brewery (memoir pp. 72, 85, 92). Married Malke."
+      },
+      {
+        "id": "zeevgrinwald138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "name": "הרב זאב גרינוולד (ירושלים)",
+        "names": [
+          {
+            "value": "Rabbi Zeev Grinwald (Jerusalem)",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "deceased",
+        "summary": "בן/בת הרב חיים יוסף שלמה גרינוולד (1908–1984) וחיה פערקה לבית סלוטקי; אח/אחות של חנה קעניג (חב״דפדיה).\n\n[[EN]]\nChild of R. Chaim Yosef Shlomo Grinwald (1908–1984) & Chaya Perka née Slotki; sibling of Chana Kenig (Chabadpedia)."
       },
       {
         "id": "zeligrafalowitz121",
@@ -16751,6 +16987,17 @@
         "status": "possible",
         "from": "abrammlynarski136",
         "to": "chaimleibamlynarski136",
+        "kind": "parent"
+      },
+      {
+        "id": "parent-ah-eliyahudavidslotki138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "ah",
+        "to": "eliyahudavidslotki138",
         "kind": "parent"
       },
       {
@@ -21553,6 +21800,17 @@
         "kind": "parent"
       },
       {
+        "id": "parent-mordechaiyitzchakhorowitz138-sarahhorowitzslotki138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "mordechaiyitzchakhorowitz138",
+        "to": "sarahhorowitzslotki138",
+        "kind": "parent"
+      },
+      {
         "id": "parent-morrisdalian-beckiedalven",
         "published": true,
         "sources": [
@@ -21646,6 +21904,17 @@
         "to": "yakovblum",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-mosheslotki138-ah",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "mosheslotki138",
+        "to": "ah",
+        "kind": "parent"
       },
       {
         "id": "parent-movshchayet134-shomechayet126",
@@ -21934,6 +22203,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-pe-alizamoshkowitz138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "pe",
+        "to": "alizamoshkowitz138",
+        "kind": "parent"
+      },
+      {
         "id": "parent-pe-ha",
         "published": true,
         "sources": [
@@ -21944,6 +22224,50 @@
         "to": "ha",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-pe-moshegrinwald138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "pe",
+        "to": "moshegrinwald138",
+        "kind": "parent"
+      },
+      {
+        "id": "parent-pe-tzvigrinwald138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "pe",
+        "to": "tzvigrinwald138",
+        "kind": "parent"
+      },
+      {
+        "id": "parent-pe-yonagrinwald138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "pe",
+        "to": "yonagrinwald138",
+        "kind": "parent"
+      },
+      {
+        "id": "parent-pe-zeevgrinwald138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "pe",
+        "to": "zeevgrinwald138",
+        "kind": "parent"
       },
       {
         "id": "parent-pearlcolch130-emmelinepappas130",
@@ -22147,6 +22471,17 @@
         "to": "ster",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-rikelslotki138-mosheslotki138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "rikelslotki138",
+        "to": "mosheslotki138",
+        "kind": "parent"
       },
       {
         "id": "parent-rk-yk",
@@ -22409,6 +22744,17 @@
         "kind": "parent"
       },
       {
+        "id": "parent-sarahhorowitzslotki138-ah",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "sarahhorowitzslotki138",
+        "to": "ah",
+        "kind": "parent"
+      },
+      {
         "id": "parent-sarrinadalven-eleanordalven",
         "published": true,
         "sources": [
@@ -22481,6 +22827,17 @@
         "lineage": "biological"
       },
       {
+        "id": "parent-sl-alizamoshkowitz138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "sl",
+        "to": "alizamoshkowitz138",
+        "kind": "parent"
+      },
+      {
         "id": "parent-sl-ha",
         "published": true,
         "sources": [
@@ -22491,6 +22848,50 @@
         "to": "ha",
         "kind": "parent",
         "lineage": "biological"
+      },
+      {
+        "id": "parent-sl-moshegrinwald138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "sl",
+        "to": "moshegrinwald138",
+        "kind": "parent"
+      },
+      {
+        "id": "parent-sl-tzvigrinwald138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "sl",
+        "to": "tzvigrinwald138",
+        "kind": "parent"
+      },
+      {
+        "id": "parent-sl-yonagrinwald138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "sl",
+        "to": "yonagrinwald138",
+        "kind": "parent"
+      },
+      {
+        "id": "parent-sl-zeevgrinwald138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "sl",
+        "to": "zeevgrinwald138",
+        "kind": "parent"
       },
       {
         "id": "parent-smr-annaraffbrower",
@@ -23664,6 +24065,17 @@
         "status": "documented",
         "from": "williamshenitz137",
         "to": "idagurian136",
+        "kind": "parent"
+      },
+      {
+        "id": "parent-yaakovslotki138-mosheslotki138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "yaakovslotki138",
+        "to": "mosheslotki138",
         "kind": "parent"
       },
       {
@@ -24970,6 +25382,17 @@
         "kind": "partner"
       },
       {
+        "id": "partner-mosheslotki138-sarahhorowitzslotki138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "mosheslotki138",
+        "to": "sarahhorowitzslotki138",
+        "kind": "partner"
+      },
+      {
         "id": "partner-movshchayet134-chairosen134",
         "published": true,
         "sources": [
@@ -25077,6 +25500,17 @@
         "status": "documented",
         "from": "williamshenitz137",
         "to": "fanniecohenshenitz137",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-yaakovslotki138-rikelslotki138",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "status": "documented",
+        "from": "yaakovslotki138",
+        "to": "rikelslotki138",
         "kind": "partner"
       },
       {
@@ -38372,6 +38806,15 @@
         "url": "https://kis.gr/"
       },
       {
+        "id": "src-chabadpedia-mytzadik-slotki-grinwald-r138",
+        "published": true,
+        "title": "Chabadpedia, MyTzadik, Wikipedia & Kedem Auctions — Lineage of R. Aharon Avraham Slotki (Elder Kabbalist of Jerusalem) & R. Chaim Yosef Shlomo Grinwald",
+        "repository": "Chabadpedia / MyTzadik / Wikipedia / Kedem Auctions",
+        "reference": "R. Aharon Avraham Refael Chaim Slotki (1883–1977, Shaar HaShamayim, Mount of Olives), s/o R. Moshe Slotki (Ner Moshe) & Sarah Horowitz; R. Chaim Yosef Shlomo Grinwald (1908–1984, Tomchei Temimim Lod)",
+        "accessed": "2026-12-29",
+        "kind": "biographical"
+      },
+      {
         "id": "src-charles-dalven-and-his-wife-in-t-adbeb271",
         "published": true,
         "title": "Charles Dalven and his wife in the founders list",
@@ -48084,6 +48527,26 @@
           "estsmith"
         ],
         "text": "פרק #284: פענוח והטמעת 10 תעודות פטירה נוספות מניו יורק (1911–1942) — 12 הורי דור −7 חדשים, קישור Washington Cemetery בענף ראף, לולה נגרין ב־Mt. Carmel, ושלילות GPS נקיות לווייסמן ופרלמן!\n\nכל 10 התעודות החדשות פוענחו חזותית והוטמעו כסריקות חתומות באתר:\n\n1. ענף ראף בברוקלין (Washington Cemetery): בנימין ראף (יליד 25.3.1842, רוסיה, #21484 ברוקלין 1911) ושרה ראף (~1843, רוסיה, #28483 מנהטן 1923) קבורים שניהם ב־Washington Cemetery — בדיוק אותו בית עלמין של הרמן לייב ראף (#5173)! אביו של בנימין הוא הנרי ראף (`Henry Raff`, ~1812, רוסיה — להשוואה מול `Harry Raff` אבי שמעון ראף `#4988`!) ואמו רוז לוין; הוריה של שרה הם מרדכי שאלט (~1815) ואידה.\n\n2. ענף נגרין הרומניוטי מיואנינה (Mt. Carmel): לולה נגרין (ילידת 10.7.1847, טורקיה, #25397 מנהטן 1920) קבורה ב־Mt. Carmel דרך `Louis Diamond` (אותו קברן ובית עלמין כמו ישראל דלוון, רחל קולחמירו ועזרא נגרין!). הוריה: יוסף כהן (~1818) וחנה באסו (שם משפחה רומניוטי מובהק).\n\n3. גוריאן ובלומנקרנץ (דור −7): אידה גוריאן (~1850, ברוקלין #19447, בת ויליאם שניץ ופאני כהן); פאני בלומנקרנץ (בת 90, ~1845, ברוקלין #13200, בת נתן פליישר ובלה בלום); ורחל בלומנקרנץ (בת 88, 10.9.1846, מנהטן #22975, אלמנת אדולף, בת יעקב פומרנץ וחנה רוזנבלום).\n\n4. ביקורת GPS לווייסמן ופרלמן: לואיס וייסמן (#2009 ברונקס 1942, יליד 8.12.1875 רומניה, בן סידני ורוזה שפר, Mt. Zion) מתעד אשכול וייסמן רומני בברונקס (אך נשוי ל־Gerty ואינו `wei`). שלוש תעודות נוספות נשללו נקי לפי GPS (`Rachel Weissman #7276` מרוסיה, `Louis Weissman #11889` מאוסטריה, ו־`Esther Perlman #2852` בת אהרן).\n\n[[EN]]\nChapter #284: Visual Transcription & Embedding of 10 More NYC Death Certificates (1911–1942) — 12 New Gen -7 Parents, Raff Washington Cemetery Cluster, Romaniote Loula Negrin at Mt. Carmel & Clean Weissman/Perlman GPS Exclusions!\n\nAll 10 newly downloaded primary certificates have been visually transcribed and sealed into the archive:\n\n1. Brooklyn Raff Cluster (Washington Cemetery): Benjamin Raff (b. Mar 25, 1842 Russia, #21484 Bklyn 1911) and Sarah Raff (c. 1843 Russia, #28483 Manh 1923) are both buried at Washington Cemetery — exact same cemetery as Herman Leib Raff (#5173)! Benjamin's parents are Henry Raff (c. 1812 Russia — compare Harry Raff, father of Simon Raff #4988!) & Rose Levine; Sarah's parents are Mordechai Shalet (c. 1815) & Ida.\n\n2. Ioannina Romaniote Negrin Cluster (Mt. Carmel): Loula Negrin (b. Jul 10, 1847 Turkey, #25397 Manh 1920) is buried at Mt. Carmel via Louis Diamond (same undertaker & cemetery as Israel Dalven, Rachel Kalchamiro & Ezdra Negrin!). Parents: Joseph Cohen (c. 1818) & Hannah Basso.\n\n3. Gurian & Blumenkranz (Gen -7): Ida Gurian (c. 1850, Bklyn #19447, d/o William Shenitz & Fannie Cohen); Fanny Blumenkranz (age 90, c. 1845, Bklyn #13200, d/o Nathan Fleischer & Bella Bloom); Rachel Blumenkranz (age 88, b. Sep 10, 1846, Manh #22975, widow of Adolph, d/o Jakob Pomeranz & Hannah Rosenblum).\n\n4. Weissman & Perlman GPS Audit: Louis Weissman (#2009 Bronx 1942, b. Dec 8, 1875 Romania, s/o Sidney & Rosa Shafer, Mt. Zion) documents a Romanian Weissman collateral in the Bronx (wife Gerty, not our `wei`). Three further candidates cleanly excluded via GPS (`Rachel Weissman #7276` Russia, `Louis Weissman #11889` Austria, `Esther Perlman #2852` d/o Aaron)."
+      },
+      {
+        "id": "blog-285",
+        "published": true,
+        "sources": [
+          "src-chabadpedia-mytzadik-slotki-grinwald-r138"
+        ],
+        "kind": "research",
+        "people": [
+          "ah",
+          "sl",
+          "pe",
+          "mosheslotki138",
+          "sarahhorowitzslotki138",
+          "yaakovslotki138",
+          "rikelslotki138",
+          "mordechaiyitzchakhorowitz138",
+          "eliyahudavidslotki138"
+        ],
+        "text": "פרק #285: פריצת דרך ענקית בענף קעניג–גרינוולד–סלוטקי! שני דורות רבניים מאומתים (דור −6 ודור −7!) מעל זקן המקובלים בירושלים רבי אהרן אברהם סלאטקי (1883–1977)!\n\nממחקר בחב״דפדיה, MyTzadik, ויקיפדיה וקטלוג קדם נחשפה וחוּברה ישירות למניפה של כל נכדי משפחת קעניג שושלת רבנית שלמה ומאומתת:\n\n1. רבי אהרן אברהם רפאל חיים סלאטקי (`ah`, תרמ״ג–תשל״ז, 1883–1977, הר הזיתים) — אביה של חיה פערקה גרינוולד (`pe`) — היה מגדולי המקובלים בירושלים ('זקן המקובלים בירושלים') ומראשי ישיבת המקובלים 'שער השמים'! בנו רבי אליהו דוד סלוטקי (`eliyahudavidslotki138`) כיהן כראש ישיבת 'שער השמים'.\n\n2. שני דורות קדומים חדשים במניפה (דור −6 ודור −7): הוריו של רבי אהרן אברהם הם רבי משה סלאטקי (`mosheslotki138`, מחבר הספר 'נר משה') ושרה הורביץ (`sarahhorowitzslotki138`). הוריהם (דור −7!): רבי יעקב וריקיל סלאטקי (`yaakovslotki138`, `rikelslotki138`) ורבי מרדכי יצחק אייזיק הורביץ (`mordechaiyitzchakhorowitz138`)!\n\n3. הרב חיים יוסף שלמה גרינוולד (`sl`, 1908–1984): אובחן במדויק כר״מ בישיבת תומכי תמימים בלוד ואבי משפחת גרינוולד החב״דית בירושלים, ונוספו חמשת אחיה ואחותה של חנה קעניג (`ha`): הרבנים מרדכי צבי, יונה, משה וזאב גרינוולד ומרת עליזה מושקוביץ.\n\n[[EN]]\nChapter #285: Major Rabbinic Breakthrough on the Kenig–Grinwald–Slotki Line! Two Verified Generations (Gen -6 & Gen -7!) Above Jerusalem Elder Kabbalist R. Aharon Avraham Slotki (1883–1977)!\n\nResearch across Chabadpedia, MyTzadik, Wikipedia & Kedem Auctions unlocks and links directly into the Fan Chart of every Kenig grandchild:\n\n1. Rabbi Aharon Avraham Refael Chaim Slotki (`ah`, 1883–1977, Mount of Olives) — father of Chaya Perka Grinwald (`pe`) — was Jerusalem's Elder Kabbalist and a head of Yeshivat HaMekubalim Shaar HaShamayim! His son R. Eliyahu David Slotki (`eliyahudavidslotki138`) served as Rosh Yeshiva of Shaar HaShamayim.\n\n2. Two New Verified Generations in the Fan Chart (Gen -6 & Gen -7): Parents R. Moshe Slotki (`mosheslotki138`, author of 'Ner Moshe') & Sarah Horowitz (`sarahhorowitzslotki138`); Grandparents (Gen -7!): R. Yaakov & Rikel Slotki (`yaakovslotki138`, `rikelslotki138`) and R. Mordechai Yitzchak Isaac Horowitz (`mordechaiyitzchakhorowitz138`)!\n\n3. Rabbi Chaim Yosef Shlomo Grinwald (`sl`, 1908–1984): Identified as Maggid Shiur at Tomchei Temimim in Lod, with all five documented siblings of Chana Kenig (`ha`) added."
       }
     ],
     "root": "s",
