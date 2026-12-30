@@ -7,23 +7,24 @@
         "id": "a",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
-        "name": "פריידל רחל גרינברג",
+        "name": "פריידל רחל (דלוון) גרינברג",
         "aliases": [
           "Freidel Rachel Greenberg"
         ],
         "names": [
           {
-            "value": "Freidel Rachel Greenberg",
+            "value": "Fraidel Rachel (Dalven) Greenberg",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
         "life": "unknown",
-        "summary": "לבית דלוון · ארצות הברית, עמנואל ובית שמש\n\nפריידל הייתה הבת הראשונה של ישראל ומרים והבכורה מבין אחד עשר ילדים. אחרי לידתה החלה מרים להתנדב בארגון נשי חב״ד בקראון הייטס. אסתר זכרה איך שתיהן היו נוסעות יחד לבית הספר באוטובוס הצהוב.\n\nארבע הבנות הבכורות עלו מארצות הברית עם ההורים. המשפחה חיה תחילה במרכז הקליטה בכפר חב״ד ועברה לעמנואל. לימים ניהלה פריידל את גני חב״ד ביישוב. בעמנואל היא ואפריים עבדו בחינוך, ובבית שמש אירחה המשפחה התוועדויות ל״ג בעומר בחצר.\n\nבאתר חב״ד מאטש מובא סיפור בשמה על שני אנשים מבית שמש שאת הפרופילים שלהם מצאה והציעה להכיר ביניהם. מפגש מקרי בתחנת דלק בעיר עזר להם להחליט להתקדם.\n\nפריידל ואפריים גידלו עשרה ילדים. בכ״ו בחשוון תשפ״ד, 10 בנובמבר 2023, פורסמה הודעת פטירתה. בכסלו תשפ״ז סיפרה מועצת עמנואל שבני המשפחה הגיעו לביקור בכיתת הגן החדשה שנקראה על שמה, ״גן פריידל״.\n\n[[EN]]\nBorn Dalven · USA and Israel"
+        "summary": "לבית דלוון · ארצות הברית, עמנואל ובית שמש\n\nפריידל הייתה הבת הראשונה של ישראל ומרים והבכורה מבין אחד עשר ילדים. אחרי לידתה החלה מרים להתנדב בארגון נשי חב״ד בקראון הייטס. אסתר זכרה איך שתיהן היו נוסעות יחד לבית הספר באוטובוס הצהוב.\n\nארבע הבנות הבכורות עלו מארצות הברית עם ההורים. המשפחה חיה תחילה במרכז הקליטה בכפר חב״ד ועברה לעמנואל. לימים ניהלה פריידל את גני חב״ד ביישוב. בעמנואל היא ואפריים עבדו בחינוך, ובבית שמש אירחה המשפחה התוועדויות ל״ג בעומר בחצר.\n\nבאתר חב״ד מאטש מובא סיפור בשמה על שני אנשים מבית שמש שאת הפרופילים שלהם מצאה והציעה להכיר ביניהם. מפגש מקרי בתחנת דלק בעיר עזר להם להחליט להתקדם.\n\nפריידל ואפריים גידלו עשרה ילדים. בכ״ו בחשוון תשפ״ד, 10 בנובמבר 2023, פורסמה הודעת פטירתה. בכסלו תשפ״ז סיפרה מועצת עמנואל שבני המשפחה הגיעו לביקור בכיתת הגן החדשה שנקראה על שמה, ״גן פריידל״.\n\nניהלה בעבר את גני חב״ד בעמנואל, לפני שהמשפחה עברה מעמנואל לבית שמש (תפקיד שאותו ממלאת כיום גיסתה חיה גרנביץ).\n\n[[EN]]\nBorn Dalven · USA and Israel\n\nFormerly directed the Chabad kindergartens in Emanuel before the family moved from Emanuel to Beit Shemesh (a role now held by her sister-in-law Chaya Granevich)."
       },
       {
         "id": "abrahamstrongen",
@@ -212,10 +213,10 @@
           "src-chabadpedia-mytzadik-slotki-grinwald-r138"
         ],
         "status": "documented",
-        "name": "עליזה מושקוביץ (לבית גרינוולד, לוד)",
+        "name": "עליזה מושקוביץ (גרינוולד, לוד)",
         "names": [
           {
-            "value": "Aliza Moshkowitz (née Grinwald, Lod)",
+            "value": "Aliza Moshkowitz (Grinwald, Lod)",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -464,7 +465,7 @@
           "src-original-death-certificate-of-jo-2978cb0e"
         ],
         "status": "documented",
-        "name": "אנה (פרומה חנה) פרידמן (לבית סנטר)",
+        "name": "אנה (פרומה חנה) פרידמן (סנטר)",
         "aliases": [
           "Anna F. (Frume Hane Senter) Friedman",
           "אוטוביוגרפיית ישראל חיים סנטר (עמ׳ 3, 69, 77, 94)"
@@ -751,23 +752,24 @@
         "id": "b10",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
-        "name": "ריקי גרינברג",
+        "name": "ריקי (נוימן) גרינברג",
         "aliases": [
           "Riki Greenberg"
         ],
         "names": [
           {
-            "value": "Riki Greenberg",
+            "value": "Riki (Neuman) Greenberg",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
         "life": "unknown",
-        "summary": "הורה במשפחת מנחם וריקי\n\nריקי נשואה למנחם מנדל גרינברג; בנם שניאור זלמן. שם נעוריה לא נמסר. (עדות משפחתית ישירה, 27.12.2026).\n\n[[EN]]\nParent in the household of Menachem & Riki\n\nRiki is married to Menachem Mendel Greenberg; their son is Shneur Zalman. Her maiden surname was not supplied. (Direct family testimony, 27 Dec 2026)."
+        "summary": "רעייתו של מנחם מנדל גרינברג (אחיו של שניאור) ואמו של שניאור זלמן גרינברג. ממשפחת נוימן.\n\n[[EN]]\nWife of Menachem Mendel Greenberg (brother of Shneur) and mother of Shneur Zalman Greenberg. From the Neuman family."
       },
       {
         "id": "b11",
@@ -776,13 +778,13 @@
           "src-family-testimony-shneur-zalman-g-dd358433"
         ],
         "status": "reported",
-        "name": "אסתי גרינברג (לבית כהנא)",
+        "name": "אסתי גרינברג (כהנא)",
         "aliases": [
           "Esti Greenberg (née Kahana)"
         ],
         "names": [
           {
-            "value": "Esti Greenberg (née Kahana)",
+            "value": "Esti Greenberg (Kahana)",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -887,24 +889,25 @@
         "id": "b7",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
-        "name": "מושקא",
+        "name": "מושקא (קליין) דלוון",
         "aliases": [
           "Mushka",
           "מושקא is listed as a parent in the household of יוסי and מושקא. Children are listed below."
         ],
         "names": [
           {
-            "value": "Mushka",
+            "value": "Mushka (Klein) Dalven",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
         "life": "unknown",
-        "summary": "הורה במשפחת יוסי ומושקא\n\nברשימה המשפחתית מופיע השם מושקא לצד יוסי. יחד הם הורים למנדול, חנוך, לוי, שניאור, פריידל.\n\n[[EN]]\nParent in the household of Yossi & Mushka\n\nThe family list names מושקא alongside יוסי. Together they are parents of מנדול, חנוך, לוי, שניאור, פריידל."
+        "summary": "רעייתו של יוסי דלוון, ממשפחת קליין מנחלת הר חב״ד בקרית מלאכי. אם לחמשת ילדיהם: מנדול, חנוך, לוי, שניאור ופריידל.\n\n[[EN]]\nWife of Yossi Dalven, from the Klein family of Nachalat Har Chabad, Kiryat Malachi. Mother of their five children: Mendol, Chanoch, Levi, Shneur, and Fraidel."
       },
       {
         "id": "b8",
@@ -933,23 +936,24 @@
         "id": "b9",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
-        "name": "חסי",
+        "name": "חסי (זקלס) גרינברג",
         "aliases": [
           "Chasi"
         ],
         "names": [
           {
-            "value": "Chasi",
+            "value": "Chasi (Zaklas) Greenberg",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
         "life": "unknown",
-        "summary": "הורה במשפחת שניאור וחסי\n\nחסי היא רעיית שניאור; ברשימה המשפחתית מופיע גם בנם אלי (אליה ברשימה המקורית). הקשר לשניאור אושר על ידיו ב־24.12.2026.\n\n[[EN]]\nParent in the household of Shneur & Chasi\n\nChasi is Shneur’s wife. The family list also names their child Eli (Eliya in the earlier list). Shneur confirmed his immediate family on December 24, 2026."
+        "summary": "רעייתו של שניאור זלמן גרינברג ואמו של אלי גרינברג. ממשפחת זקלס; מתגוררת כיום ברוסיה עם בעלה שניאור.\n\n[[EN]]\nWife of Shneur Zalman Greenberg and mother of Eli Greenberg. From the Zaklas family; currently resides in Russia with her husband Shneur."
       },
       {
         "id": "bakulamatza",
@@ -1025,6 +1029,25 @@
         ],
         "life": "unknown",
         "summary": "עדות משפחתית · אלבום ראף\n\nאח שרה לפי האלבום.\n\nאח שרה לפי האלבום. (עמ׳ 13)\n\n[[EN]]\nFamily testimony · Raff album\n\nBrother of Sarah per album.\n\nBrother of Sarah per album. (p. 13)"
+      },
+      {
+        "id": "baruchgranevich",
+        "published": true,
+        "sources": [
+          "src-shneur-direct-family-update-r150"
+        ],
+        "status": "documented",
+        "name": "ברוך גרנביץ",
+        "names": [
+          {
+            "value": "Baruch Granevich",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "living",
+        "summary": "בעלה של חיה (גרינברג) גרנביץ; מתגוררים בעמנואל.\n\n[[EN]]\nHusband of Chaya (Greenberg) Granevich; resides in Emanuel, Israel."
       },
       {
         "id": "beckiedalven",
@@ -3803,24 +3826,25 @@
         "id": "chan",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
-        "name": "חני גרינברג",
+        "name": "חני (גרינברג) מוזס",
         "aliases": [
           "Hani Greenberg",
           "COL · הודעת הפטירה של משה יצחק ושמות המשפחה, 2003"
         ],
         "names": [
           {
-            "value": "Hani Greenberg",
+            "value": "Hani (Greenberg) Moses",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
         "life": "unknown",
-        "summary": "משפחת משה יצחק ויהודית\n\nמוזכרת בשם החיבה חני, לצד חיה, זיווה ושרה. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nThe notice uses the nickname חני alongside חיה, זיווה and שרה."
+        "summary": "משפחת משה יצחק ויהודית\n\nמוזכרת בשם החיבה חני, לצד חיה, זיווה ושרה. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\nמתגוררת בעמנואל; נשואה למנדי מוזס.\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nThe notice uses the nickname חני alongside חיה, זיווה and שרה.\n\nResides in Emanuel, Israel; married to Mendy Moses."
       },
       {
         "id": "chanafogel",
@@ -3833,7 +3857,7 @@
           "src-480455-zalman-lustigman-leizer-y-9a5d3ae2"
         ],
         "status": "documented",
-        "name": "חנה פוגל (לבית גרינברג)",
+        "name": "חנה פוגל (גרינברג)",
         "aliases": [
           "Chana Greenberg Fogel",
           "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)"
@@ -3995,24 +4019,25 @@
         "id": "chaya",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
-        "name": "חיה גרינברג",
+        "name": "חיה (גרינברג) גרנביץ",
         "aliases": [
           "Chaya Greenberg",
           "COL · הודעת הפטירה של משה יצחק ושמות המשפחה, 2003"
         ],
         "names": [
           {
-            "value": "Chaya Greenberg",
+            "value": "Chaya (Greenberg) Granevich",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
         "life": "unknown",
-        "summary": "משפחת משה יצחק ויהודית\n\nאחת מארבע הבנות שנזכרו בהודעת הפטירה. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nOne of four daughters in the obituary. The name shown is her family of origin."
+        "summary": "משפחת משה יצחק ויהודית\n\nאחת מארבע הבנות שנזכרו בהודעת הפטירה. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\nמתגוררת בעמנואל; נשואה לברוך גרנביץ. מנהלת כיום את גני חב״ד בעמנואל (התפקיד שאותו מילאה בעבר גיסתה פריידל רחל גרינברג לפני מעברה לבית שמש).\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nOne of four daughters in the obituary. The name shown is her family of origin.\n\nResides in Emanuel, Israel; married to Baruch Granevich. Currently directs the Chabad kindergartens in Emanuel (the role previously held by her sister-in-law Fraidel Rachel Greenberg before moving to Beit Shemesh)."
       },
       {
         "id": "chayaetblum",
@@ -4053,7 +4078,7 @@
           "src-480455-zalman-lustigman-leizer-y-9a5d3ae2"
         ],
         "status": "documented",
-        "name": "חיה הניה פרידמן (לבית לוסטיגמן)",
+        "name": "חיה הניה פרידמן (לוסטיגמן)",
         "aliases": [
           "Chaya Henya Lustigman Friedman",
           "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)"
@@ -4150,17 +4175,18 @@
         "published": true,
         "sources": [
           "src-original-1950-u-s-census-8-apr-1-189a9399",
-          "src-nara-numident-samuel-greenberg-6-1c354ec2"
+          "src-nara-numident-samuel-greenberg-6-1c354ec2",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "documented",
-        "name": "חיה רחל צימרמן",
+        "name": "חיה רחל (גרינברג) זימרמן",
         "aliases": [
           "Chaya Rochel Greenberg Zimmerman",
           "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)"
         ],
         "names": [
           {
-            "value": "Chaya Rochel Greenberg Zimmerman",
+            "value": "Chaya Rachel (Greenberg) Zimmerman",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -4168,7 +4194,7 @@
         ],
         "born": "c. 1948",
         "life": "unknown",
-        "summary": "קלייר ר. (Claire R.) · ילידת ~1948–49 ניו יורק · בת שמחה יוסף ודבורה גרינברג\n\nבתם של שמחה יוסף (סמואל) ודבורה (דוריס) גרינברג, ואחותם של משה יצחק גרינברג ושרה (שבע) ליבליך. נישאה למשפחת צימרמן (Zimmerman) ולהם שישה ילדים לפי תרשים המשפחה (תרשים 1).\n\n[[EN]]\nClaire R. · b. c. 1948–49 New York · Daughter of Samuel & Doris Greenberg\n\nDaughter of Simcha Yosef (Samuel) and Doris (Dvora) Greenberg, sister of Moshe Yitzchak Greenberg and Sara (Sheva) Liblich. Married into the Zimmerman family (6 children noted on Chart 1)."
+        "summary": "קלייר ר. (Claire R.) · ילידת ~1948–49 ניו יורק · בת שמחה יוסף ודבורה גרינברג\n\nבתם של שמחה יוסף (סמואל) ודבורה (דוריס) גרינברג, ואחותם של משה יצחק גרינברג ושרה (שבע) ליבליך. נישאה למשפחת צימרמן (Zimmerman) ולהם שישה ילדים לפי תרשים המשפחה (תרשים 1).\n\nמתגוררת כיום בארצות הברית.\n\n[[EN]]\nClaire R. · b. c. 1948–49 New York · Daughter of Samuel & Doris Greenberg\n\nDaughter of Simcha Yosef (Samuel) and Doris (Dvora) Greenberg, sister of Moshe Yitzchak Greenberg and Sara (Sheva) Liblich. Married into the Zimmerman family (6 children noted on Chart 1).\n\nCurrently resides in the United States."
       },
       {
         "id": "chryssiematza",
@@ -5005,13 +5031,13 @@
           "src-family-testimony-shneur-zalman-g-dd358433"
         ],
         "status": "reported",
-        "name": "אסתר עקיבא (לבית דלוון)",
+        "name": "אסתר עקיבא (דלוון)",
         "aliases": [
           "Esther Akiva (née Dalven)"
         ],
         "names": [
           {
-            "value": "Esther Akiva (née Dalven)",
+            "value": "Esther Akiva (Dalven)",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -5103,7 +5129,7 @@
           "src-death-certificate-mordichi-bacol-adb5661d"
         ],
         "status": "documented",
-        "name": "אסתר קופלמן (לבית סנטר)",
+        "name": "אסתר קופלמן (סנטר)",
         "aliases": [
           "Esther (Senter) Koppelman",
           "אוטוביוגרפיית ישראל חיים סנטר (עמ׳ 69, 94) · תעודת פטירה ברונקס 1941 #7029"
@@ -5133,7 +5159,7 @@
           "src-sion-in-the-resistance-4584a9cf"
         ],
         "status": "documented",
-        "name": "אסתר בקולה (לבית פפארו) · הי״ד",
+        "name": "אסתר בקולה (פפארו) · הי״ד",
         "aliases": [
           "Esther (Peparo) Bakola · z\"l",
           "רשימת ההנצחה של יואנינה (Excel B, #1182)"
@@ -5365,24 +5391,25 @@
         "id": "etti_levi",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
-        "name": "לוי (בעלה של דבורה עטל)",
+        "name": "לוי גולדשמיד",
         "aliases": [
           "Levi (husband of Devorah Ettel)",
           "עדות משפחתית ישירה, 27.12.2026"
         ],
         "names": [
           {
-            "value": "Levi (husband of Devorah Ettel)",
+            "value": "Levi Goldschmid",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
         "life": "unknown",
-        "summary": "עדות משפחתית ישירה, 27.12.2026\n\nבעלה של דבורה עטל גרינברג. שם משפחתו לא נמסר.\n\nבעלה של דבורה עטל גרינברג. שם משפחתו לא נמסר. (עדות משפחתית ישירה, 27.12.2026).\n\n[[EN]]\nDirect family testimony, 27 Dec 2026\n\nHusband of Devorah Ettel Greenberg. His surname was not supplied."
+        "summary": "בעלה של דבורה עטל (גרינברג) גולדשמיד (אחותו של שניאור), ממשפחת גולדשמיד.\n\n[[EN]]\nHusband of Devorah Ettel (Greenberg) Goldschmid (sister of Shneur), of the Goldschmid family."
       },
       {
         "id": "evafeiner",
@@ -5443,7 +5470,8 @@
         "id": "f",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
         "name": "אפריים יהושע גרינברג",
@@ -5459,7 +5487,7 @@
           }
         ],
         "life": "unknown",
-        "summary": "לוד, עמנואל ובית שמש\n\nבנם של משה יצחק ויהודית. בהודעת הפטירה של אביו ב־2003 הוא נזכר בשם אפרים מעמנואל. לפי שניאור, אחרי נישואיו לפריידל עבד בעמנואל ובהמשך עבר לבית שמש.\n\nב־21 בנובמבר 2003 תיאר אתר COL את מוסדות החינוך שבהנהלתו בעמנואל, ובהם שלושה גנים ובתי ספר לבנים ולבנות. כתבה נוספת מכנה אותו מנכ״ל המוסדות ומתעדת את השתתפותו בחיים הציבוריים ביישוב.\n\nבבית שמש נעשתה החצר המשפחתית למקום מפגש בל״ג בעומר. באחד התיאורים השתתפו קרוב לחמש מאות איש וההתוועדות הסתיימה אחרי ארבע בבוקר. בדיווח נוסף מתואר איך כתיבת האותיות בבית המשפחה הפכה לתהלוכת הכנסת ספר תורה ולהתוועדות שנמשכה עד השחר.\n\nאפריים ופריידל הם הוריהם של עשרה ילדים, ושניאור הבכור.\n\n[[EN]]\nLod, Emmanuel and Beit Shemesh"
+        "summary": "לוד, עמנואל ובית שמש\n\nבנם של משה יצחק ויהודית. בהודעת הפטירה של אביו ב־2003 הוא נזכר בשם אפרים מעמנואל. לפי שניאור, אחרי נישואיו לפריידל עבד בעמנואל ובהמשך עבר לבית שמש.\n\nב־21 בנובמבר 2003 תיאר אתר COL את מוסדות החינוך שבהנהלתו בעמנואל, ובהם שלושה גנים ובתי ספר לבנים ולבנות. כתבה נוספת מכנה אותו מנכ״ל המוסדות ומתעדת את השתתפותו בחיים הציבוריים ביישוב.\n\nבבית שמש נעשתה החצר המשפחתית למקום מפגש בל״ג בעומר. באחד התיאורים השתתפו קרוב לחמש מאות איש וההתוועדות הסתיימה אחרי ארבע בבוקר. בדיווח נוסף מתואר איך כתיבת האותיות בבית המשפחה הפכה לתהלוכת הכנסת ספר תורה ולהתוועדות שנמשכה עד השחר.\n\nאפריים ופריידל הם הוריהם של עשרה ילדים, ושניאור הבכור.\n\nעלה מארצות הברית לישראל בערך בגיל 9–11 יחד עם כל משפחתו (הוריו משה יצחק ויהודית אודט ואחיו ואחיותיו).\n\n[[EN]]\nLod, Emmanuel and Beit Shemesh\n\nImmigrated from the United States to Israel around age 9–11 together with his entire family (parents Moshe Yitzchak & Yehudit Odette and siblings)."
       },
       {
         "id": "fe",
@@ -5676,7 +5704,7 @@
           "src-family-testimony-shneur-zalman-g-dd358433"
         ],
         "status": "reported",
-        "name": "פריידה ליבליך (לבית לוסטיגמן)",
+        "name": "פריידה ליבליך (לוסטיגמן)",
         "aliases": [
           "Freida Lustigman Lieblich",
           "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)"
@@ -5962,7 +5990,7 @@
           "src-nyc-open-data-797j-9xvg-nyc-open-f0c2f2cf"
         ],
         "status": "documented",
-        "name": "גולדי טופל (לבית ארליך)",
+        "name": "גולדי טופל (ארליך)",
         "aliases": [
           "Goldie Erlich Topel",
           "תרשים משפחת טופל–ארליך בכתב יד (תרשים 3, דצמבר 2026)"
@@ -6005,14 +6033,14 @@
           "src-szukaj-zesp-4501-28-1883-1896-0-89abcd81"
         ],
         "status": "documented",
-        "name": "גולדה פלד / פאליי (לבית לוסטיגמן)",
+        "name": "גולדה פלד / פאליי (לוסטיגמן)",
         "aliases": [
           "Golda Peled / Paley (née Lustigman)",
           "יד ושם דף עד #549861 (מוסר: אחיינה Samuel Greenberg, יוני 1978) · תרשים משפחה 2"
         ],
         "names": [
           {
-            "value": "Golda Peled / Paley (née Lustigman)",
+            "value": "Golda Peled / Paley (Lustigman)",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -6072,6 +6100,25 @@
         ],
         "life": "unknown",
         "summary": "לבית גרינוולד\n\nהבכורה במשפחת גרינוולד ואשת אלכסנדר דוד זושא. בתצלומי העבודה נשמר צילום ביום חתונתה ולצדו, בעמוד אחר, תצלומי הוריה.\n\n[[EN]]\nBorn גרינוולד\n\nEldest of the גרינוולד family and wife of אלכסנדר דוד זושא. The project includes a wedding photograph."
+      },
+      {
+        "id": "hadasamachfutz",
+        "published": true,
+        "sources": [
+          "src-shneur-direct-family-update-r150"
+        ],
+        "status": "documented",
+        "name": "הדסה (מחפוץ) גרינברג",
+        "names": [
+          {
+            "value": "Hadassah (Machfutz) Greenberg",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "living",
+        "summary": "רעייתו של יוסי גרינברג, ממשפחת מחפוץ; מתגוררים בלוד.\n\n[[EN]]\nWife of Yossi Greenberg, from the Machfutz family; resides in Lod, Israel."
       },
       {
         "id": "haim_ezra",
@@ -6144,13 +6191,13 @@
           "src-family-testimony-shneur-zalman-g-dd358433"
         ],
         "status": "reported",
-        "name": "חני מלוב (לבית דלוון)",
+        "name": "חני מלוב (דלוון)",
         "aliases": [
           "Chani Malov (née Dalven)"
         ],
         "names": [
           {
-            "value": "Chani Malov (née Dalven)",
+            "value": "Chani Malov (Dalven)",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -6342,13 +6389,13 @@
           "src-family-testimony-shneur-zalman-g-dd358433"
         ],
         "status": "reported",
-        "name": "חיהלה בן יהודה (לבית דלוון)",
+        "name": "חיהלה בן יהודה (דלוון)",
         "aliases": [
           "Chayale Ben Yehuda (née Dalven)"
         ],
         "names": [
           {
-            "value": "Chayale Ben Yehuda (née Dalven)",
+            "value": "Chayale Ben Yehuda (Dalven)",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -7220,24 +7267,25 @@
         "id": "ju",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
-        "name": "יהודית גרינברג",
+        "name": "יהודית אודט (כהן) גרינברג",
         "aliases": [
           "Yehudit Greenberg",
           "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026 COL · הודעת הפטירה של משה יצחק ושמות המשפחה, 2003"
         ],
         "names": [
           {
-            "value": "Yehudit Greenberg",
+            "value": "Yehudit Odette (Cohen) Greenberg",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
         "life": "unknown",
-        "summary": "לבית כהן · סבתו של שניאור מצד אביו · רעיית משה יצחק גרינברג\n\nיהודית, רעייתו של משה יצחק ואמו של אפריים, נזכרת לצד שבעת הילדים בהודעת הפטירה מלוד. שניאור סיפר בדצמבר 2026 שסבתו יהודית בחיים. טרם נמסרו פרטים על משפחת מוצאה.\n\nעדכון v38: לפי תרשים משפחת גרינברג (תרשים 1), שם נעוריה הוא כהן (Yehudit Cohen).\n\n[[EN]]\nnée Cohen · Paternal grandmother of Shneur · Wife of Moshe Yitzchak\n\nThe Lod obituary names her alongside her seven children. Her own family background remains unclear."
+        "summary": "לבית כהן · סבתו של שניאור מצד אביו · רעיית משה יצחק גרינברג\n\nיהודית, רעייתו של משה יצחק ואמו של אפריים, נזכרת לצד שבעת הילדים בהודעת הפטירה מלוד. שניאור סיפר בדצמבר 2026 שסבתו יהודית בחיים. טרם נמסרו פרטים על משפחת מוצאה.\n\nעדכון v38: לפי תרשים משפחת גרינברג (תרשים 1), שם נעוריה הוא כהן (Yehudit Cohen).\n\nשמה המלא: יהודית אודט גרינברג.\n\n[[EN]]\nnée Cohen · Paternal grandmother of Shneur · Wife of Moshe Yitzchak\n\nThe Lod obituary names her alongside her seven children. Her own family background remains unclear.\n\nFull name: Yehudit Odette Greenberg."
       },
       {
         "id": "julialagaris",
@@ -7825,7 +7873,7 @@
           "src-3-pdf-3-pdf-792f499f"
         ],
         "status": "documented",
-        "name": "מלכולה בקולה (לבית מיזן) · הי״ד",
+        "name": "מלכולה בקולה (מיזן) · הי״ד",
         "aliases": [
           "Malkoula (Mizan) Bakola (1895–1944) · z\"l",
           "רשימת ההנצחה של יואנינה (KKJ Excel B, #1178–1180)"
@@ -8153,14 +8201,14 @@
           "src-family-testimony-shneur-zalman-g-dd358433"
         ],
         "status": "reported",
-        "name": "נעמה (לבית סולברג)",
+        "name": "נעמה (סולברג)",
         "aliases": [
           "Naama (née Solberg)",
           "עדות משפחתית ישירה, 27.12.2026"
         ],
         "names": [
           {
-            "value": "Naama (née Solberg)",
+            "value": "Naama (Solberg)",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -8228,6 +8276,25 @@
         "born": "1871",
         "life": "deceased",
         "summary": "דור −6 · אפירוס, יוון · אבי עזרא בקולה (רשומה #1178)\n\nאביו של עזרא בקולה (w5, בעלה של דינה קולצ׳מירו). שמו נחשף ברשימת ההנצחה הרשמית של קהילת יואנינה (קובץ Excel אות B, רשומה #1178: \"עזרא בקולה בן מנחם, יליד 1871, סוחר\"). נכדו מנחם (מקס) בקולה נקרא על שמו.\n\n[[EN]]\nMenachem Bakola · Gen -6 · Father of Ezra Bakola (#1178)\n\nFather of Ezra Bakola (w5, husband of Dinah Colchamiro), documented in the Kehila Kedosha Janina Holocaust Memorial List (Excel B, #1178: \"Ezra Bakolas s/o Menachem, b. 1871, merchant\"). Grandson Menachem (Max) Bakola was named after him."
+      },
+      {
+        "id": "mendymoses",
+        "published": true,
+        "sources": [
+          "src-shneur-direct-family-update-r150"
+        ],
+        "status": "documented",
+        "name": "מנדי מוזס",
+        "names": [
+          {
+            "value": "Mendy Moses",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "living",
+        "summary": "בעלה של חני (גרינברג) מוזס; מתגוררים בעמנואל.\n\n[[EN]]\nHusband of Hani (Greenberg) Moses; resides in Emanuel, Israel."
       },
       {
         "id": "metopel",
@@ -8622,7 +8689,7 @@
           "src-szukaj-1891-1915-226-szukaj-bia-8454f8dc"
         ],
         "status": "documented",
-        "name": "מולי פייגה לוסטיגמן (לבית טופל)",
+        "name": "מולי פייגה לוסטיגמן (טופל)",
         "aliases": [
           "Mollie Faiga Topel (Erlich) Lustigman",
           "יד ושם דף עד #791364 (אמו של זלמן, לומאז׳ 1890) · תרשימי משפחה 2–3"
@@ -9178,23 +9245,24 @@
         "id": "n0x3",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
-        "name": "דבורה עטל גרינברג",
+        "name": "דבורה עטל (גרינברג) גולדשמיד",
         "aliases": [
           "Devorah Ettel Greenberg"
         ],
         "names": [
           {
-            "value": "Devorah Ettel Greenberg",
+            "value": "Devorah Ettel (Greenberg) Goldschmid",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
         "life": "unknown",
-        "summary": "משפחת פריידל ואפרים\n\nבבית של פריידל ואפרים נזכר השם עטי לצד שניאור, מנחם, שמולי, מוישי, נתני, הדסי, שירה, שמעון, בובר.\n\nדבורה עטל (עטי), בתם של פריידל ואפריים גרינברג, נשואה ללוי. שם משפחתו של לוי לא נמסר. (עדות משפחתית ישירה, 27.12.2026).\n\n[[EN]]\nFamily of Freidel & Efraim\n\nDevorah Ettel (Etti), daughter of Freidel and Ephraim Greenberg, is married to Levi. Levi’s surname was not supplied. (Direct family testimony, 27 Dec 2026)."
+        "summary": "משפחת פריידל ואפרים\n\nבבית של פריידל ואפרים נזכר השם עטי לצד שניאור, מנחם, שמולי, מוישי, נתני, הדסי, שירה, שמעון, בובר.\n\nדבורה עטל (עטי), בתם של פריידל ואפריים גרינברג, נשואה ללוי. שם משפחתו של לוי לא נמסר. (עדות משפחתית ישירה, 27.12.2026).\n\nנשואה ללוי גולדשמיד.\n\n[[EN]]\nFamily of Freidel & Efraim\n\nDevorah Ettel (Etti), daughter of Freidel and Ephraim Greenberg, is married to Levi. Levi’s surname was not supplied. (Direct family testimony, 27 Dec 2026).\n\nMarried to Levi Goldschmid."
       },
       {
         "id": "n0x4",
@@ -9383,7 +9451,8 @@
         "id": "n1x0",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
         "name": "יונתן עקיבא",
@@ -9400,13 +9469,14 @@
           }
         ],
         "life": "unknown",
-        "summary": "משפחת אסתר ויניב\n\nבבית של אסתר ויניב נזכר השם יונתן לצד יובל, אלה, עברי, ניצן.\n\nשם המשפחה עקיבא נמסר בעדות המשפחתית. (עדות משפחתית ישירה, 27.12.2026).\n\n[[EN]]\nFamily of Esther & Yaniv\n\nThe family surname Akiva was supplied in the family testimony. (Direct family testimony, 27 Dec 2026)."
+        "summary": "משפחת אסתר ויניב\n\nבבית של אסתר ויניב נזכר השם יונתן לצד יובל, אלה, עברי, ניצן.\n\nשם המשפחה עקיבא נמסר בעדות המשפחתית. (עדות משפחתית ישירה, 27.12.2026).\n\nנשוי (עדכון משפחתי, 30.12.2026).\n\n[[EN]]\nFamily of Esther & Yaniv\n\nThe family surname Akiva was supplied in the family testimony. (Direct family testimony, 27 Dec 2026).\n\nMarried (family update, Dec 30, 2026)."
       },
       {
         "id": "n1x1",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
         "name": "יובל עקיבא",
@@ -9423,7 +9493,7 @@
           }
         ],
         "life": "unknown",
-        "summary": "משפחת אסתר ויניב\n\nבבית של אסתר ויניב נזכר השם יובל לצד יונתן, אלה, עברי, ניצן.\n\nשם המשפחה עקיבא נמסר בעדות המשפחתית. (עדות משפחתית ישירה, 27.12.2026).\n\n[[EN]]\nFamily of Esther & Yaniv\n\nThe family surname Akiva was supplied in the family testimony. (Direct family testimony, 27 Dec 2026)."
+        "summary": "משפחת אסתר ויניב\n\nבבית של אסתר ויניב נזכר השם יובל לצד יונתן, אלה, עברי, ניצן.\n\nשם המשפחה עקיבא נמסר בעדות המשפחתית. (עדות משפחתית ישירה, 27.12.2026).\n\nנשוי (עדכון משפחתי, 30.12.2026).\n\n[[EN]]\nFamily of Esther & Yaniv\n\nThe family surname Akiva was supplied in the family testimony. (Direct family testimony, 27 Dec 2026).\n\nMarried (family update, Dec 30, 2026)."
       },
       {
         "id": "n1x2",
@@ -10260,13 +10330,13 @@
           "src-family-testimony-shneur-zalman-g-dd358433"
         ],
         "status": "reported",
-        "name": "נחמה דינה והב (לבית דלוון)",
+        "name": "נחמה דינה והב (דלוון)",
         "aliases": [
           "Nechama Dina Vahav (née Dalven)"
         ],
         "names": [
           {
-            "value": "Nechama Dina Vahav (née Dalven)",
+            "value": "Nechama Dina Vahav (Dalven)",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -10816,7 +10886,7 @@
           "src-3-pdf-3-pdf-792f499f"
         ],
         "status": "documented",
-        "name": "רבקה בקולה (לבית אליאסף) · הי״ד",
+        "name": "רבקה בקולה (אליאסף) · הי״ד",
         "aliases": [
           "Reveka (Eliasaf) Bakola (1916–1944) · z\"l",
           "רשימת ההנצחה של יואנינה (KKJ Excel B, #1191–1195)"
@@ -11113,14 +11183,14 @@
           "src-brooklyn-death-20-dec-1935-25159-1ec20522"
         ],
         "status": "documented",
-        "name": "רוז קולצ׳מירו (לבית האריס)",
+        "name": "רוז קולצ׳מירו (האריס)",
         "aliases": [
           "Rose Colchamiro (née Harris)",
           "תעודת פטירה ברוקלין 10.7.1937 #15331 (Rose Colchamiro)"
         ],
         "names": [
           {
-            "value": "Rose Colchamiro (née Harris)",
+            "value": "Rose Colchamiro (Harris)",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -11276,7 +11346,8 @@
         "id": "s",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
         "name": "שנאור זלמן גרינברג",
@@ -11293,7 +11364,7 @@
           }
         ],
         "life": "living",
-        "summary": "דור ההווה · בכורם של אפריים ופריידל\n\nשניאור הוא הבכור מעשרת הילדים של פריידל ואפריים. ממנו הגיעו הזיכרונות על השם דליאן ביוון, עבודתו של סבא ישראל בכימיה, אחיו לואיס והשם מריל. אלה עזרו לזהות את רישיון הנישואין של סבא וסבתא בברוקלין.\n\nמהצד של אבא מסר שניאור את השרשרת ממשה יצחק לשמחה יוסף. הזיכרון על מוצא מפולין מחכה למסמך שיזהה עיר או משפחה.\n\nשניאור אישר כי אלי הוא בנו וכי יש להציג את רעייתו חסי בעץ.\n\nשמו המלא, לפי עדותו, שנאור זלמן גרינברג. (עדות משפחתית ישירה, 27.12.2026).\n\n[[EN]]\nEldest child of אפריים and פריידל\n\nThe eldest of ten, שניאור recalled the Greek surname Dalian, his grandfather’s chemistry career, Louis and the name Meryl. These clues led to the Brooklyn marriage licence. He traced his paternal line through משה יצחק to שמחה יוסף. A Polish hometown remains undocumented.\n\nHis full name, as supplied by himself, is Shneur Zalman Greenberg. (Direct family testimony, 27 Dec 2026)."
+        "summary": "דור ההווה · בכורם של אפריים ופריידל\n\nשניאור הוא הבכור מעשרת הילדים של פריידל ואפריים. ממנו הגיעו הזיכרונות על השם דליאן ביוון, עבודתו של סבא ישראל בכימיה, אחיו לואיס והשם מריל. אלה עזרו לזהות את רישיון הנישואין של סבא וסבתא בברוקלין.\n\nמהצד של אבא מסר שניאור את השרשרת ממשה יצחק לשמחה יוסף. הזיכרון על מוצא מפולין מחכה למסמך שיזהה עיר או משפחה.\n\nשניאור אישר כי אלי הוא בנו וכי יש להציג את רעייתו חסי בעץ.\n\nשמו המלא, לפי עדותו, שנאור זלמן גרינברג. (עדות משפחתית ישירה, 27.12.2026).\n\nנשוי לחסי (זקלס) גרינברג; מתגוררים כיום ברוסיה.\n\n[[EN]]\nEldest child of אפריים and פריידל\n\nThe eldest of ten, שניאור recalled the Greek surname Dalian, his grandfather’s chemistry career, Louis and the name Meryl. These clues led to the Brooklyn marriage licence. He traced his paternal line through משה יצחק to שמחה יוסף. A Polish hometown remains undocumented.\n\nHis full name, as supplied by himself, is Shneur Zalman Greenberg. (Direct family testimony, 27 Dec 2026).\n\nMarried to Chasi (Zaklas) Greenberg; currently residing in Russia."
       },
       {
         "id": "sadieweissman143",
@@ -11544,7 +11615,8 @@
         "id": "sara",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
         "name": "שרה גרינברג",
@@ -11561,7 +11633,7 @@
           }
         ],
         "life": "unknown",
-        "summary": "משפחת משה יצחק ויהודית\n\nאחת מארבע אחיותיו של אפריים. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nOne of four sisters of אפריים. The obituary does not establish birth order."
+        "summary": "משפחת משה יצחק ויהודית\n\nאחת מארבע אחיותיו של אפריים. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\nמתגוררת בעמנואל.\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nOne of four sisters of אפריים. The obituary does not establish birth order.\n\nResides in Emanuel, Israel."
       },
       {
         "id": "sarablum",
@@ -11618,13 +11690,13 @@
           "src-chabadpedia-mytzadik-slotki-grinwald-r138"
         ],
         "status": "documented",
-        "name": "שרה סלאטקי (לבית הורביץ)",
+        "name": "שרה סלאטקי (הורביץ)",
         "aliases": [
           "Sarah Horowitz"
         ],
         "names": [
           {
-            "value": "Sarah Slotki (née Horowitz)",
+            "value": "Sarah Slotki (Horowitz)",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -12441,7 +12513,7 @@
           "src-lvia-1817-1-223-rafalovicius-r139"
         ],
         "status": "possible",
-        "name": "טויבע רפאלוביץ׳ (לבית קרמר, פומפן) ?",
+        "name": "טויבע רפאלוביץ׳ (קרמר, פומפן) ?",
         "aliases": [
           "Taube Kremeraite",
           "Taube Kremer",
@@ -12449,7 +12521,7 @@
         ],
         "names": [
           {
-            "value": "Taube Rafalovicius (née Kremeraite, Pumpėnai) ?",
+            "value": "Taube Rafalovicius (Kremeraite, Pumpėnai) ?",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
@@ -12509,7 +12581,8 @@
         "id": "tzvi",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
         "name": "צבי גרינברג",
@@ -12526,7 +12599,7 @@
           }
         ],
         "life": "unknown",
-        "summary": "משפחת משה יצחק ויהודית\n\nב־2003 הוזכר כבן המשפחה המתגורר בצפת. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nA 2003 notice places him in Safed. The list establishes neither birth order nor current surnames."
+        "summary": "משפחת משה יצחק ויהודית\n\nב־2003 הוזכר כבן המשפחה המתגורר בצפת. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\nמתגורר בצפת.\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nA 2003 notice places him in Safed. The list establishes neither birth order nor current surnames.\n\nResides in Safed (Tzfat), Israel."
       },
       {
         "id": "tzvigrinwald138",
@@ -12608,7 +12681,7 @@
           "src-brooklyn-death-20-dec-1935-25159-1ec20522"
         ],
         "status": "documented",
-        "name": "סרינה (שרה) קולצ׳מירו (לבית לוי)",
+        "name": "סרינה (שרה) קולצ׳מירו (לוי)",
         "aliases": [
           "Sarina (Sarah) Levy Colchamiro",
           "תעודת פטירה ברונקס 15.6.1936 #6037 · עץ משפחת קולצ׳מירו (colchamiro.net)"
@@ -13372,7 +13445,8 @@
         "id": "yos",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
         "name": "יוסי דלוון",
@@ -13388,7 +13462,7 @@
           }
         ],
         "life": "unknown",
-        "summary": "הילד השמיני · נולד בישראל\n\nיוסי מוזכר ברשימת האחים בין דובלה לחיהלה. הוא אחד משבעת הילדים שנולדו אחרי העלייה.\n\n[[EN]]\nEighth child · born in Israel\n\nNamed between דובלה and חיהלה, he was one of seven children born after the move."
+        "summary": "הילד השמיני · נולד בישראל\n\nיוסי מוזכר ברשימת האחים בין דובלה לחיהלה. הוא אחד משבעת הילדים שנולדו אחרי העלייה.\n\nנשוי למושקא (קליין) דלוון מנחלת הר חב״ד בקרית מלאכי.\n\n[[EN]]\nEighth child · born in Israel\n\nNamed between דובלה and חיהלה, he was one of seven children born after the move.\n\nMarried to Mushka (Klein) Dalven of Nachalat Har Chabad, Kiryat Malachi."
       },
       {
         "id": "yosefgarg",
@@ -13417,7 +13491,8 @@
         "id": "yosi",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
         "name": "יוסי גרינברג",
@@ -13434,7 +13509,7 @@
           }
         ],
         "life": "unknown",
-        "summary": "משפחת משה יצחק ויהודית\n\nבהודעת הפטירה נזכר בתואר ״התמים״. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nThe obituary uses the title התמים. It does not establish birth order."
+        "summary": "משפחת משה יצחק ויהודית\n\nבהודעת הפטירה נזכר בתואר ״התמים״. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\nמתגורר בלוד; נשוי להדסה (מחפוץ) גרינברג.\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nThe obituary uses the title התמים. It does not establish birth order.\n\nResides in Lod, Israel; married to Hadassah (Machfutz) Greenberg."
       },
       {
         "id": "zalmanlust",
@@ -13526,24 +13601,44 @@
         "id": "ziva",
         "published": true,
         "sources": [
-          "src-family-testimony-shneur-zalman-g-dd358433"
+          "src-family-testimony-shneur-zalman-g-dd358433",
+          "src-shneur-direct-family-update-r150"
         ],
         "status": "reported",
-        "name": "זיווה גרינברג",
+        "name": "זיוה (גרינברג) מרקוביץ",
         "aliases": [
           "Ziva Greenberg",
           "COL · הודעת הפטירה של משה יצחק ושמות המשפחה, 2003"
         ],
         "names": [
           {
-            "value": "Ziva Greenberg",
+            "value": "Ziva (Greenberg) Markowitz",
             "kind": "translation",
             "language": "en",
             "script": "Latn"
           }
         ],
         "life": "unknown",
-        "summary": "משפחת משה יצחק ויהודית\n\nשמה נכתב זיווה, בשתי וי״ווים, בהודעה מ־2003. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nThe 2003 notice spells her name זיווה with two consecutive vavs."
+        "summary": "משפחת משה יצחק ויהודית\n\nשמה נכתב זיווה, בשתי וי״ווים, בהודעה מ־2003. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.\n\nמתגוררת בלוד; נשואה לצבי מרקוביץ.\n\n[[EN]]\nFamily of Moshe Yitzchak & Yehudit\n\nThe 2003 notice spells her name זיווה with two consecutive vavs.\n\nResides in Lod, Israel; married to Zvi Markowitz."
+      },
+      {
+        "id": "zvimarkowitz",
+        "published": true,
+        "sources": [
+          "src-shneur-direct-family-update-r150"
+        ],
+        "status": "documented",
+        "name": "צבי מרקוביץ",
+        "names": [
+          {
+            "value": "Zvi Markowitz",
+            "kind": "translation",
+            "language": "en",
+            "script": "Latn"
+          }
+        ],
+        "life": "living",
+        "summary": "בעלה של זיוה (גרינברג) מרקוביץ; מתגוררים בלוד.\n\n[[EN]]\nHusband of Ziva (Greenberg) Markowitz; resides in Lod, Israel."
       }
     ],
     "relationships": [
@@ -21678,6 +21773,28 @@
         "kind": "partner"
       },
       {
+        "id": "partner-chan-mendymoses",
+        "published": true,
+        "sources": [
+          "src-shneur-direct-family-update-r150"
+        ],
+        "status": "documented",
+        "from": "chan",
+        "to": "mendymoses",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-chaya-baruchgranevich",
+        "published": true,
+        "sources": [
+          "src-shneur-direct-family-update-r150"
+        ],
+        "status": "documented",
+        "from": "chaya",
+        "to": "baruchgranevich",
+        "kind": "partner"
+      },
+      {
         "id": "partner-chayahenya-rafaelfriedman",
         "published": true,
         "sources": [
@@ -22280,6 +22397,28 @@
         "status": "possible",
         "from": "yakovgreenberg136",
         "to": "rochelblima136",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-yosi-hadasamachfutz",
+        "published": true,
+        "sources": [
+          "src-shneur-direct-family-update-r150"
+        ],
+        "status": "documented",
+        "from": "yosi",
+        "to": "hadasamachfutz",
+        "kind": "partner"
+      },
+      {
+        "id": "partner-ziva-zvimarkowitz",
+        "published": true,
+        "sources": [
+          "src-shneur-direct-family-update-r150"
+        ],
+        "status": "documented",
+        "from": "ziva",
+        "to": "zvimarkowitz",
         "kind": "partner"
       },
       {
@@ -37901,6 +38040,15 @@
         "url": "https://cdp.jewishgen.org/eastern-europe/belarus/shatsk"
       },
       {
+        "id": "src-shneur-direct-family-update-r150",
+        "published": true,
+        "title": "Direct Family Testimony by Shneur Zalman Greenberg (Dec 30, 2026) — Spouses, Maiden Surnames, Living Places & Biographies",
+        "repository": "Family Oral Testimony (Shneur Zalman Greenberg)",
+        "reference": "Direct family updates provided by Shneur Zalman Greenberg on Dec 30, 2026 (Goldschmid, Zaklas, Yehudit Odette, Russia/Safed/Lod/Emanuel/Kiryat Malachi/US residences, Granevich, Machfutz, Markowitz, Moses, Klein, Neuman, Zimmerman)",
+        "accessed": "2026-12-30",
+        "kind": "interview"
+      },
+      {
         "id": "src-sion-in-the-resistance-4584a9cf",
         "published": true,
         "title": "Sion in the resistance",
@@ -43371,6 +43519,33 @@
           "abrahamstrongen"
         ],
         "text": "פרק #296: סריקה ישירה של פנקס הלידות היהודי המקורי של פסווליס (`1883–1885`, `LVIA 1226-1/1311`), מיפוי מפקדי איהומן הקדומים (`1795–1816`, פתוחים לצפייה מהבית!) וגילוי אחיה של אסתר סטרונגן (`מאיר`)!\n\n1. 📜 **בדיקה מלאה של פנקס הלידות היהודי של פסווליס (`1883–1885`, `LVIA 1226-1/1311`, `DGS 004221333`):**\n   - נסרקו במלואם האינדקסים הליטאיים ועמודי העברית והרוסית של שנות **1883 (תמונות 32–56), 1884 (תמונות 58–74, כולל מאי 1884 תמונה 71) ו־1885 (תמונות 87–101)**.\n   - כל שלושת רישומי `Raff / Rafelovich` שנמצאו (`Izrail` בן מיכל 1883; `Movsha-Iosel` בן שלמה בר רפאל מבירז׳אי 30.11.1884; `Shoul-Girsh` בן נחום בר גרשון מפוניבז׳ 13.6.1885) נבדקו והוכחו כמשפחות נפרדות — מה שמצמצם את רישום לידתו של **מאיר ראף (15.5.1884)** ישירות ל**פומפנאי** (הסמוכה לגגברסטה) או ל**פוניבז׳ (`koha:1023323`)**!\n\n2. 🗺️ **מפת האוצר הארכיונית לדורות −7 ו־−8 (בלארוס, ליטא ופולין):**\n   - **רשימות המפקד של איהומן (`1795`, `1811`, `1816`, `NHABMinsk 333-9`, `koha:767311`, `DGS 007766516`):** פתוחות לצפייה מקוונת מהבית ב־FamilySearch — הנתיב הישיר לאיתור **אביו של נחום צנטר (~1760)** בדור **−8**!\n   - **אסתר סטרונגן סנטר (`esthersenter`, `GPMQ-1WW`):** תועדה הערת המשפחה שלפיה היה לה אח בשם **מאיר** (בן אברהם סטרונגן), וכן אחיו למחצה של ברנרד סנטר — **לואיס/לייב צנטר (`LX9X-GJS`, נישא 1894 באוזדה)**.\n   - **פולין (`סובאלק koha:29622`, `לומאז׳ koha:290477`, `ביאלה פודלסקה koha:16873`):** אומת שפנקסי פולין אלו מוגבלים למרכזי FamilySearch ולכן הנתיב אליהם הוא `JRI-Poland` / `Szukaj w Archiwach`.\n\n[[EN]]\nChapter #296: Direct Page-by-Page Audit of the Original Pasvalys Jewish Birth Register (`1883–1885`, `LVIA 1226-1/1311`), Digitized Online Igumen Revision Lists (`1795–1816`), and Esther Strongen's Brother Meyer!\n\n1. 📜 **Exhaustive Audit of Pasvalys Jewish Births (`1883–1885`, `LVIA 1226-1/1311`, `DGS 004221333`):**\n   - Verified all alphabetical indexes and original Russian/Hebrew pages for **1883 (Images 32–56), 1884 (Images 58–74, May 1884 Image 71), and 1885 (Images 87–101)**.\n   - All three `Raff / Rafelovich` entries (`Izrail s/o Michel` 1883; `Movsha-Iosel s/o Shlioma ben Rafael` of Biržai, Nov 30, 1884; `Shoul-Girsh s/o Nokhum ben Gershon` of Panevėžys, Jun 13, 1885) belong to distinct families — narrowing **Meyer Raff's May 15, 1884 birth** directly to **Pumpėnai** (adjacent to Gegabrasta) or **Panevėžys (`koha:1023323`)**!\n\n2. 🗺️ **Archival Roadmap for Gen −7 & Gen −8:**\n   - **Igumen Revision Lists (`1795`, `1811`, `1816`, `NHABMinsk 333-9`, `koha:767311`, `DGS 007766516`)** are digitized and viewable online from home — our direct gateway to **Nochum Tsenter's father (Gen −8, b. c. 1730–1740)**!\n   - **Esther Strongen Senter (`GPMQ-1WW`):** Logged family note recording her brother **Meyer** (son of Abraham Strongen), plus Bernard Senter's half-brother **Louis/Leyb Tsenter (`LX9X-GJS`, m. 1894 Uzda)**."
+      },
+      {
+        "id": "blog-297",
+        "published": true,
+        "sources": [
+          "src-shneur-direct-family-update-r150"
+        ],
+        "kind": "research",
+        "people": [
+          "s",
+          "b9",
+          "f",
+          "a",
+          "ju",
+          "tzvi",
+          "yosi",
+          "ziva",
+          "sara",
+          "chaya",
+          "chan",
+          "yos",
+          "b7",
+          "b10",
+          "etti_levi",
+          "chayazim"
+        ],
+        "text": "פרק #297: שדרוג גדול למניפה ולעץ (תמונות ומצבות בכל הדורות, דגלי מדינות כרונולוגיים, הדגשת כל האבות בריחוף, הסתרת ענף קניג) + עדכונים משפחתיים ישירים!\n\n1. 🎨 **שדרוגי מניפה ועץ אינטראקטיביים (`web/fan.tsx`, `web/flags.ts`, `web/tree.tsx`, `web/family-layout.ts`):**\n   - **תמונות ומצבות במניפה בכל הדורות:** הוסרה המגבלה של דור 4 — כעת כל אדם שיש לו תמונה או מצבה מופיע עם תמונתו במניפה ללא קשר למספר הדורות אחורה.\n   - **דגלי מדינות כרונולוגיים במניפה:** לכל פלח במניפה נוספו דגלי המדינות שבהן חי האדם לפי סדר ההגירה הכרונולוגי (למשל `🇵🇱🇺🇸`, `🇬🇷🇺🇸`, `🇺🇸🇮🇱`, `🇮🇱🇷🇺`).\n   - **ריחוף על כל אדם בעץ מדגיש את כל אבותיו הקדומים:** ריחוף בעכבר על כל אדם בעץ הקלאסי מאיר ומדגיש כעת את כל שרשרת האבות הקדומים שלו אחורה עד 1760 (כולל כל קווי החיבור!).\n   - **כפתור הסתרת ענף קניג בעץ:** נוסף כפתור `הסתר קניג / הצג קניג` ישירות בסרגל הכלים של העץ.\n\n2. 👨‍👩‍👧‍👦 **עדכונים משפחתיים ישירים (30.12.2026) וניקוי שמות נעורים:**\n   - הוסרה המילה `לבית` מ־29 דפי אנשים כך ששמות משפחה מלפני הנישואים מופיעים נקי בסוגריים.\n   - עודכנו שמות משפחה, בני זוג ומקומות מגורים: **לוי גולדשמיד** (בעלה של דבורה עטל), **חסי (זקלס) גרינברג** (מתגוררת ברוסיה עם שניאור), **יהודית אודט (כהן) גרינברג**, עליית אבא **אפריים יהושע** בגיל 9–11 עם כל משפחתו, ניהול גני חב״ד בעמנואל (בעבר אמא **פריידל רחל**, כיום **חיה (גרינברג) גרנביץ** הנשואה ל**ברוך גרנביץ**), **צבי גרינברג** (צפת), **יוסי והדסה (מחפוץ) גרינברג** (לוד), **זיוה (גרינברג) וצבי מרקוביץ** (לוד), **שרה גרינברג** (עמנואל), **חני (גרינברג) ומנדי מוזס** (עמנואל), **יוסי ומושקא (קליין) דלוון** (נחלת הר חב״ד, קרית מלאכי), **ריקי (נוימן) גרינברג** (אשת מנחם), **חיה רחל (גרינברג) זימרמן** (ארה״ב), וסטטוס נישואין ל**יונתן** ו**יובל עקיבא**.\n\n[[EN]]\nChapter #297: Major Fan Chart & Tree Upgrades (All-Depth Photos & Headstones, Chronological Country Flags, Full Ancestor Hover, Hide Kenig Toggle) + Direct Family Updates!\n\n1. 🎨 **Interactive Fan Chart & Tree Upgrades:** Enabled portraits/headstones at EVERY depth in the Fan Chart; added chronological migration country flags (`🇵🇱🇺🇸`, `🇬🇷🇺🇸`, `🇺🇸🇮🇱`, `🇮🇱🇷🇺`) to every Fan sector; upgraded Classic Tree hover to highlight ALL ancestors recursively with connecting lines; added a live `Hide Kenig / Show Kenig` toggle button to the Tree toolbar.\n\n2. 👨‍👩‍👧‍👦 **Direct Family Updates & Maiden Name Cleanup:** Removed `לבית` / `née` across 29 profiles so maiden names appear cleanly in parentheses; added 4 spouses (Hadassah Machfutz, Zvi Markowitz, Baruch Granevich, Mendy Moses) and updated Goldschmid, Zaklas, Yehudit Odette, Klein (Nachalat Har Chabad), Neuman, Zimmerman, residences (Russia, Safed, Lod, Emanuel, US), and Emanuel Chabad kindergarten leadership history."
       }
     ],
     "root": "s",
