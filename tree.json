@@ -12760,7 +12760,8 @@
           "src-colchamiro-net-colchamiro-net-d43a1169",
           "src-nyc-hvr-view-6352122-sarah-levy-4afc74d8",
           "src-original-death-certificate-of-jo-2978cb0e",
-          "src-brooklyn-death-20-dec-1935-25159-1ec20522"
+          "src-brooklyn-death-20-dec-1935-25159-1ec20522",
+          "src-nyc-sarah-colchamiro-1936-lustigman-audit-r156"
         ],
         "status": "documented",
         "name": "סרינה (שרה) קולצ׳מירו (לוי)",
@@ -12779,7 +12780,7 @@
         "born": "1876",
         "died": "1936",
         "life": "deceased",
-        "summary": "דור −5 · ~1876 (טורקיה/יוון העות׳מאנית) – 15.6.1936 (ברונקס) · אשת מתתיה קולצ׳מירו\n\nרעייתו של מתתיה (מת׳יו) קולצ׳מירו (c0, בכור 11 ילדי ישולה ורחל קולצ׳מירו) וגיסתה של אסתר דלווין. נולדה ~1876 ביוון/טורקיה העות׳מאנית לגבריאל לוי וחנה מנחם, עלתה לניו יורק ~1914, והתגוררה ב־1840 Grand Concourse בברונקס. נפטרה ב־15.6.1936 (#6037) ונקברה ב־Mt. Carmel דרך לואיס דיימונד — בדיוק אותו בית עלמין וקברן של ישראל דלווין ורחל קולצ׳מירו.\n\n[[EN]]\nSarina (Sarah) Levy Colchamiro · ~1876–1936 · Wife of Mathew Colchamiro\n\nWife of Mathew (Matathias) Colchamiro (c0), born ~1876 in Ottoman Turkey to Gabriel Levy & Hanah Menachem; immigrated to NY ~1914, lived at 1840 Grand Concourse, Bronx; died 15 Jun 1936 (#6037), buried Mt. Carmel Cemetery via Louis Diamond."
+        "summary": "דור −5 · ~1876 (טורקיה/יוון העות׳מאנית) – 15.6.1936 (ברונקס) · אשת מתתיה קולצ׳מירו\n\nרעייתו של מתתיה (מת׳יו) קולצ׳מירו (c0, בכור 11 ילדי ישולה ורחל קולצ׳מירו) וגיסתה של אסתר דלווין. נולדה ~1876 ביוון/טורקיה העות׳מאנית לגבריאל לוי וחנה מנחם, עלתה לניו יורק ~1914, והתגוררה ב־1840 Grand Concourse בברונקס. נפטרה ב־15.6.1936 (#6037) ונקברה ב־Mt. Carmel דרך לואיס דיימונד — בדיוק אותו בית עלמין וקברן של ישראל דלווין ורחל קולצ׳מירו.\n\n📜 תעודת הפטירה המקורית הוטמעה ונחתמה (פרק #303, ברונקס `1936 #6037`): נפטרה ב־**15.6.1936** (גיל 60, 22 שנה בארה״ב, `1840 Grand Concourse`), בת **גבריאל לוי** ו**חנה מנחם**, אשת מתתיה (`Mathew`), קבורה ב־**Mt. Carmel Cemetery**.\n\n[[EN]]\nSarina (Sarah) Levy Colchamiro · ~1876–1936 · Wife of Mathew Colchamiro\n\nWife of Mathew (Matathias) Colchamiro (c0), born ~1876 in Ottoman Turkey to Gabriel Levy & Hanah Menachem; immigrated to NY ~1914, lived at 1840 Grand Concourse, Bronx; died 15 Jun 1936 (#6037), buried Mt. Carmel Cemetery via Louis Diamond.\n\n📜 Original Death Certificate Sealed (Chapter #303, Bronx `1936 #6037`): Died **Jun 15, 1936** (age 60, 22 yrs in US, `1840 Grand Concourse`), wife of Mathew, d/o **Gabriel Levy** & **Hanah Menachem**, buried **Mt. Carmel Cemetery**."
       },
       {
         "id": "w1",
@@ -26668,6 +26669,31 @@
         ]
       },
       {
+        "id": "evt-anna-rein-1918",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-rein-weissman-smith-r154"
+        ],
+        "status": "documented",
+        "people": [
+          "annamiller",
+          "jankelmlin",
+          "annamillersr154",
+          "benrein",
+          "frein"
+        ],
+        "kind": "death",
+        "date": "15.4.1918",
+        "year": 1918,
+        "text": "פטירת אנה (חנה מלינרסקי) ריין בברוקלין (`123 Fountain Ave.`, תעודה `#9388`, 15 באפריל 1918, גיל 59, ילידת 10.5.1859, קבורה ב־Montefiore Cemetery) — התעודה מאמתת את הוריה יענקל מלינרסקי (Jacob Miller) ואנה מילר.\n\n[[EN]]\nPassing of Anna (Chana Mlinarski) Rein in Brooklyn (`123 Fountain Ave.`, Cert `#9388`, April 15, 1918, age 59, born May 10, 1859, buried Montefiore Cemetery) — confirming parents Jankel Mlinarski (Jacob Miller) & Anna Miller.",
+        "locations": [
+          {
+            "place": "brooklyn",
+            "role": "site"
+          }
+        ]
+      },
+      {
         "id": "evt-bacola-holocaust-1944",
         "published": true,
         "sources": [
@@ -26689,6 +26715,34 @@
           },
           {
             "place": "paramythia",
+            "role": "context"
+          }
+        ]
+      },
+      {
+        "id": "evt-celia-rein-wedding-1918",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-rein-weissman-smith-r154"
+        ],
+        "status": "documented",
+        "people": [
+          "celiarein147",
+          "hymsenter",
+          "bsenter",
+          "frein"
+        ],
+        "kind": "marriage",
+        "date": "29.4.1918",
+        "year": 1918,
+        "text": "נישואי סיליה ריין (אחות פלורה סנטר) ואלכסנדר שפטל בבית ברנרד ופלורה סנטר בברוקלין (`5306 Third Ave.`, 29 באפריל 1918, `#4507`), בעריכת החופה של חיים סנטר (`838 Hewitt Pl., Bronx`)!\n\n[[EN]]\nWedding of Celia Rein (sister of Flora Senter) and Alexander Scheftel at Bernard & Flora Senter's home in Brooklyn (`5306 Third Ave.`, April 29, 1918, `#4507`), officiated by Hyman Senter (`838 Hewitt Pl., Bronx`)!",
+        "locations": [
+          {
+            "place": "brooklyn",
+            "role": "site"
+          },
+          {
+            "place": "bronx",
             "role": "context"
           }
         ]
@@ -26865,6 +26919,31 @@
         "locations": [
           {
             "place": "new-york",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "evt-helen-senter-1941",
+        "published": true,
+        "sources": [
+          "src-nyc-primary-certs-senter-weissman-r155"
+        ],
+        "status": "documented",
+        "people": [
+          "heinkesenter",
+          "hymsenter",
+          "hymansuller",
+          "carolinegurian",
+          "estherkoppelman"
+        ],
+        "kind": "death",
+        "date": "24.7.1941",
+        "year": 1941,
+        "text": "פטירת הינקה/הלן (סולר) סנטר בברונקס (`1058 Teller Ave.`, 24 ביולי 1941, `#7029`, גיל 70, אלמנת ישראל חיים סנטר, קבורה ב־Mt. Zion Cemetery), בת חיים סולר וקרוליין גוריאן.\n\n[[EN]]\nPassing of Hienke/Helen (Suller) Senter in the Bronx (`1058 Teller Ave.`, July 24, 1941, `#7029`, age 70, widow of Israel Hyman Senter, buried Mt. Zion Cemetery), daughter of Hyman Suller & Caroline Gurian.",
+        "locations": [
+          {
+            "place": "bronx",
             "role": "site"
           }
         ]
@@ -27195,6 +27274,30 @@
           {
             "place": "new-york",
             "role": "context"
+          }
+        ]
+      },
+      {
+        "id": "evt-sarah-colchamiro-1936",
+        "published": true,
+        "sources": [
+          "src-nyc-sarah-colchamiro-1936-lustigman-audit-r156"
+        ],
+        "status": "documented",
+        "people": [
+          "w0",
+          "c0",
+          "gablvy",
+          "hanmen"
+        ],
+        "kind": "death",
+        "date": "15.6.1936",
+        "year": 1936,
+        "text": "פטירת סרינה/שרה (לוי) קולצ׳מירו בברונקס (`1840 Grand Concourse`, 15 ביוני 1936, `#6037`, גיל 60, קבורה ב־Mt. Carmel Cemetery), אשת מתתיה קולצ׳מירו ובת גבריאל לוי וחנה מנחם.\n\n[[EN]]\nPassing of Sarina/Sarah (Levy) Colchamiro in the Bronx (`1840 Grand Concourse`, June 15, 1936, `#6037`, age 60, buried Mt. Carmel Cemetery), wife of Mathew Colchamiro and daughter of Gabriel Levy & Hanah Menachem.",
+        "locations": [
+          {
+            "place": "bronx",
+            "role": "site"
           }
         ]
       },
@@ -28141,6 +28244,23 @@
         "translation": "GPS Exclusion: Sarah Blumenkranz (#7133, Bronx Jul 19, 1940, age 64, Austria) — widow of Samuel, d/o Benjamin Arzt & Nettie Schechtel (Austria); Austrian/Galician branch.",
         "people": [
           "s"
+        ],
+        "kind": "document"
+      },
+      {
+        "id": "cert-sarah-colchamiro-1936",
+        "published": true,
+        "sources": [
+          "src-nyc-sarah-colchamiro-1936-lustigman-audit-r156"
+        ],
+        "sha256": "f6e339495242f346f9169cb6fe523bdc0e33bee51d9678f2637e013c4efbb89d",
+        "filename": "original.pdf",
+        "caption": "תעודת פטירה מקורית: סרינה/שרה (לוי) קולצ׳מירו, 15.6.1936, ברונקס #6037 (`1840 Grand Concourse`, אשת מתתיה קולצ׳מירו, בת גבריאל לוי וחנה מנחם, קבורה ב־Mt. Carmel Cemetery)\n\n[[EN]]\nPrimary Death Certificate: Sarina/Sarah (Levy) Colchamiro, Jun 15, 1936, Bronx #6037 (`1840 Grand Concourse`, wife of Mathew Colchamiro, d/o Gabriel Levy & Hanah Menachem, buried Mt. Carmel Cemetery)",
+        "people": [
+          "w0",
+          "c0",
+          "gablvy",
+          "hanmen"
         ],
         "kind": "document"
       },
@@ -37532,6 +37652,15 @@
         "kind": "vital"
       },
       {
+        "id": "src-nyc-sarah-colchamiro-1936-lustigman-audit-r156",
+        "published": true,
+        "title": "Primary NYC Death Certificate of Sarina/Sarah (Levy) Colchamiro (Bronx 1936 #6037) & 5 NYC Lustigman Marriages GPS Audit (Round 156)",
+        "repository": "NYC Municipal Archives (Historical Vital Records)",
+        "reference": "D-B-1936-0006037 Sarah Colchamiro (wife of Mathew, d. 15 Jun 1936 Bronx age 60, 1840 Grand Concourse, Mt Carmel Cem, parents Gabriel Levy & Hanah Menachem); GPS audit of 5 collateral NYC Lustigman marriages (M-M-1923-0008198, M-B-1927-0004007, M-M-1930-0006163, M-M-1930-0017244, M-M-1909-0021026)",
+        "accessed": "2026-12-30",
+        "kind": "vital"
+      },
+      {
         "id": "src-odesa-and-romanian-archives-a-se-06ae3020",
         "published": true,
         "title": "Odesa and Romanian archives: a search path",
@@ -43989,6 +44118,22 @@
           "rosafeldbrager143"
         ],
         "text": "פרק #302: 🔥 הטמעה וחתימה של 4 תעודות מקור חדשות מניו יורק — פטירת **הינקה/הלן סקולר סנטר (`1941 #7029`, Mt. Zion)**, נישואי אחיות רוז דלוון (**שרה וייסמן 1924** ו**ברתה וייסמן 1927** מ־`18 Bay 26th St., Brooklyn`) ונישואי **בנימין גרינברג (`1898 #3955`)**!\n\n1. 📜 **פטירת הלן/הינקה (סולר) סנטר (`D-B-1941-0007029`):** הוטמע הסרוק המקורי המאמת את הוריה **`Hyman Suller`** ו**`Caroline Gurian`**, מגוריה ב־`1058 Teller Ave., Bronx` עם בתה המודיעה **אסתר קופלמן**, וקבורתה ב־**Mt. Zion Cemetery** (`25.7.1941`).\n2. 💍 **אחיות רוז דלוון בברוקלין (`18 Bay 26th St.`):** הוטמעו תעודות הנישואין המקוריות של **שרה (סיידי) וייסמן × בנימין יונה טקסייר** (`10.2.1924`, `#2487`) ושל **ברתה וייסמן × אליס לוינסון** (`20.2.1927`, `#2692`) — שתיהן נערכו ב־*Colonial Mansion, Bath Ave.* בחופת הרב נחמן אבין!\n3. 💍 **בנימין גרינברג × שרה מוסקוביץ (`26.2.1898`, מנהטן `#3955`):** הוטמע הסרוק המקורי המאמת את הורי רחל ובנימין גרינברג — **`Jacob Grünberg`** ו**`Rosa Feldbrager`**. *(תעודת `Jacob Miller 1905 #12148` [יליד גרמניה] נשללה ב־GPS.)*\n\n[[EN]]\nChapter #302: 🔥 4 More Primary NYC Certificates Sealed — **Helen (Hienke Suller) Senter's 1941 Death (`#7029`, Mt. Zion)**, Rose Dalven's Sisters **Sarah (1924)** & **Bertha Weissman (1927)** (`18 Bay 26th St., Brooklyn`) & **Benjamin Grünberg (1898 `#3955`)**!"
+      },
+      {
+        "id": "blog-303",
+        "published": true,
+        "sources": [
+          "src-nyc-sarah-colchamiro-1936-lustigman-audit-r156"
+        ],
+        "kind": "research",
+        "people": [
+          "w0",
+          "c0",
+          "gablvy",
+          "hanmen",
+          "lust0"
+        ],
+        "text": "פרק #303: הטמעת תעודת הפטירה המקורית של **סרינה/שרה (לוי) קולצ׳מירו (`1936 #6037`, Mt. Carmel)**, בדיקת 5 תעודות נישואין של לוסטיגמן בניו יורק ו־4 אירועים חדשים על ציר הזמן!\n\n1. 📜 **פטירת סרינה (שרה לוי) קולצ׳מירו (`D-B-1936-0006037`):** הוטמע ונחתם הסרוק המקורי המאמת את אשת מתתיה קולצ׳מירו (`1840 Grand Concourse, Bronx`, נפטרה 15.6.1936 בגיל 60, קבורה ב־Mt. Carmel) ואת הוריה **גבריאל לוי** ו**חנה מנחם** (טורקיה/יוון העות׳מאנית).\n2. 🔍 **ביקורת GPS נקייה על 5 תעודות נישואין של Lustigman בניו יורק:** נבדקו כל 5 התעודות (`Hersh 1922 #8198` [בן Abe & Ester Borenstein], `Shirley 1927 #4007` [בת Hyman & Fannie Levine], `Lena 1930 #6163` ו־`Murray 1930 #17244` [ילדי Hyman & Sadie Minsky], ו־`Lizzie 1909 #21026` [בת Victor & Yetta]) — נשמרו ביומן כענפים נפרדים בניו יורק (לא ממוזגים לעץ של יצחק לוסטיגמן הכהן עד ראיה מקשרת מפישצ׳אץ/לומאז׳).\n3. 🗓️ **4 אירועים חדשים על ציר הזמן (כעת 41 אירועים מפורסמים!):** פטירת אנה ריין (`1918`), חתונת סיליה ריין בעריכת חיים סנטר (`1918`), פטירת סרינה קולצ׳מירו (`1936`) ופטירת הלן סנטר (`1941`).\n\n[[EN]]\nChapter #303: Sealed Original Death Certificate of **Sarina/Sarah (Levy) Colchamiro (`1936 #6037`, Mt. Carmel)**, GPS Audit of 5 NYC Lustigman Marriages & 4 New Timeline Events!\n\n1. 📜 **Sarina/Sarah (Levy) Colchamiro (`D-B-1936-0006037`):** Sealed primary Bronx death scan (`1840 Grand Concourse`, died Jun 15, 1936 age 60, Mt. Carmel Cemetery), confirming husband Mathew Colchamiro and parents **Gabriel Levy** & **Hanah Menachem**.\n2. 🔍 **Clean GPS Audit of 5 NYC Lustigman Marriages:** Decoded all 5 (`Hersh s/o Abe & Ester Borenstein`, `Shirley d/o Hyman & Fannie Levine`, `Lena & Murray children of Hyman & Sadie Minsky`, `Lizzie d/o Victor & Yetta`) — logged as distinct NYC collateral branches without premature merging.\n3. 🗓️ **4 New Timeline Events (41 Published Events Total!):** Anna Rein (`1918`), Celia Rein Wedding officiated by Hyman Senter (`1918`), Sarina Colchamiro (`1936`), and Helen Senter (`1941`)."
       }
     ],
     "root": "s",
@@ -44136,6 +44281,7 @@
     "cert-rine-rafalowitz-1904",
     "cert-samuel-raff-1934-manh",
     "cert-sarah-blumenkranz-1940",
+    "cert-sarah-colchamiro-1936",
     "cert-sarah-dalian-1925",
     "cert-sarah-weissman-1924",
     "cert-yetta-lustigman-1944",
