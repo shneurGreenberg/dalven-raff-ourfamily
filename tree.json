@@ -35520,6 +35520,15 @@
         "url": "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1929&number=5843"
       },
       {
+        "id": "src-igumen-1795-1807-finding-aid-r152",
+        "published": true,
+        "title": "NHAB Minsk Fond 333 Opis 9 Finding Aid (koha:783577) — 1795 Igumen Jewish Revision List (Delo 31, DGS 007766551) & 1807 Jewish Surnames List (Delo 35, DGS 007766548) (Round 152)",
+        "repository": "NIAB Minsk / FamilySearch Catalog",
+        "reference": "Finding Aid koha:783577 DGS 007766489 Img 353; Delo 31 (1795 Jews of Igumen District) DGS 007766551 Imgs 248-456 (Igumen 259-275, Pukhovichi 386-397, Shatsk 398-452); Delo 35 (1807 Jewish List with surnames) DGS 007766548 Imgs 89-215+ (Shatsk 120-140, Uzda 212)",
+        "accessed": "2026-12-30",
+        "kind": "census"
+      },
+      {
         "id": "src-igumen-1816-revision-list-tsenter-r151",
         "published": true,
         "title": "1816 Igumen Jewish Revision List (NHABMinsk 333-9/80, DGS 007766569 Image 656 Household #15), Pukhovichi 1816 Kahal Strongin & Panevezys 1884 Audit (Round 151)",
@@ -43676,6 +43685,21 @@
           "mey"
         ],
         "text": "פרק #298: 🔥 תגלית ארכיונית בת 210 שנה — **משק בית #15 של משפחת צנטר במפקד היהודי המקורי של איהומן (1816)**, פרנס קהל פוחוביצ׳י **חייקל משה שטרונגין (1816)**, ובדיקת פנקס הלידות של פוניבז׳ (1884)!\n\n1. 🔥 **מפקד יהודי איהומן משנת 1816 (`NHABMinsk 333-9/80`, `DGS 007766569`, תמונה 656, דף 8ב–9, משק בית `#15`):**\n   - דפדפנו ישירות בתוך ספר המפקד המקורי משנת **1816** (42 שנה לפני מפקד 1858!) ומצאנו את משק בית ילדיו של **נחום צנטר (`~1760`)**:\n     - **`משה דוד בן נחום צנטר` (`Movsha-Dovid Nokhimovich Tsenter`)** — בן 28 (1811) → **33** (1816), אשתו **גינדא** (30), בתו **שיינה לאה** (6).\n     - אחיו **`לייבה יוסל`** — בן 20 (1811) → **25** (1816), אשתו **חנקה** (23), בתו **מיכלא** (1).\n     - אחותם **`אספיה` (`Esfiya`, בת 25)** — אלמנת גיסם **שמשל לייזרוביץ׳** (נפטר 1813) ובנם **פנחס לייזר** (נפטר 1814).\n   - נוספו שני אחים מאומתים חדשים (`movshadovidtsenter151`, `esfiyatsenter151`) ונוסף **האירוע הקדום ביותר על ציר הזמן והגלובוס (`1816`)**!\n\n2. 📜 **פוחוביצ׳י דצמבר 1816 (`DGS 007766570`, תמונה 161):**\n   - רשימת ההשלמה של קהל פוחוביצ׳י מ־1816 חתומה בידי פרנס הקהל **`חייקל משה שטרונגין` (`Khaykl Moshe Shtrongin`)** — משפחת סטרונגן המקורית של אברהם סטרונגן!\n\n3. 📜 **פנקס הלידות היהודי של פוניבז׳ 1884 (`LVIA 1226-1/1309`, `DGS 004221332`, תמונות 501–504) ונישואי פסווליס 1883 (`DGS 004222302`):**\n   - נבדקו כל עמודי מאי 1884 בפוניבז׳ וכל 10 הנישואין של 1883 בפסווליס — אומת כי מאיר ראף אינו רשום בהם, מה שממקד סופית את רישום לידתו ב**פומפנאי**.\n\n[[EN]]\nChapter #298: 🔥 210-Year-Old Primary Breakthrough — **Household #15 of the Tsenter Family in the 1816 Igumen Jewish Revision List**, Pukhovichi Kahal Leader **Khaykl Moshe Shtrongin (1816)** & Panevėžys 1884 Audit!\n\n1. 🔥 **1816 Igumen Jewish Revision List (`NHABMinsk 333-9/80`, `DGS 007766569`, Image 656, Household `#15`):**\n   - Directly located Nochum Tsenter's children 42 years earlier than 1858: **`Movsha-Dovid Nokhimovich Tsenter`** (28 in 1811 → 33 in 1816, wife Ginda 30, daughter Sheyna Leya 6), brother **`Leyba Yusel`** (20 → 25, wife Khenka 23, daughter Mikhlia 1), and sister **`Esfiya`** (25, widow of brother-in-law Shimshel Leyzerovich d. 1813). Added both verified siblings and our earliest Timeline/Globe event (**1816**)!\n\n2. 📜 **Pukhovichi Dec 1816 (`DGS 007766570`, Image 161):** Signed by kahal leader **`Khaykl Moshe Shtrongin` (Strongin)**!\n\n3. 📜 **Panevėžys 1884 Births (`DGS 004221332`, Images 501–504) & Pasvalys 1883 Marriages (`DGS 004222302`):** Confirmed Meyer Raff is absent from May 1884 Panevėžys births, definitively narrowing his birth registration to **Pumpėnai**."
+      },
+      {
+        "id": "blog-299",
+        "published": true,
+        "sources": [
+          "src-igumen-1795-1807-finding-aid-r152"
+        ],
+        "kind": "research",
+        "people": [
+          "nochumtsenter145",
+          "leibasenter",
+          "abrahamstrongen",
+          "bsenter"
+        ],
+        "text": "פרק #299: מיפוי מדויק של מפקדי היהודים הקדומים ביותר של איהומן, פוחוביצ׳י ושאצק (`1795` ו־`1807`) מתוך אינוונטר הארכיון ההיסטורי במינסק (`NHAB Minsk Fond 333 Opis 9`)!\n\n1. 🗺️ **פריצת דרך בקטלוג הארכיון (`koha:783577`, `DGS 007766489`, תמונה 353):**\n   - לאחר שנבדקו `Vol. 333-9/173` ו־`178` (אומתו כשלכטה/אצולה בלבד), אותרו מתוך אינוונטר הארכיון המקורי שני כרכי היהודים הייעודיים שפתוחים לצפייה מהבית:\n     - **`Delo 31` (`DGS 007766551`, תמונות 248–456, 166 דפים) — מפקד יהודי מחוז איהומן 1795:** מופה במלואו — קהל איהומן (259–275, נבדקו 25 מתוך 28 משפחות בלתי־מיושבות), סמילוביצ׳י (276–305), סמולביצ׳י (306–332), בוגושביצ׳י (333–339), ברזינו (340–385), **קהל פוחוביצ׳י (386–397, 59 משפחות!)** ו**שאצק (398–452)**.\n     - **`Delo 35` (`DGS 007766548`, תמונות 89–215+) — מפקד יהודי מחוז איהומן משנת 1807 (כבר כולל שמות משפחה מלאים!):** מופו קהל שאצק (5.10.1807, תמונות 120–140), אוזדה (תמונה 212) וקהילות נוספות עם שמות משפחה מלאים — המועמד החזק ביותר לאתר את **נחום צנטר (`~1760`)** ואת **אברהם סטרונגן** 4 שנים לפני 1811!\n\n[[EN]]\nChapter #299: Complete Archival Map of the Earliest Igumen, Pukhovichi & Shatsk Jewish Revision Lists (`1795` & `1807`) from the NHAB Minsk Fond 333 Opis 9 Inventory!\n\n1. 🗺️ **Archival Inventory Breakthrough (`koha:783577`, `DGS 007766489`, Image 353):**\n   - After ruling out `Vol. 333-9/173` & `178` (szlachta/nobility only), located the two dedicated online Jewish volumes for Igumen District:\n     - **`Delo 31` (`DGS 007766551`, Images 248–456) — 1795 Igumen District Jewish Revision List:** Fully mapped (Igumen non-settled 259–275, **Pukhovichi Kahal 386–397 [59 families]**, **Shatsk 398–452**).\n     - **`Delo 35` (`DGS 007766548`, Images 89–215+) — 1807 Igumen District Supplemental Jewish List (ALREADY WITH SURNAMES!):** Mapped Shatsk (5 Oct 1807, 120–140), Uzda (212), and other kahals with full surnames — our strongest direct target for **Nochum Tsenter (c. 1760)** & **Strongin** 4 years before 1811!"
       }
     ],
     "root": "s",
